@@ -179,6 +179,7 @@ await Isolate.run(() => ImageProcessorApiForNativeInterop.getInstance()!.graysca
 | #3 iOS `Library/Application Support` | 디렉터리가 없다 (`path_provider`는 내부에서 생성한다) |
 | #4 Android `<queries>` | 브라우저가 깔려 있어도 `canOpen`이 false |
 | #7 Android `<uses-permission>` · iOS `NSCameraUsageDescription` | 다이얼로그가 안 뜸 / **앱이 즉시 죽음** |
+| #8 가속도계 단위 보정 | Android m/s²(≈9.81) vs iOS G(≈1.0) — 같은 필드인데 의미가 다름 |
 
 전부 MethodChannel이냐 Direct Native Interop이냐와 **무관한** 플랫폼 요구사항이다. 컴파일은 통과하고 동작만 미묘하게 달라진다.
 

@@ -53,11 +53,48 @@ void main() {
     }
   });
 
-  test('iOS 시뮬레이터에는 가속도계가 없다', () {
-    if (Platform.isIOS) {
-      // 실기기에서는 true 가 되어야 한다. 시뮬레이터 기준 사실을 기록한다.
-      expect(nativeInterop.isAvailable, isFalse);
+  test('가속도계 유무는 환경에 따라 다르다 — 하드코딩하지 않는다', () {
+    // iOS 시뮬레이터에는 가속도계가 없고 실기기에는 있다. 둘 중 무엇이든
+    // 두 구현이 같은 답을 내야 한다는 것만 단언한다 (위 테스트가 이미 함).
+    // 여기서는 그 사실을 기록만 한다.
+    //
+    // ignore: avoid_print
+    print('[${Platform.operatingSystem}] 가속도계 사용 가능: '
+        '${nativeInterop.isAvailable}');
+    expect(nativeInterop.isAvailable, isA<bool>());
+  });
+
+  test('가속도계가 있으면 실제 샘플이 흘러야 한다', () async {
+    if (!nativeInterop.isAvailable) {
+      // ignore: avoid_print
+      print('[${Platform.operatingSystem}] 가속도계 없음 — 건너뜀');
+      return;
     }
+    final List<AccelerometerSample> got = await collect(nativeInterop, count: 10);
+    expect(got.length, greaterThanOrEqualTo(5),
+        reason: '가속도계가 있다고 했으면 샘플이 흘러야 한다');
+    // 중력 성분이 들어 있어야 한다. 단, **두 OS 의 단위가 다르다.**
+    //
+    //   Android SensorManager : m/s²  → 중력 ≈ 9.81, 제곱합 ≈ 96
+    //   iOS CoreMotion        : G     → 중력 ≈ 1.0,  제곱합 ≈ 1.0
+    //
+    // 공통 인터페이스(AccelerometerSample)가 이 차이를 가린다. Top-down
+    // 이었다면 네이티브 구현체에서 단위를 맞출 수 있었겠지만, Bottom-up 은
+    // OS 가 주는 값을 그대로 올리므로 호출자가 알아야 한다.
+    final double squaredSum = got
+        .map((s) => s.x * s.x + s.y * s.y + s.z * s.z)
+        .reduce((a, b) => a > b ? a : b);
+    final double expectedGravity = Platform.isAndroid ? 9.81 : 1.0;
+    final double expectedSquared = expectedGravity * expectedGravity;
+    expect(
+      squaredSum,
+      inInclusiveRange(expectedSquared * 0.5, expectedSquared * 2.0),
+      reason: '${Platform.operatingSystem} 중력 제곱합은 약 '
+          '${expectedSquared.toStringAsFixed(2)} 이어야 한다. 실측 $squaredSum',
+    );
+    // ignore: avoid_print
+    print('[${Platform.operatingSystem}] ${got.length}개 수신, '
+        '마지막 ${got.last}');
   });
 
   test('EventChannel 이 샘플을 흘린다', () async {
@@ -91,7 +128,8 @@ void main() {
     expect(viaChannel, isNotEmpty);
     expect(viaInterop, isNotEmpty);
 
-    // 같은 센서를 읽으므로 중력 성분(약 9.8)의 크기가 비슷해야 한다.
+    // 같은 플랫폼·같은 센서를 읽으므로 크기가 비슷해야 한다.
+    // (플랫폼 간 단위 차이는 여기서 문제되지 않는다 — 같은 OS 끼리 비교한다)
     double magnitude(AccelerometerSample s) =>
         (s.x * s.x + s.y * s.y + s.z * s.z);
     final double a = magnitude(viaChannel.last);

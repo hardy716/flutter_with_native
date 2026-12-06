@@ -154,6 +154,51 @@ CoreMotion 은 `startAccelerometerUpdatesToQueue:withHandler:` 블록 방식도
 빠르게 반복 호출하는 것"을 뜻하는 것으로 읽어야 한다. push 형 스트림은
 아직 범위 밖이다.
 
+## iOS 실기기 검증 (2026-12-07 추가)
+
+시뮬레이터에는 가속도계가 없어 "센서 없음" 경로만 확인했었는데, 실기기에서
+스트리밍까지 확인했다.
+
+```
+[EventChannel] 5개, 마지막 x=-0.09 y=-0.03 z=-0.99
+[FFIgen]       5개, 마지막 x=-0.10 y=-0.03 z=-0.99
+```
+
+**Bottom-up(FFIgen + CoreMotion) 경로가 실기기에서 정상 동작한다.** 두 방식의
+값도 일치한다.
+
+### 그 과정에서 발견 — 두 OS 의 단위가 다르다
+
+| | API | 단위 | 정지 시 중력 |
+|---|---|---|---|
+| Android | `SensorManager` (`TYPE_ACCELEROMETER`) | m/s² | ≈ 9.81 |
+| iOS | `CoreMotion` (`CMAcceleration`) | **G** | ≈ 1.0 |
+
+실측이 그대로 보여준다.
+
+```
+Android  x=0.00  y=9.78  z=0.81     ← m/s²
+iOS      x=-0.10 y=-0.03 z=-0.99    ← G
+```
+
+처음에 "중력 제곱합이 50 보다 커야 한다"고 단언했다가 iOS 실기기에서
+`0.993` 이 나와 실패했다. 버그가 아니라 **정확히 1G** 였다.
+
+이것은 **Bottom-up 의 구조적 성질**이다. 생성된 바인딩은 OS 가 주는 값을
+그대로 올린다. 공통 인터페이스(`AccelerometerSample`)를 씌워도 **의미는
+통일되지 않는다** — 같은 `x, y, z` 필드인데 플랫폼마다 단위가 다르다.
+
+Top-down 이었다면 네이티브 구현체에서 맞출 수 있었겠지만, 이 기능은
+Pigeon Native Interop 으로 만들 수 없다(위 참조). 그래서 **호출자가 알아야
+한다.** `sensors_plus` 같은 플러그인은 내부에서 이 차이를 보정한다 —
+"플러그인이 하는 일은 바인딩만이 아니다"의 네 번째 사례다.
+
+테스트도 플랫폼별 기댓값으로 고쳤다.
+
+```dart
+final double expectedGravity = Platform.isAndroid ? 9.81 : 1.0;
+```
+
 ## 유효기간 — 곧 바뀐다
 
 이 결론은 **Flutter 3.50 / pigeon 30.0.4 시점 기준**이다.

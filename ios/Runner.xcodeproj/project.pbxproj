@@ -11,6 +11,9 @@
 		331C808B294A63AB00263BE5 /* RunnerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331C807B294A618700263BE5 /* RunnerTests.swift */; };
 		3B3967161E833CAA004F5970 /* AppFrameworkInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */; };
 		74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74858FAE1ED2DC5600515810 /* AppDelegate.swift */; };
+		E07F620E0000000000000001 /* KeyValueStoreMethodChannel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E07F620E0000000000000000 /* KeyValueStoreMethodChannel.swift */; };
+		C8846BB80000000000000001 /* KeyValueStoreImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8846BB80000000000000000 /* KeyValueStoreImpl.swift */; };
+		B045E0F20000000000000001 /* KeyValueStore.g.swift in Sources */ = {isa = PBXBuildFile; fileRef = B045E0F20000000000000000 /* KeyValueStore.g.swift */; };
 		1771264D0000000000000001 /* UrlLauncherMethodChannel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1771264D0000000000000000 /* UrlLauncherMethodChannel.swift */; };
 		F87A8A660000000000000001 /* AppPathsMethodChannel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F87A8A660000000000000000 /* AppPathsMethodChannel.swift */; };
 		BCEB5E100000000000000001 /* apple_bindings.m in Sources */ = {isa = PBXBuildFile; fileRef = BCEB5E100000000000000000 /* apple_bindings.m */; };
@@ -54,6 +57,9 @@
 		3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = AppFrameworkInfo.plist; path = Flutter/AppFrameworkInfo.plist; sourceTree = "<group>"; };
 		74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Runner-Bridging-Header.h"; sourceTree = "<group>"; };
 		74858FAE1ED2DC5600515810 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E07F620E0000000000000000 /* KeyValueStoreMethodChannel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = KeyValueStoreMethodChannel.swift; sourceTree = "<group>"; };
+		C8846BB80000000000000000 /* KeyValueStoreImpl.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = KeyValueStoreImpl.swift; sourceTree = "<group>"; };
+		B045E0F20000000000000000 /* KeyValueStore.g.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = KeyValueStore.g.swift; sourceTree = "<group>"; };
 		1771264D0000000000000000 /* UrlLauncherMethodChannel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UrlLauncherMethodChannel.swift; sourceTree = "<group>"; };
 		F87A8A660000000000000000 /* AppPathsMethodChannel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppPathsMethodChannel.swift; sourceTree = "<group>"; };
 		BCEB5E100000000000000000 /* apple_bindings.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = apple_bindings.m; sourceTree = "<group>"; };
@@ -132,6 +138,9 @@
 				1498D2321E8E86230040F4C2 /* GeneratedPluginRegistrant.h */,
 				1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */,
 				74858FAE1ED2DC5600515810 /* AppDelegate.swift */,
+				E07F620E0000000000000000 /* KeyValueStoreMethodChannel.swift */,
+				C8846BB80000000000000000 /* KeyValueStoreImpl.swift */,
+				B045E0F20000000000000000 /* KeyValueStore.g.swift */,
 				1771264D0000000000000000 /* UrlLauncherMethodChannel.swift */,
 				F87A8A660000000000000000 /* AppPathsMethodChannel.swift */,
 				BCEB5E100000000000000000 /* apple_bindings.m */,
@@ -297,6 +306,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */,
+				E07F620E0000000000000001 /* KeyValueStoreMethodChannel.swift in Sources */,
+				C8846BB80000000000000001 /* KeyValueStoreImpl.swift in Sources */,
+				B045E0F20000000000000001 /* KeyValueStore.g.swift in Sources */,
 				1771264D0000000000000001 /* UrlLauncherMethodChannel.swift in Sources */,
 				F87A8A660000000000000001 /* AppPathsMethodChannel.swift in Sources */,
 				BCEB5E100000000000000001 /* apple_bindings.m in Sources */,

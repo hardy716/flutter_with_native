@@ -8,9 +8,13 @@
 //
 // 실행: dart run tool/ffigen_apple.dart
 //
-// 참고: ffigen 23 부터 선언 필터링이 Visitor API 로 바뀌었다. 최상위 선언은
+// 참고: ffigen 22/23 은 선언 필터링을 Visitor API 로 한다. 최상위 선언은
 // 기본이 isIncluded = false 이므로 필요한 것만 명시적으로 켠다. 공식
-// ios_calendar_demo 는 ffigen 22 기준이라 그대로 쓰면 컴파일되지 않는다.
+// ios_calendar_demo 는 더 오래된 API 기준이라 그대로 쓰면 컴파일되지 않는다.
+//
+// 버전 주의: ffigen 은 ^22.0.0 에 고정돼 있다. Pigeon Native Interop 이
+// 의존하는 swiftgen 0.2.0 이 ffigen ^22.0.0 을 요구하기 때문이다. 23 으로
+// 올리면 pub 해석 자체가 실패한다.
 
 import 'dart:io';
 
@@ -71,7 +75,6 @@ Future<void> main(List<String> args) async {
         '-isysroot', _sdk,
         '-target', 'arm64-apple-ios15.0',
       ],
-      appendCompilerOptions: true,
     ),
     objectiveC: const ObjectiveC(),
     visitors: <Visitor>[

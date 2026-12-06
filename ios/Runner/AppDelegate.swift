@@ -13,10 +13,21 @@ import UIKit
   func didInitializeImplicitFlutterEngine(_ engineBridge: FlutterImplicitEngineBridge) {
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
 
+    // 기능 #1~#4 — MethodChannel 핸들러
     let messenger = engineBridge.applicationRegistrar.messenger()
     DeviceInfoMethodChannel.register(messenger: messenger)
     PackageInfoMethodChannel.register(messenger: messenger)
     AppPathsMethodChannel.register(messenger: messenger)
     UrlLauncherMethodChannel.register(messenger: messenger)
+    KeyValueStoreMethodChannel.register(messenger: messenger)
+
+    // 기능 #5 — Pigeon Native Interop 호스트 구현 등록.
+    //
+    // register 를 네이티브에서 호출하는 것은 Dart 가 인스턴스를 찾기 위해서만이
+    // 아니다. 공식 가이드에 따르면 이 호출이 없으면 Xcode 링커(-dead_strip)가
+    // Setup 클래스를 바이너리에서 제거해 런타임에 클래스를 못 찾는다.
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "KeyValueStoreApi") {
+      KeyValueStoreApiSetup.register(api: KeyValueStoreImpl(), registrar: registrar)
+    }
   }
 }

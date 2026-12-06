@@ -1899,10 +1899,6 @@ sealed class NSFileManagerItemReplacementOptions {
   static const NSFileManagerItemReplacementWithoutDeletingBackupItem = 2;
 }
 
-/// The behaviors the file manager can apply to resolve conflicts when resuming a sync.
-///
-/// You use this type when calling ``FileManager/resumeSyncForUbiquitousItem(at:with:completionHandler:)`` to resume synchronizing.
-/// In most situations, the ``NSFileManagerResumeSyncBehavior/preserveLocalChanges`` behavior is the best choice to avoid risk of data loss.
 enum NSFileManagerResumeSyncBehavior {
   NSFileManagerResumeSyncBehaviorPreserveLocalChanges(0),
   NSFileManagerResumeSyncBehaviorAfterUploadWithFailOnConflict(1),
@@ -1927,7 +1923,6 @@ sealed class NSFileManagerUnmountOptions {
   static const NSFileManagerUnmountWithoutUI = 2;
 }
 
-/// The policies the file manager can apply to resolve conflicts when uploading a local version of a file.
 enum NSFileManagerUploadLocalVersionConflictPolicy {
   NSFileManagerUploadConflictPolicyDefault(0),
   NSFileManagerUploadConflictPolicyFailOnConflict(1);

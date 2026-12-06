@@ -4,6 +4,7 @@ import 'features/f01_device_info/device_info_page.dart';
 import 'features/f02_package_info/package_info_page.dart';
 import 'features/f03_app_paths/app_paths_page.dart';
 import 'features/f04_url_launcher/url_launcher_page.dart';
+import 'features/f05_key_value_store/key_value_store_page.dart';
 
 void main() {
   runApp(const FlutterWithNativeApp());
@@ -50,6 +51,11 @@ class FeatureListPage extends StatelessWidget {
         title: UrlLauncherPage.routeTitle,
         subtitle: 'Bottom-up · Intent / UIApplication (메인 스레드 제약)',
         build: (_) => const UrlLauncherPage(),
+      ),
+      (
+        title: KeyValueStorePage.routeTitle,
+        subtitle: 'Top-down · Pigeon Native Interop (Preview)',
+        build: (_) => const KeyValueStorePage(),
       ),
     ];
 

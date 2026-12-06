@@ -49,3 +49,8 @@ app.*.map.json
 
 # ffigen/swiftgen 가 생성 중 남기는 임시 오브젝트 파일 (커밋 금지)
 *_objc_gen/*.o
+
+# Pigeon Native Interop 이 ffigen/swiftgen AST 추출 중 남기는 임시 오브젝트 파일.
+# 공식 가이드: "These are not needed after code generation and must not be
+# committed to version control."
+ios/Runner_objc_gen/*.o

@@ -23,7 +23,7 @@ const _$objcVersionCheck = objc.ObjCVersionCheck(9, 6);
     >,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_1hznzoi(
+external ffi.Pointer<objc.ObjCBlockImpl> _ddbw4a_wrapBlockingBlock_1hznzoi(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
   ffi.Pointer<
@@ -43,7 +43,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_1hznzoi(
     >,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_1pl9qdv(
+external ffi.Pointer<objc.ObjCBlockImpl> _ddbw4a_wrapBlockingBlock_1pl9qdv(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
   ffi.Pointer<
@@ -63,7 +63,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_1pl9qdv(
     >,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_1s56lr9(
+external ffi.Pointer<objc.ObjCBlockImpl> _ddbw4a_wrapBlockingBlock_1s56lr9(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
   ffi.Pointer<
@@ -83,7 +83,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_1s56lr9(
     >,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_fgo1sw(
+external ffi.Pointer<objc.ObjCBlockImpl> _ddbw4a_wrapBlockingBlock_fgo1sw(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
   ffi.Pointer<
@@ -103,7 +103,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_fgo1sw(
     >,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_pfv6jd(
+external ffi.Pointer<objc.ObjCBlockImpl> _ddbw4a_wrapBlockingBlock_pfv6jd(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
   ffi.Pointer<
@@ -123,7 +123,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_pfv6jd(
     >,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_xtuoz7(
+external ffi.Pointer<objc.ObjCBlockImpl> _ddbw4a_wrapBlockingBlock_xtuoz7(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
   ffi.Pointer<
@@ -138,7 +138,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_xtuoz7(
     ffi.Pointer<objc.DOBJC_Context>,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_1hznzoi(
+external ffi.Pointer<objc.ObjCBlockImpl> _ddbw4a_wrapListenerBlock_1hznzoi(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
 );
@@ -149,7 +149,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_1hznzoi(
     ffi.Pointer<objc.DOBJC_Context>,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_1pl9qdv(
+external ffi.Pointer<objc.ObjCBlockImpl> _ddbw4a_wrapListenerBlock_1pl9qdv(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
 );
@@ -160,7 +160,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_1pl9qdv(
     ffi.Pointer<objc.DOBJC_Context>,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_1s56lr9(
+external ffi.Pointer<objc.ObjCBlockImpl> _ddbw4a_wrapListenerBlock_1s56lr9(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
 );
@@ -171,7 +171,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_1s56lr9(
     ffi.Pointer<objc.DOBJC_Context>,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_fgo1sw(
+external ffi.Pointer<objc.ObjCBlockImpl> _ddbw4a_wrapListenerBlock_fgo1sw(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
 );
@@ -182,7 +182,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_fgo1sw(
     ffi.Pointer<objc.DOBJC_Context>,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_pfv6jd(
+external ffi.Pointer<objc.ObjCBlockImpl> _ddbw4a_wrapListenerBlock_pfv6jd(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
 );
@@ -193,7 +193,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_pfv6jd(
     ffi.Pointer<objc.DOBJC_Context>,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_xtuoz7(
+external ffi.Pointer<objc.ObjCBlockImpl> _ddbw4a_wrapListenerBlock_xtuoz7(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
 );
@@ -5728,6 +5728,822 @@ extension type CALayerDelegate._(objc.ObjCProtocol object$)
   }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
 }
 
+final class CMAcceleration extends ffi.Struct {
+  @ffi.Double()
+  external double x;
+
+  @ffi.Double()
+  external double y;
+
+  @ffi.Double()
+  external double z;
+
+  static ffi.Pointer<CMAcceleration> $allocate(
+    ffi.Allocator $allocator, {
+    required double x,
+    required double y,
+    required double z,
+  }) => $allocator<CMAcceleration>()
+    ..ref.x = x
+    ..ref.y = y
+    ..ref.z = z;
+}
+
+/// CMAccelerometerData
+extension type CMAccelerometerData._(objc.ObjCObject object$)
+    implements objc.ObjCObject, CMLogItem {
+  /// Constructs a [CMAccelerometerData] that points to the same underlying object as [other].
+  CMAccelerometerData.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal('CMAccelerometerData', iOS: (false, (4, 0, 0)));
+    assert(isA(object$));
+  }
+
+  /// Constructs a [CMAccelerometerData] that wraps the given raw object pointer.
+  CMAccelerometerData.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal('CMAccelerometerData', iOS: (false, (4, 0, 0)));
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [CMAccelerometerData].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class_CMAccelerometerData,
+        );
+
+  /// alloc
+  static CMAccelerometerData alloc() {
+    final $ret = _objc_msgSend_151sglz(_class_CMAccelerometerData, _sel_alloc);
+    return CMAccelerometerData.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// allocWithZone:
+  static CMAccelerometerData allocWithZone(ffi.Pointer<objc.NSZone> zone) {
+    final $ret = _objc_msgSend_1cwp428(
+      _class_CMAccelerometerData,
+      _sel_allocWithZone_,
+      zone,
+    );
+    return CMAccelerometerData.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// new
+  static CMAccelerometerData new$() {
+    final $ret = _objc_msgSend_151sglz(_class_CMAccelerometerData, _sel_new);
+    return CMAccelerometerData.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// supportsSecureCoding
+  static bool getSupportsSecureCoding() {
+    return _objc_msgSend_91o635(
+      _class_CMAccelerometerData,
+      _sel_supportsSecureCoding,
+    );
+  }
+
+  /// Returns a new instance of CMAccelerometerData constructed with the default `new` method.
+  CMAccelerometerData() : this.as(new$().object$);
+}
+
+extension CMAccelerometerData$Methods on CMAccelerometerData {
+  /// acceleration
+  CMAcceleration get acceleration {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMAccelerometerData.acceleration',
+      iOS: (false, (4, 0, 0)),
+    );
+    final $ptr = pkg_ffi.calloc<CMAcceleration>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_1p9tortStret($ptr, _$$ref.pointer, _sel_acceleration)
+        : $ptr.ref = _objc_msgSend_1p9tort(_$$ref.pointer, _sel_acceleration);
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<CMAcceleration>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<CMAcceleration>($finalizable);
+  }
+
+  /// init
+  CMAccelerometerData init() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMAccelerometerData.init',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.retainAndReturnPointer(),
+      _sel_init,
+    );
+    return CMAccelerometerData.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// initWithCoder:
+  CMAccelerometerData? initWithCoder(objc.NSCoder coder) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = coder.ref;
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.retainAndReturnPointer(),
+      _sel_initWithCoder_,
+      _$$ref$1.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : CMAccelerometerData.fromPointer($ret, retain: false, release: true);
+  }
+}
+
+sealed class CMAttitudeReferenceFrame {
+  static const CMAttitudeReferenceFrameXArbitraryZVertical = 1;
+  static const CMAttitudeReferenceFrameXArbitraryCorrectedZVertical = 2;
+  static const CMAttitudeReferenceFrameXMagneticNorthZVertical = 4;
+  static const CMAttitudeReferenceFrameXTrueNorthZVertical = 8;
+}
+
+/// WARNING: CMDeviceMotion is a stub. To generate bindings for this class, include
+/// CMDeviceMotion in your config's objc-interfaces list.
+///
+/// CMDeviceMotion
+extension type CMDeviceMotion._(objc.ObjCObject object$)
+    implements objc.ObjCObject, CMLogItem {
+  /// Constructs a [CMDeviceMotion] that points to the same underlying object as [other].
+  CMDeviceMotion.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal('CMDeviceMotion', iOS: (false, (4, 0, 0)));
+  }
+
+  /// Constructs a [CMDeviceMotion] that wraps the given raw object pointer.
+  CMDeviceMotion.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal('CMDeviceMotion', iOS: (false, (4, 0, 0)));
+  }
+}
+
+/// WARNING: CMGyroData is a stub. To generate bindings for this class, include
+/// CMGyroData in your config's objc-interfaces list.
+///
+/// CMGyroData
+extension type CMGyroData._(objc.ObjCObject object$)
+    implements objc.ObjCObject, CMLogItem {
+  /// Constructs a [CMGyroData] that points to the same underlying object as [other].
+  CMGyroData.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal('CMGyroData', iOS: (false, (4, 0, 0)));
+  }
+
+  /// Constructs a [CMGyroData] that wraps the given raw object pointer.
+  CMGyroData.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal('CMGyroData', iOS: (false, (4, 0, 0)));
+  }
+}
+
+/// CMLogItem
+extension type CMLogItem._(objc.ObjCObject object$)
+    implements
+        objc.ObjCObject,
+        objc.NSObject,
+        objc.NSSecureCoding,
+        objc.NSCopying {
+  /// Constructs a [CMLogItem] that points to the same underlying object as [other].
+  CMLogItem.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal('CMLogItem', iOS: (false, (4, 0, 0)));
+    assert(isA(object$));
+  }
+
+  /// Constructs a [CMLogItem] that wraps the given raw object pointer.
+  CMLogItem.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal('CMLogItem', iOS: (false, (4, 0, 0)));
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [CMLogItem].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class_CMLogItem,
+        );
+
+  /// alloc
+  static CMLogItem alloc() {
+    final $ret = _objc_msgSend_151sglz(_class_CMLogItem, _sel_alloc);
+    return CMLogItem.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// allocWithZone:
+  static CMLogItem allocWithZone(ffi.Pointer<objc.NSZone> zone) {
+    final $ret = _objc_msgSend_1cwp428(
+      _class_CMLogItem,
+      _sel_allocWithZone_,
+      zone,
+    );
+    return CMLogItem.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// new
+  static CMLogItem new$() {
+    final $ret = _objc_msgSend_151sglz(_class_CMLogItem, _sel_new);
+    return CMLogItem.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// supportsSecureCoding
+  static bool getSupportsSecureCoding() {
+    return _objc_msgSend_91o635(_class_CMLogItem, _sel_supportsSecureCoding);
+  }
+
+  /// Returns a new instance of CMLogItem constructed with the default `new` method.
+  CMLogItem() : this.as(new$().object$);
+}
+
+extension CMLogItem$Methods on CMLogItem {
+  /// encodeWithCoder:
+  void encodeWithCoder(objc.NSCoder coder) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = coder.ref;
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_encodeWithCoder_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// init
+  CMLogItem init() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMLogItem.init',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.retainAndReturnPointer(),
+      _sel_init,
+    );
+    return CMLogItem.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// initWithCoder:
+  CMLogItem? initWithCoder(objc.NSCoder coder) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = coder.ref;
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.retainAndReturnPointer(),
+      _sel_initWithCoder_,
+      _$$ref$1.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : CMLogItem.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// timestamp
+  double get timestamp {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal('CMLogItem.timestamp', iOS: (false, (4, 0, 0)));
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_1ukqyt8Fpret(_$$ref.pointer, _sel_timestamp)
+        : _objc_msgSend_1ukqyt8(_$$ref.pointer, _sel_timestamp);
+  }
+}
+
+/// WARNING: CMMagnetometerData is a stub. To generate bindings for this class, include
+/// CMMagnetometerData in your config's objc-interfaces list.
+///
+/// CMMagnetometerData
+extension type CMMagnetometerData._(objc.ObjCObject object$)
+    implements objc.ObjCObject, CMLogItem {
+  /// Constructs a [CMMagnetometerData] that points to the same underlying object as [other].
+  CMMagnetometerData.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal('CMMagnetometerData', iOS: (false, (5, 0, 0)));
+  }
+
+  /// Constructs a [CMMagnetometerData] that wraps the given raw object pointer.
+  CMMagnetometerData.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal('CMMagnetometerData', iOS: (false, (5, 0, 0)));
+  }
+}
+
+/// CMMotionManager
+extension type CMMotionManager._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject {
+  /// Constructs a [CMMotionManager] that points to the same underlying object as [other].
+  CMMotionManager.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal(
+      'CMMotionManager',
+      iOS: (false, (4, 0, 0)),
+      macOS: (true, null),
+    );
+    assert(isA(object$));
+  }
+
+  /// Constructs a [CMMotionManager] that wraps the given raw object pointer.
+  CMMotionManager.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal(
+      'CMMotionManager',
+      iOS: (false, (4, 0, 0)),
+      macOS: (true, null),
+    );
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [CMMotionManager].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class_CMMotionManager,
+        );
+
+  /// alloc
+  static CMMotionManager alloc() {
+    final $ret = _objc_msgSend_151sglz(_class_CMMotionManager, _sel_alloc);
+    return CMMotionManager.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// allocWithZone:
+  static CMMotionManager allocWithZone(ffi.Pointer<objc.NSZone> zone) {
+    final $ret = _objc_msgSend_1cwp428(
+      _class_CMMotionManager,
+      _sel_allocWithZone_,
+      zone,
+    );
+    return CMMotionManager.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// availableAttitudeReferenceFrames
+  static int availableAttitudeReferenceFrames() {
+    objc.checkOsVersionInternal(
+      'CMMotionManager.availableAttitudeReferenceFrames',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_ofvf0d(
+      _class_CMMotionManager,
+      _sel_availableAttitudeReferenceFrames,
+    );
+  }
+
+  /// new
+  static CMMotionManager new$() {
+    final $ret = _objc_msgSend_151sglz(_class_CMMotionManager, _sel_new);
+    return CMMotionManager.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// Returns a new instance of CMMotionManager constructed with the default `new` method.
+  CMMotionManager() : this.as(new$().object$);
+}
+
+extension CMMotionManager$Methods on CMMotionManager {
+  /// accelerometerData
+  CMAccelerometerData? get accelerometerData {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_accelerometerData);
+    return $ret.address == 0
+        ? null
+        : CMAccelerometerData.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// accelerometerUpdateInterval
+  double get accelerometerUpdateInterval {
+    final _$$ref = object$.ref;
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_1ukqyt8Fpret(
+            _$$ref.pointer,
+            _sel_accelerometerUpdateInterval,
+          )
+        : _objc_msgSend_1ukqyt8(
+            _$$ref.pointer,
+            _sel_accelerometerUpdateInterval,
+          );
+  }
+
+  /// attitudeReferenceFrame
+  int get attitudeReferenceFrame {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.attitudeReferenceFrame',
+      iOS: (false, (5, 0, 0)),
+    );
+    return _objc_msgSend_ofvf0d(_$$ref.pointer, _sel_attitudeReferenceFrame);
+  }
+
+  /// deviceMotion
+  CMDeviceMotion? get deviceMotion {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_deviceMotion);
+    return $ret.address == 0
+        ? null
+        : CMDeviceMotion.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// deviceMotionUpdateInterval
+  double get deviceMotionUpdateInterval {
+    final _$$ref = object$.ref;
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_1ukqyt8Fpret(
+            _$$ref.pointer,
+            _sel_deviceMotionUpdateInterval,
+          )
+        : _objc_msgSend_1ukqyt8(
+            _$$ref.pointer,
+            _sel_deviceMotionUpdateInterval,
+          );
+  }
+
+  /// gyroData
+  CMGyroData? get gyroData {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_gyroData);
+    return $ret.address == 0
+        ? null
+        : CMGyroData.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// gyroUpdateInterval
+  double get gyroUpdateInterval {
+    final _$$ref = object$.ref;
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_1ukqyt8Fpret(_$$ref.pointer, _sel_gyroUpdateInterval)
+        : _objc_msgSend_1ukqyt8(_$$ref.pointer, _sel_gyroUpdateInterval);
+  }
+
+  /// init
+  CMMotionManager init() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.init',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.retainAndReturnPointer(),
+      _sel_init,
+    );
+    return CMMotionManager.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// isAccelerometerActive
+  bool get isAccelerometerActive {
+    final _$$ref = object$.ref;
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isAccelerometerActive);
+  }
+
+  /// isAccelerometerAvailable
+  bool get isAccelerometerAvailable {
+    final _$$ref = object$.ref;
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isAccelerometerAvailable);
+  }
+
+  /// isDeviceMotionActive
+  bool get isDeviceMotionActive {
+    final _$$ref = object$.ref;
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isDeviceMotionActive);
+  }
+
+  /// isDeviceMotionAvailable
+  bool get isDeviceMotionAvailable {
+    final _$$ref = object$.ref;
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isDeviceMotionAvailable);
+  }
+
+  /// isGyroActive
+  bool get isGyroActive {
+    final _$$ref = object$.ref;
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isGyroActive);
+  }
+
+  /// isGyroAvailable
+  bool get isGyroAvailable {
+    final _$$ref = object$.ref;
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isGyroAvailable);
+  }
+
+  /// isMagnetometerActive
+  bool get isMagnetometerActive {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.isMagnetometerActive',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isMagnetometerActive);
+  }
+
+  /// isMagnetometerAvailable
+  bool get isMagnetometerAvailable {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.isMagnetometerAvailable',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isMagnetometerAvailable);
+  }
+
+  /// magnetometerData
+  CMMagnetometerData? get magnetometerData {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.magnetometerData',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_magnetometerData);
+    return $ret.address == 0
+        ? null
+        : CMMagnetometerData.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// magnetometerUpdateInterval
+  double get magnetometerUpdateInterval {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.magnetometerUpdateInterval',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_1ukqyt8Fpret(
+            _$$ref.pointer,
+            _sel_magnetometerUpdateInterval,
+          )
+        : _objc_msgSend_1ukqyt8(
+            _$$ref.pointer,
+            _sel_magnetometerUpdateInterval,
+          );
+  }
+
+  /// setAccelerometerUpdateInterval:
+  set accelerometerUpdateInterval(double value) {
+    final _$$ref = object$.ref;
+    _objc_msgSend_hwm8nu(
+      _$$ref.pointer,
+      _sel_setAccelerometerUpdateInterval_,
+      value,
+    );
+  }
+
+  /// setDeviceMotionUpdateInterval:
+  set deviceMotionUpdateInterval(double value) {
+    final _$$ref = object$.ref;
+    _objc_msgSend_hwm8nu(
+      _$$ref.pointer,
+      _sel_setDeviceMotionUpdateInterval_,
+      value,
+    );
+  }
+
+  /// setGyroUpdateInterval:
+  set gyroUpdateInterval(double value) {
+    final _$$ref = object$.ref;
+    _objc_msgSend_hwm8nu(_$$ref.pointer, _sel_setGyroUpdateInterval_, value);
+  }
+
+  /// setMagnetometerUpdateInterval:
+  set magnetometerUpdateInterval(double value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.setMagnetometerUpdateInterval:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_hwm8nu(
+      _$$ref.pointer,
+      _sel_setMagnetometerUpdateInterval_,
+      value,
+    );
+  }
+
+  /// setShowsDeviceMovementDisplay:
+  set showsDeviceMovementDisplay(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.setShowsDeviceMovementDisplay:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setShowsDeviceMovementDisplay_,
+      value,
+    );
+  }
+
+  /// showsDeviceMovementDisplay
+  bool get showsDeviceMovementDisplay {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.showsDeviceMovementDisplay',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_showsDeviceMovementDisplay,
+    );
+  }
+
+  /// startAccelerometerUpdates
+  void startAccelerometerUpdates() {
+    final _$$ref = object$.ref;
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_startAccelerometerUpdates);
+  }
+
+  /// startAccelerometerUpdatesToQueue:withHandler:
+  void startAccelerometerUpdatesToQueue(
+    NSOperationQueue queue, {
+    required objc.ObjCBlock<
+      ffi.Void Function(CMAccelerometerData?, objc.NSError?)
+    >
+    withHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = queue.ref;
+    final _$$ref$2 = withHandler.ref;
+    _objc_msgSend_o762yo(
+      _$$ref.pointer,
+      _sel_startAccelerometerUpdatesToQueue_withHandler_,
+      _$$ref$1.pointer,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// startDeviceMotionUpdates
+  void startDeviceMotionUpdates() {
+    final _$$ref = object$.ref;
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_startDeviceMotionUpdates);
+  }
+
+  /// startDeviceMotionUpdatesToQueue:withHandler:
+  void startDeviceMotionUpdatesToQueue(
+    NSOperationQueue queue, {
+    required objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>
+    withHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = queue.ref;
+    final _$$ref$2 = withHandler.ref;
+    _objc_msgSend_o762yo(
+      _$$ref.pointer,
+      _sel_startDeviceMotionUpdatesToQueue_withHandler_,
+      _$$ref$1.pointer,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// startDeviceMotionUpdatesUsingReferenceFrame:
+  void startDeviceMotionUpdatesUsingReferenceFrame(int referenceFrame) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.startDeviceMotionUpdatesUsingReferenceFrame:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_ux34jh(
+      _$$ref.pointer,
+      _sel_startDeviceMotionUpdatesUsingReferenceFrame_,
+      referenceFrame,
+    );
+  }
+
+  /// startDeviceMotionUpdatesUsingReferenceFrame:toQueue:withHandler:
+  void startDeviceMotionUpdatesUsingReferenceFrame$1(
+    int referenceFrame, {
+    required NSOperationQueue toQueue,
+    required objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>
+    withHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = toQueue.ref;
+    final _$$ref$2 = withHandler.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.startDeviceMotionUpdatesUsingReferenceFrame:toQueue:withHandler:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_rp4g(
+      _$$ref.pointer,
+      _sel_startDeviceMotionUpdatesUsingReferenceFrame_toQueue_withHandler_,
+      referenceFrame,
+      _$$ref$1.pointer,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// startGyroUpdates
+  void startGyroUpdates() {
+    final _$$ref = object$.ref;
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_startGyroUpdates);
+  }
+
+  /// startGyroUpdatesToQueue:withHandler:
+  void startGyroUpdatesToQueue(
+    NSOperationQueue queue, {
+    required objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)>
+    withHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = queue.ref;
+    final _$$ref$2 = withHandler.ref;
+    _objc_msgSend_o762yo(
+      _$$ref.pointer,
+      _sel_startGyroUpdatesToQueue_withHandler_,
+      _$$ref$1.pointer,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// startMagnetometerUpdates
+  void startMagnetometerUpdates() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.startMagnetometerUpdates',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_startMagnetometerUpdates);
+  }
+
+  /// startMagnetometerUpdatesToQueue:withHandler:
+  void startMagnetometerUpdatesToQueue(
+    NSOperationQueue queue, {
+    required objc.ObjCBlock<
+      ffi.Void Function(CMMagnetometerData?, objc.NSError?)
+    >
+    withHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = queue.ref;
+    final _$$ref$2 = withHandler.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.startMagnetometerUpdatesToQueue:withHandler:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_o762yo(
+      _$$ref.pointer,
+      _sel_startMagnetometerUpdatesToQueue_withHandler_,
+      _$$ref$1.pointer,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// stopAccelerometerUpdates
+  void stopAccelerometerUpdates() {
+    final _$$ref = object$.ref;
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_stopAccelerometerUpdates);
+  }
+
+  /// stopDeviceMotionUpdates
+  void stopDeviceMotionUpdates() {
+    final _$$ref = object$.ref;
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_stopDeviceMotionUpdates);
+  }
+
+  /// stopGyroUpdates
+  void stopGyroUpdates() {
+    final _$$ref = object$.ref;
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_stopGyroUpdates);
+  }
+
+  /// stopMagnetometerUpdates
+  void stopMagnetometerUpdates() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.stopMagnetometerUpdates',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_stopMagnetometerUpdates);
+  }
+}
+
 @ffi.Packed(4)
 final class CMTime extends ffi.Struct {
   @ffi.Int64()
@@ -7684,6 +8500,52 @@ extension type NSFileVersion._(objc.ObjCObject object$)
   }
 }
 
+/// WARNING: NSOperationQueue is a stub. To generate bindings for this class, include
+/// NSOperationQueue in your config's objc-interfaces list.
+///
+/// NSOperationQueue
+extension type NSOperationQueue._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject, NSProgressReporting {
+  /// Constructs a [NSOperationQueue] that points to the same underlying object as [other].
+  NSOperationQueue.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal(
+      'NSOperationQueue',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+  }
+
+  /// Constructs a [NSOperationQueue] that wraps the given raw object pointer.
+  NSOperationQueue.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal(
+      'NSOperationQueue',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+  }
+}
+
+/// WARNING: NSProgressReporting is a stub. To generate bindings for this class, include
+/// NSProgressReporting in your config's objc-protocols list.
+///
+/// NSProgressReporting
+extension type NSProgressReporting._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [NSProgressReporting] that points to the same underlying object as [other].
+  NSProgressReporting.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [NSProgressReporting] that wraps the given raw object pointer.
+  NSProgressReporting.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
 enum NSSearchPathDirectory {
   NSApplicationDirectory(1),
   NSDemoApplicationDirectory(2),
@@ -8242,7 +9104,7 @@ abstract final class ObjCBlock_ffiVoid {
   }) {
     return objc.ObjCBlock<ffi.Void Function()>(
       objc.newBlockPort(
-        _qonpt5_wrapListenerBlock_1pl9qdv,
+        _ddbw4a_wrapListenerBlock_1pl9qdv,
         (ffi.Pointer<objc.ObjCObjectImpl> rawArgs) => fn(),
         keepIsolateAlive,
       ),
@@ -8267,7 +9129,7 @@ abstract final class ObjCBlock_ffiVoid {
   }) {
     return objc.ObjCBlock<ffi.Void Function()>(
       objc.newBlockingBlockPort(
-        _qonpt5_wrapBlockingBlock_1pl9qdv,
+        _ddbw4a_wrapBlockingBlock_1pl9qdv,
         (ffi.Pointer<objc.ObjCObjectImpl> rawArgs) => fn(),
         keepIsolateAlive,
       ),
@@ -8307,6 +9169,844 @@ extension ObjCBlock_ffiVoid$CallExtension
         >()
         .asFunction<void Function(ffi.Pointer<objc.ObjCBlockImpl>)>()(
       ref.pointer,
+    );
+  }
+}
+
+/// Construction methods for `objc.ObjCBlock<ffi.Void Function(CMAccelerometerData?, objc.NSError?)>`.
+abstract final class ObjCBlock_ffiVoid_CMAccelerometerData_NSError {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<ffi.Void Function(CMAccelerometerData?, objc.NSError?)>
+  fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<ffi.Void Function(CMAccelerometerData?, objc.NSError?)>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<ffi.Void Function(CMAccelerometerData?, objc.NSError?)>
+  fromFunctionPointer(
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl> arg0,
+          ffi.Pointer<objc.ObjCObjectImpl> arg1,
+        )
+      >
+    >
+    ptr,
+  ) => objc.ObjCBlock<ffi.Void Function(CMAccelerometerData?, objc.NSError?)>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(CMAccelerometerData?, objc.NSError?)>
+  fromFunction(
+    void Function(CMAccelerometerData?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<ffi.Void Function(CMAccelerometerData?, objc.NSError?)>(
+    objc.newClosureBlock(_closureCallable, (
+      ffi.Pointer<objc.ObjCObjectImpl> arg0,
+      ffi.Pointer<objc.ObjCObjectImpl> arg1,
+    ) {
+      return fn(
+        arg0.address == 0
+            ? null
+            : CMAccelerometerData.fromPointer(
+                arg0,
+                retain: true,
+                release: true,
+              ),
+        arg1.address == 0
+            ? null
+            : objc.NSError.fromPointer(arg1, retain: true, release: true),
+      );
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a listener block from a Dart function.
+  ///
+  /// This block can be invoked from any thread, but only supports void
+  /// functions, and is not run synchronously. Async functions (ie returning
+  /// Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(CMAccelerometerData?, objc.NSError?)>
+  listener(
+    void Function(CMAccelerometerData?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<
+      ffi.Void Function(CMAccelerometerData?, objc.NSError?)
+    >(
+      objc.newBlockPort(_ddbw4a_wrapListenerBlock_pfv6jd, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_1pvy45m.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  /// Creates a blocking block from a Dart function.
+  ///
+  /// This callback can be invoked from any native thread, and will block the
+  /// caller until the callback is handled by the Dart isolate that created
+  /// the block. Async functions (ie returning Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC. If the owner isolate
+  /// has shut down, and the block is invoked by native code, it may block
+  /// indefinitely, or have other undefined behavior.
+  static objc.ObjCBlock<ffi.Void Function(CMAccelerometerData?, objc.NSError?)>
+  blocking(
+    void Function(CMAccelerometerData?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<
+      ffi.Void Function(CMAccelerometerData?, objc.NSError?)
+    >(
+      objc.newBlockingBlockPort(_ddbw4a_wrapBlockingBlock_pfv6jd, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_1pvy45m.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  static void _fnPtrTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) => block.ref.target
+      .cast<
+        ffi.NativeFunction<
+          ffi.Void Function(
+            ffi.Pointer<objc.ObjCObjectImpl> arg0,
+            ffi.Pointer<objc.ObjCObjectImpl> arg1,
+          )
+        >
+      >()
+      .asFunction<
+        void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >()(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_fnPtrTrampoline)
+          .cast();
+  static void _closureTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) =>
+      (objc.getBlockClosure(block)
+          as void Function(
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          ))(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_closureTrampoline)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<ffi.Void Function(CMAccelerometerData?, objc.NSError?)>`.
+extension ObjCBlock_ffiVoid_CMAccelerometerData_NSError$CallExtension
+    on objc.ObjCBlock<ffi.Void Function(CMAccelerometerData?, objc.NSError?)> {
+  void call(CMAccelerometerData? arg0, objc.NSError? arg1) {
+    final _$$ref = arg0?.ref;
+    final _$$ref$1 = arg1?.ref;
+    return ref.pointer.ref.invoke
+        .cast<
+          ffi.NativeFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl> block,
+              ffi.Pointer<objc.ObjCObjectImpl> arg0,
+              ffi.Pointer<objc.ObjCObjectImpl> arg1,
+            )
+          >
+        >()
+        .asFunction<
+          void Function(
+            ffi.Pointer<objc.ObjCBlockImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          )
+        >()(
+      ref.pointer,
+      _$$ref?.pointer ?? ffi.nullptr,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+}
+
+/// Construction methods for `objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>`.
+abstract final class ObjCBlock_ffiVoid_CMDeviceMotion_NSError {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>
+  fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>
+  fromFunctionPointer(
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl> arg0,
+          ffi.Pointer<objc.ObjCObjectImpl> arg1,
+        )
+      >
+    >
+    ptr,
+  ) => objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>
+  fromFunction(
+    void Function(CMDeviceMotion?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>(
+    objc.newClosureBlock(_closureCallable, (
+      ffi.Pointer<objc.ObjCObjectImpl> arg0,
+      ffi.Pointer<objc.ObjCObjectImpl> arg1,
+    ) {
+      return fn(
+        arg0.address == 0
+            ? null
+            : CMDeviceMotion.fromPointer(arg0, retain: true, release: true),
+        arg1.address == 0
+            ? null
+            : objc.NSError.fromPointer(arg1, retain: true, release: true),
+      );
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a listener block from a Dart function.
+  ///
+  /// This block can be invoked from any thread, but only supports void
+  /// functions, and is not run synchronously. Async functions (ie returning
+  /// Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>
+  listener(
+    void Function(CMDeviceMotion?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>(
+      objc.newBlockPort(_ddbw4a_wrapListenerBlock_pfv6jd, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_rjexuj.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  /// Creates a blocking block from a Dart function.
+  ///
+  /// This callback can be invoked from any native thread, and will block the
+  /// caller until the callback is handled by the Dart isolate that created
+  /// the block. Async functions (ie returning Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC. If the owner isolate
+  /// has shut down, and the block is invoked by native code, it may block
+  /// indefinitely, or have other undefined behavior.
+  static objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>
+  blocking(
+    void Function(CMDeviceMotion?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>(
+      objc.newBlockingBlockPort(_ddbw4a_wrapBlockingBlock_pfv6jd, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_rjexuj.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  static void _fnPtrTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) => block.ref.target
+      .cast<
+        ffi.NativeFunction<
+          ffi.Void Function(
+            ffi.Pointer<objc.ObjCObjectImpl> arg0,
+            ffi.Pointer<objc.ObjCObjectImpl> arg1,
+          )
+        >
+      >()
+      .asFunction<
+        void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >()(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_fnPtrTrampoline)
+          .cast();
+  static void _closureTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) =>
+      (objc.getBlockClosure(block)
+          as void Function(
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          ))(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_closureTrampoline)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)>`.
+extension ObjCBlock_ffiVoid_CMDeviceMotion_NSError$CallExtension
+    on objc.ObjCBlock<ffi.Void Function(CMDeviceMotion?, objc.NSError?)> {
+  void call(CMDeviceMotion? arg0, objc.NSError? arg1) {
+    final _$$ref = arg0?.ref;
+    final _$$ref$1 = arg1?.ref;
+    return ref.pointer.ref.invoke
+        .cast<
+          ffi.NativeFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl> block,
+              ffi.Pointer<objc.ObjCObjectImpl> arg0,
+              ffi.Pointer<objc.ObjCObjectImpl> arg1,
+            )
+          >
+        >()
+        .asFunction<
+          void Function(
+            ffi.Pointer<objc.ObjCBlockImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          )
+        >()(
+      ref.pointer,
+      _$$ref?.pointer ?? ffi.nullptr,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+}
+
+/// Construction methods for `objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)>`.
+abstract final class ObjCBlock_ffiVoid_CMGyroData_NSError {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)>
+  fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)>
+  fromFunctionPointer(
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl> arg0,
+          ffi.Pointer<objc.ObjCObjectImpl> arg1,
+        )
+      >
+    >
+    ptr,
+  ) => objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)>
+  fromFunction(
+    void Function(CMGyroData?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)>(
+    objc.newClosureBlock(_closureCallable, (
+      ffi.Pointer<objc.ObjCObjectImpl> arg0,
+      ffi.Pointer<objc.ObjCObjectImpl> arg1,
+    ) {
+      return fn(
+        arg0.address == 0
+            ? null
+            : CMGyroData.fromPointer(arg0, retain: true, release: true),
+        arg1.address == 0
+            ? null
+            : objc.NSError.fromPointer(arg1, retain: true, release: true),
+      );
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a listener block from a Dart function.
+  ///
+  /// This block can be invoked from any thread, but only supports void
+  /// functions, and is not run synchronously. Async functions (ie returning
+  /// Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)> listener(
+    void Function(CMGyroData?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)>(
+      objc.newBlockPort(_ddbw4a_wrapListenerBlock_pfv6jd, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_13duvw8.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  /// Creates a blocking block from a Dart function.
+  ///
+  /// This callback can be invoked from any native thread, and will block the
+  /// caller until the callback is handled by the Dart isolate that created
+  /// the block. Async functions (ie returning Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC. If the owner isolate
+  /// has shut down, and the block is invoked by native code, it may block
+  /// indefinitely, or have other undefined behavior.
+  static objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)> blocking(
+    void Function(CMGyroData?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)>(
+      objc.newBlockingBlockPort(_ddbw4a_wrapBlockingBlock_pfv6jd, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_13duvw8.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  static void _fnPtrTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) => block.ref.target
+      .cast<
+        ffi.NativeFunction<
+          ffi.Void Function(
+            ffi.Pointer<objc.ObjCObjectImpl> arg0,
+            ffi.Pointer<objc.ObjCObjectImpl> arg1,
+          )
+        >
+      >()
+      .asFunction<
+        void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >()(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_fnPtrTrampoline)
+          .cast();
+  static void _closureTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) =>
+      (objc.getBlockClosure(block)
+          as void Function(
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          ))(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_closureTrampoline)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)>`.
+extension ObjCBlock_ffiVoid_CMGyroData_NSError$CallExtension
+    on objc.ObjCBlock<ffi.Void Function(CMGyroData?, objc.NSError?)> {
+  void call(CMGyroData? arg0, objc.NSError? arg1) {
+    final _$$ref = arg0?.ref;
+    final _$$ref$1 = arg1?.ref;
+    return ref.pointer.ref.invoke
+        .cast<
+          ffi.NativeFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl> block,
+              ffi.Pointer<objc.ObjCObjectImpl> arg0,
+              ffi.Pointer<objc.ObjCObjectImpl> arg1,
+            )
+          >
+        >()
+        .asFunction<
+          void Function(
+            ffi.Pointer<objc.ObjCBlockImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          )
+        >()(
+      ref.pointer,
+      _$$ref?.pointer ?? ffi.nullptr,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+}
+
+/// Construction methods for `objc.ObjCBlock<ffi.Void Function(CMMagnetometerData?, objc.NSError?)>`.
+abstract final class ObjCBlock_ffiVoid_CMMagnetometerData_NSError {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<ffi.Void Function(CMMagnetometerData?, objc.NSError?)>
+  fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<ffi.Void Function(CMMagnetometerData?, objc.NSError?)>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<ffi.Void Function(CMMagnetometerData?, objc.NSError?)>
+  fromFunctionPointer(
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl> arg0,
+          ffi.Pointer<objc.ObjCObjectImpl> arg1,
+        )
+      >
+    >
+    ptr,
+  ) => objc.ObjCBlock<ffi.Void Function(CMMagnetometerData?, objc.NSError?)>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(CMMagnetometerData?, objc.NSError?)>
+  fromFunction(
+    void Function(CMMagnetometerData?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<ffi.Void Function(CMMagnetometerData?, objc.NSError?)>(
+    objc.newClosureBlock(_closureCallable, (
+      ffi.Pointer<objc.ObjCObjectImpl> arg0,
+      ffi.Pointer<objc.ObjCObjectImpl> arg1,
+    ) {
+      return fn(
+        arg0.address == 0
+            ? null
+            : CMMagnetometerData.fromPointer(arg0, retain: true, release: true),
+        arg1.address == 0
+            ? null
+            : objc.NSError.fromPointer(arg1, retain: true, release: true),
+      );
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a listener block from a Dart function.
+  ///
+  /// This block can be invoked from any thread, but only supports void
+  /// functions, and is not run synchronously. Async functions (ie returning
+  /// Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(CMMagnetometerData?, objc.NSError?)>
+  listener(
+    void Function(CMMagnetometerData?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<
+      ffi.Void Function(CMMagnetometerData?, objc.NSError?)
+    >(
+      objc.newBlockPort(_ddbw4a_wrapListenerBlock_pfv6jd, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_4sylnb.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  /// Creates a blocking block from a Dart function.
+  ///
+  /// This callback can be invoked from any native thread, and will block the
+  /// caller until the callback is handled by the Dart isolate that created
+  /// the block. Async functions (ie returning Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC. If the owner isolate
+  /// has shut down, and the block is invoked by native code, it may block
+  /// indefinitely, or have other undefined behavior.
+  static objc.ObjCBlock<ffi.Void Function(CMMagnetometerData?, objc.NSError?)>
+  blocking(
+    void Function(CMMagnetometerData?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<
+      ffi.Void Function(CMMagnetometerData?, objc.NSError?)
+    >(
+      objc.newBlockingBlockPort(_ddbw4a_wrapBlockingBlock_pfv6jd, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_4sylnb.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  static void _fnPtrTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) => block.ref.target
+      .cast<
+        ffi.NativeFunction<
+          ffi.Void Function(
+            ffi.Pointer<objc.ObjCObjectImpl> arg0,
+            ffi.Pointer<objc.ObjCObjectImpl> arg1,
+          )
+        >
+      >()
+      .asFunction<
+        void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >()(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_fnPtrTrampoline)
+          .cast();
+  static void _closureTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) =>
+      (objc.getBlockClosure(block)
+          as void Function(
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          ))(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_closureTrampoline)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<ffi.Void Function(CMMagnetometerData?, objc.NSError?)>`.
+extension ObjCBlock_ffiVoid_CMMagnetometerData_NSError$CallExtension
+    on objc.ObjCBlock<ffi.Void Function(CMMagnetometerData?, objc.NSError?)> {
+  void call(CMMagnetometerData? arg0, objc.NSError? arg1) {
+    final _$$ref = arg0?.ref;
+    final _$$ref$1 = arg1?.ref;
+    return ref.pointer.ref.invoke
+        .cast<
+          ffi.NativeFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl> block,
+              ffi.Pointer<objc.ObjCObjectImpl> arg0,
+              ffi.Pointer<objc.ObjCObjectImpl> arg1,
+            )
+          >
+        >()
+        .asFunction<
+          void Function(
+            ffi.Pointer<objc.ObjCBlockImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          )
+        >()(
+      ref.pointer,
+      _$$ref?.pointer ?? ffi.nullptr,
+      _$$ref$1?.pointer ?? ffi.nullptr,
     );
   }
 }
@@ -8369,7 +10069,7 @@ abstract final class ObjCBlock_ffiVoid_CMTime {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(CMTime)>(
-      objc.newBlockPort(_qonpt5_wrapListenerBlock_1hznzoi, (
+      objc.newBlockPort(_ddbw4a_wrapListenerBlock_1hznzoi, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_1dvcaqz.fromPointer(
@@ -8400,7 +10100,7 @@ abstract final class ObjCBlock_ffiVoid_CMTime {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(CMTime)>(
-      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_1hznzoi, (
+      objc.newBlockingBlockPort(_ddbw4a_wrapBlockingBlock_1hznzoi, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_1dvcaqz.fromPointer(
@@ -8530,7 +10230,7 @@ abstract final class ObjCBlock_ffiVoid_CMTime_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)>(
-      objc.newBlockPort(_qonpt5_wrapListenerBlock_fgo1sw, (
+      objc.newBlockPort(_ddbw4a_wrapListenerBlock_fgo1sw, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_z38ldz.fromPointer(
@@ -8561,7 +10261,7 @@ abstract final class ObjCBlock_ffiVoid_CMTime_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)>(
-      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_fgo1sw, (
+      objc.newBlockingBlockPort(_ddbw4a_wrapBlockingBlock_fgo1sw, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_z38ldz.fromPointer(
@@ -8722,7 +10422,7 @@ abstract final class ObjCBlock_ffiVoid_NSDictionary_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>(
-      objc.newBlockPort(_qonpt5_wrapListenerBlock_pfv6jd, (
+      objc.newBlockPort(_ddbw4a_wrapListenerBlock_pfv6jd, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_t18jcw.fromPointer(
@@ -8754,7 +10454,7 @@ abstract final class ObjCBlock_ffiVoid_NSDictionary_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>(
-      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_pfv6jd, (
+      objc.newBlockingBlockPort(_ddbw4a_wrapBlockingBlock_pfv6jd, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_t18jcw.fromPointer(
@@ -8914,7 +10614,7 @@ abstract final class ObjCBlock_ffiVoid_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSError)>(
-      objc.newBlockPort(_qonpt5_wrapListenerBlock_xtuoz7, (
+      objc.newBlockPort(_ddbw4a_wrapListenerBlock_xtuoz7, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_b9s2kt.fromPointer(
@@ -8945,7 +10645,7 @@ abstract final class ObjCBlock_ffiVoid_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSError)>(
-      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_xtuoz7, (
+      objc.newBlockingBlockPort(_ddbw4a_wrapBlockingBlock_xtuoz7, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_b9s2kt.fromPointer(
@@ -9087,7 +10787,7 @@ abstract final class ObjCBlock_ffiVoid_NSError$1 {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSError?)>(
-      objc.newBlockPort(_qonpt5_wrapListenerBlock_xtuoz7, (
+      objc.newBlockPort(_ddbw4a_wrapListenerBlock_xtuoz7, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_117e0ww.fromPointer(
@@ -9118,7 +10818,7 @@ abstract final class ObjCBlock_ffiVoid_NSError$1 {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSError?)>(
-      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_xtuoz7, (
+      objc.newBlockingBlockPort(_ddbw4a_wrapBlockingBlock_xtuoz7, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_117e0ww.fromPointer(
@@ -9271,7 +10971,7 @@ abstract final class ObjCBlock_ffiVoid_NSFileVersion_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>(
-      objc.newBlockPort(_qonpt5_wrapListenerBlock_pfv6jd, (
+      objc.newBlockPort(_ddbw4a_wrapListenerBlock_pfv6jd, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_iyog2s.fromPointer(
@@ -9303,7 +11003,7 @@ abstract final class ObjCBlock_ffiVoid_NSFileVersion_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>(
-      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_pfv6jd, (
+      objc.newBlockingBlockPort(_ddbw4a_wrapBlockingBlock_pfv6jd, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_iyog2s.fromPointer(
@@ -9456,7 +11156,7 @@ abstract final class ObjCBlock_ffiVoid_bool {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(ffi.Bool)>(
-      objc.newBlockPort(_qonpt5_wrapListenerBlock_1s56lr9, (
+      objc.newBlockPort(_ddbw4a_wrapListenerBlock_1s56lr9, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_k4je64.fromPointer(
@@ -9487,7 +11187,7 @@ abstract final class ObjCBlock_ffiVoid_bool {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(ffi.Bool)>(
-      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_1s56lr9, (
+      objc.newBlockingBlockPort(_ddbw4a_wrapBlockingBlock_1s56lr9, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_k4je64.fromPointer(
@@ -13579,6 +15279,50 @@ extension _BlockArgs_117e0ww$Methods on _BlockArgs_117e0ww {
   }
 }
 
+extension type _BlockArgs_13duvw8._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [_BlockArgs_13duvw8] that points to the same underlying object as [other].
+  _BlockArgs_13duvw8.as(objc.ObjCObject other) : object$ = other {
+    assert(isA(object$));
+  }
+
+  /// Constructs a [_BlockArgs_13duvw8] that wraps the given raw object pointer.
+  _BlockArgs_13duvw8.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [_BlockArgs_13duvw8].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class__BlockArgs_13duvw8,
+        );
+}
+
+extension _BlockArgs_13duvw8$Methods on _BlockArgs_13duvw8 {
+  CMGyroData? get arg0 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg0);
+    return $ret.address == 0
+        ? null
+        : CMGyroData.fromPointer($ret, retain: true, release: true);
+  }
+
+  objc.NSError? get arg1 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg1);
+    return $ret.address == 0
+        ? null
+        : objc.NSError.fromPointer($ret, retain: true, release: true);
+  }
+}
+
 extension type _BlockArgs_1dvcaqz._(objc.ObjCObject object$)
     implements objc.ObjCObject {
   /// Constructs a [_BlockArgs_1dvcaqz] that points to the same underlying object as [other].
@@ -13617,6 +15361,94 @@ extension _BlockArgs_1dvcaqz$Methods on _BlockArgs_1dvcaqz {
       finalizer: pkg_ffi.calloc.nativeFree,
     );
     return ffi.Struct.create<CMTime>($finalizable);
+  }
+}
+
+extension type _BlockArgs_1pvy45m._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [_BlockArgs_1pvy45m] that points to the same underlying object as [other].
+  _BlockArgs_1pvy45m.as(objc.ObjCObject other) : object$ = other {
+    assert(isA(object$));
+  }
+
+  /// Constructs a [_BlockArgs_1pvy45m] that wraps the given raw object pointer.
+  _BlockArgs_1pvy45m.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [_BlockArgs_1pvy45m].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class__BlockArgs_1pvy45m,
+        );
+}
+
+extension _BlockArgs_1pvy45m$Methods on _BlockArgs_1pvy45m {
+  CMAccelerometerData? get arg0 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg0);
+    return $ret.address == 0
+        ? null
+        : CMAccelerometerData.fromPointer($ret, retain: true, release: true);
+  }
+
+  objc.NSError? get arg1 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg1);
+    return $ret.address == 0
+        ? null
+        : objc.NSError.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+extension type _BlockArgs_4sylnb._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [_BlockArgs_4sylnb] that points to the same underlying object as [other].
+  _BlockArgs_4sylnb.as(objc.ObjCObject other) : object$ = other {
+    assert(isA(object$));
+  }
+
+  /// Constructs a [_BlockArgs_4sylnb] that wraps the given raw object pointer.
+  _BlockArgs_4sylnb.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [_BlockArgs_4sylnb].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class__BlockArgs_4sylnb,
+        );
+}
+
+extension _BlockArgs_4sylnb$Methods on _BlockArgs_4sylnb {
+  CMMagnetometerData? get arg0 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg0);
+    return $ret.address == 0
+        ? null
+        : CMMagnetometerData.fromPointer($ret, retain: true, release: true);
+  }
+
+  objc.NSError? get arg1 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg1);
+    return $ret.address == 0
+        ? null
+        : objc.NSError.fromPointer($ret, retain: true, release: true);
   }
 }
 
@@ -13759,6 +15591,50 @@ extension _BlockArgs_k4je64$Methods on _BlockArgs_k4je64 {
   }
 }
 
+extension type _BlockArgs_rjexuj._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [_BlockArgs_rjexuj] that points to the same underlying object as [other].
+  _BlockArgs_rjexuj.as(objc.ObjCObject other) : object$ = other {
+    assert(isA(object$));
+  }
+
+  /// Constructs a [_BlockArgs_rjexuj] that wraps the given raw object pointer.
+  _BlockArgs_rjexuj.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [_BlockArgs_rjexuj].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class__BlockArgs_rjexuj,
+        );
+}
+
+extension _BlockArgs_rjexuj$Methods on _BlockArgs_rjexuj {
+  CMDeviceMotion? get arg0 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg0);
+    return $ret.address == 0
+        ? null
+        : CMDeviceMotion.fromPointer($ret, retain: true, release: true);
+  }
+
+  objc.NSError? get arg1 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg1);
+    return $ret.address == 0
+        ? null
+        : objc.NSError.fromPointer($ret, retain: true, release: true);
+  }
+}
+
 extension type _BlockArgs_t18jcw._(objc.ObjCObject object$)
     implements objc.ObjCObject {
   /// Constructs a [_BlockArgs_t18jcw] that points to the same underlying object as [other].
@@ -13862,6 +15738,34 @@ final _class_AVCaptureDevice = objc.getClass(
     _class_AVCaptureDevice_raw,
   ).cast(),
 );
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$_CMAccelerometerData',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class_CMAccelerometerData_raw;
+final _class_CMAccelerometerData = objc.getClass(
+  "CMAccelerometerData",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class_CMAccelerometerData_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(symbol: 'OBJC_CLASS_\$_CMLogItem')
+external ffi.Pointer<objc.ObjCObjectImpl> _class_CMLogItem_raw;
+final _class_CMLogItem = objc.getClass(
+  "CMLogItem",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class_CMLogItem_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$_CMMotionManager',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class_CMMotionManager_raw;
+final _class_CMMotionManager = objc.getClass(
+  "CMMotionManager",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class_CMMotionManager_raw,
+  ).cast(),
+);
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(symbol: 'OBJC_CLASS_\$_NSBundle')
 external ffi.Pointer<objc.ObjCObjectImpl> _class_NSBundle_raw;
 final _class_NSBundle = objc.getClass(
@@ -13909,81 +15813,121 @@ final _class_UIResponder = objc.getClass(
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_xtuoz7',
+  symbol: 'OBJC_CLASS_\$__ddbw4a_BlockArgs_xtuoz7',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_117e0ww_raw;
 final _class__BlockArgs_117e0ww = objc.getClass(
-  "_qonpt5_BlockArgs_xtuoz7",
+  "_ddbw4a_BlockArgs_xtuoz7",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_117e0ww_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_1hznzoi',
+  symbol: 'OBJC_CLASS_\$__ddbw4a_BlockArgs_pfv6jd',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_13duvw8_raw;
+final _class__BlockArgs_13duvw8 = objc.getClass(
+  "_ddbw4a_BlockArgs_pfv6jd",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class__BlockArgs_13duvw8_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$__ddbw4a_BlockArgs_1hznzoi',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_1dvcaqz_raw;
 final _class__BlockArgs_1dvcaqz = objc.getClass(
-  "_qonpt5_BlockArgs_1hznzoi",
+  "_ddbw4a_BlockArgs_1hznzoi",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_1dvcaqz_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_xtuoz7',
+  symbol: 'OBJC_CLASS_\$__ddbw4a_BlockArgs_pfv6jd',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_1pvy45m_raw;
+final _class__BlockArgs_1pvy45m = objc.getClass(
+  "_ddbw4a_BlockArgs_pfv6jd",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class__BlockArgs_1pvy45m_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$__ddbw4a_BlockArgs_pfv6jd',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_4sylnb_raw;
+final _class__BlockArgs_4sylnb = objc.getClass(
+  "_ddbw4a_BlockArgs_pfv6jd",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class__BlockArgs_4sylnb_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$__ddbw4a_BlockArgs_xtuoz7',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_b9s2kt_raw;
 final _class__BlockArgs_b9s2kt = objc.getClass(
-  "_qonpt5_BlockArgs_xtuoz7",
+  "_ddbw4a_BlockArgs_xtuoz7",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_b9s2kt_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_1pl9qdv',
+  symbol: 'OBJC_CLASS_\$__ddbw4a_BlockArgs_1pl9qdv',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_ii17hk_raw;
 final _class__BlockArgs_ii17hk = objc.getClass(
-  "_qonpt5_BlockArgs_1pl9qdv",
+  "_ddbw4a_BlockArgs_1pl9qdv",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_ii17hk_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_pfv6jd',
+  symbol: 'OBJC_CLASS_\$__ddbw4a_BlockArgs_pfv6jd',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_iyog2s_raw;
 final _class__BlockArgs_iyog2s = objc.getClass(
-  "_qonpt5_BlockArgs_pfv6jd",
+  "_ddbw4a_BlockArgs_pfv6jd",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_iyog2s_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_1s56lr9',
+  symbol: 'OBJC_CLASS_\$__ddbw4a_BlockArgs_1s56lr9',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_k4je64_raw;
 final _class__BlockArgs_k4je64 = objc.getClass(
-  "_qonpt5_BlockArgs_1s56lr9",
+  "_ddbw4a_BlockArgs_1s56lr9",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_k4je64_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_pfv6jd',
+  symbol: 'OBJC_CLASS_\$__ddbw4a_BlockArgs_pfv6jd',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_rjexuj_raw;
+final _class__BlockArgs_rjexuj = objc.getClass(
+  "_ddbw4a_BlockArgs_pfv6jd",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class__BlockArgs_rjexuj_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$__ddbw4a_BlockArgs_pfv6jd',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_t18jcw_raw;
 final _class__BlockArgs_t18jcw = objc.getClass(
-  "_qonpt5_BlockArgs_pfv6jd",
+  "_ddbw4a_BlockArgs_pfv6jd",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_t18jcw_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_fgo1sw',
+  symbol: 'OBJC_CLASS_\$__ddbw4a_BlockArgs_fgo1sw',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_z38ldz_raw;
 final _class__BlockArgs_z38ldz = objc.getClass(
-  "_qonpt5_BlockArgs_fgo1sw",
+  "_ddbw4a_BlockArgs_fgo1sw",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_z38ldz_raw,
   ).cast(),
@@ -15020,6 +16964,38 @@ final _objc_msgSend_1okkq16 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
         objc.CGRect,
+      )
+    >();
+final _objc_msgSend_1p9tort = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        CMAcceleration Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      CMAcceleration Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_1p9tortStret = objc.msgSendStretPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<CMAcceleration>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<CMAcceleration>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
       )
     >();
 final _objc_msgSend_1pl9qdv = objc.msgSendPointer
@@ -16175,6 +18151,21 @@ final _objc_msgSend_o762yo = objc.msgSendPointer
         ffi.Pointer<objc.ObjCBlockImpl>,
       )
     >();
+final _objc_msgSend_ofvf0d = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.UnsignedLong Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
 final _objc_msgSend_pfv6jd = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -16247,6 +18238,27 @@ final _objc_msgSend_qpqgi7 = objc.msgSendPointer
         bool,
       )
     >();
+final _objc_msgSend_rp4g = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.UnsignedLong,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
 final _objc_msgSend_rtovu5 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -16313,6 +18325,23 @@ final _objc_msgSend_upnt70 = objc.msgSendPointer
       int Function(
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_ux34jh = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.UnsignedLong,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
       )
     >();
 final _objc_msgSend_xtuoz7 = objc.msgSendPointer
@@ -16390,6 +18419,11 @@ late final _sel_URLForUbiquityContainerIdentifier_ = objc.registerName(
 late final _sel_URLsForDirectory_inDomains_ = objc.registerName(
   "URLsForDirectory:inDomains:",
 );
+late final _sel_acceleration = objc.registerName("acceleration");
+late final _sel_accelerometerData = objc.registerName("accelerometerData");
+late final _sel_accelerometerUpdateInterval = objc.registerName(
+  "accelerometerUpdateInterval",
+);
 late final _sel_activateSceneSessionForRequest_errorHandler_ = objc
     .registerName("activateSceneSessionForRequest:errorHandler:");
 late final _sel_activeColorSpace = objc.registerName("activeColorSpace");
@@ -16438,6 +18472,9 @@ late final _sel_applicationSupportsShakeToEdit = objc.registerName(
 );
 late final _sel_arg0 = objc.registerName("arg0");
 late final _sel_arg1 = objc.registerName("arg1");
+late final _sel_attitudeReferenceFrame = objc.registerName(
+  "attitudeReferenceFrame",
+);
 late final _sel_attributesOfFileSystemForPath_error_ = objc.registerName(
   "attributesOfFileSystemForPath:error:",
 );
@@ -16459,6 +18496,9 @@ late final _sel_automaticallyAdjustsVideoHDREnabled = objc.registerName(
 );
 late final _sel_automaticallyEnablesLowLightBoostWhenAvailable = objc
     .registerName("automaticallyEnablesLowLightBoostWhenAvailable");
+late final _sel_availableAttitudeReferenceFrames = objc.registerName(
+  "availableAttitudeReferenceFrames",
+);
 late final _sel_availableReactionTypes = objc.registerName(
   "availableReactionTypes",
 );
@@ -16624,6 +18664,10 @@ late final _sel_delete_ = objc.registerName("delete:");
 late final _sel_destinationOfSymbolicLinkAtPath_error_ = objc.registerName(
   "destinationOfSymbolicLinkAtPath:error:",
 );
+late final _sel_deviceMotion = objc.registerName("deviceMotion");
+late final _sel_deviceMotionUpdateInterval = objc.registerName(
+  "deviceMotionUpdateInterval",
+);
 late final _sel_deviceType = objc.registerName("deviceType");
 late final _sel_deviceWhiteBalanceGains = objc.registerName(
   "deviceWhiteBalanceGains",
@@ -16656,6 +18700,7 @@ late final _sel_editingInteractionConfiguration = objc.registerName(
 late final _sel_enabledRemoteNotificationTypes = objc.registerName(
   "enabledRemoteNotificationTypes",
 );
+late final _sel_encodeWithCoder_ = objc.registerName("encodeWithCoder:");
 late final _sel_endBackgroundTask_ = objc.registerName("endBackgroundTask:");
 late final _sel_endGeneratingDeviceOrientationNotifications = objc.registerName(
   "endGeneratingDeviceOrientationNotifications",
@@ -16731,6 +18776,8 @@ late final _sel_getRelationship_ofDirectory_inDomain_toItemAtURL_error_ = objc
 late final _sel_grayWorldDeviceWhiteBalanceGains = objc.registerName(
   "grayWorldDeviceWhiteBalanceGains",
 );
+late final _sel_gyroData = objc.registerName("gyroData");
+late final _sel_gyroUpdateInterval = objc.registerName("gyroUpdateInterval");
 late final _sel_hasFlash = objc.registerName("hasFlash");
 late final _sel_hasMediaType_ = objc.registerName("hasMediaType:");
 late final _sel_hasTorch = objc.registerName("hasTorch");
@@ -16746,6 +18793,7 @@ late final _sel_ignoreSnapshotOnNextApplicationLaunch = objc.registerName(
 );
 late final _sel_increaseSize_ = objc.registerName("increaseSize:");
 late final _sel_init = objc.registerName("init");
+late final _sel_initWithCoder_ = objc.registerName("initWithCoder:");
 late final _sel_inputAccessoryView = objc.registerName("inputAccessoryView");
 late final _sel_inputAccessoryViewController = objc.registerName(
   "inputAccessoryViewController",
@@ -16754,6 +18802,12 @@ late final _sel_inputAssistantItem = objc.registerName("inputAssistantItem");
 late final _sel_inputSources = objc.registerName("inputSources");
 late final _sel_inputView = objc.registerName("inputView");
 late final _sel_inputViewController = objc.registerName("inputViewController");
+late final _sel_isAccelerometerActive = objc.registerName(
+  "isAccelerometerActive",
+);
+late final _sel_isAccelerometerAvailable = objc.registerName(
+  "isAccelerometerAvailable",
+);
 late final _sel_isAdjustingExposure = objc.registerName("isAdjustingExposure");
 late final _sel_isAdjustingFocus = objc.registerName("isAdjustingFocus");
 late final _sel_isAdjustingWhiteBalance = objc.registerName(
@@ -16788,6 +18842,12 @@ late final _sel_isConnected = objc.registerName("isConnected");
 late final _sel_isContinuityCamera = objc.registerName("isContinuityCamera");
 late final _sel_isDeletableFileAtPath_ = objc.registerName(
   "isDeletableFileAtPath:",
+);
+late final _sel_isDeviceMotionActive = objc.registerName(
+  "isDeviceMotionActive",
+);
+late final _sel_isDeviceMotionAvailable = objc.registerName(
+  "isDeviceMotionAvailable",
 );
 late final _sel_isEdgeLightActive = objc.registerName("isEdgeLightActive");
 late final _sel_isEdgeLightEnabled = objc.registerName("isEdgeLightEnabled");
@@ -16839,6 +18899,8 @@ late final _sel_isGeometricDistortionCorrectionSupported = objc.registerName(
 late final _sel_isGlobalToneMappingEnabled = objc.registerName(
   "isGlobalToneMappingEnabled",
 );
+late final _sel_isGyroActive = objc.registerName("isGyroActive");
+late final _sel_isGyroAvailable = objc.registerName("isGyroAvailable");
 late final _sel_isIdleTimerDisabled = objc.registerName("isIdleTimerDisabled");
 late final _sel_isIgnoringInteractionEvents = objc.registerName(
   "isIgnoringInteractionEvents",
@@ -16856,6 +18918,12 @@ late final _sel_isLowLightBoostEnabled = objc.registerName(
 );
 late final _sel_isLowLightBoostSupported = objc.registerName(
   "isLowLightBoostSupported",
+);
+late final _sel_isMagnetometerActive = objc.registerName(
+  "isMagnetometerActive",
+);
+late final _sel_isMagnetometerAvailable = objc.registerName(
+  "isMagnetometerAvailable",
 );
 late final _sel_isMultitaskingSupported = objc.registerName(
   "isMultitaskingSupported",
@@ -16934,6 +19002,10 @@ late final _sel_localizedModel = objc.registerName("localizedModel");
 late final _sel_localizedName = objc.registerName("localizedName");
 late final _sel_lockForConfiguration_ = objc.registerName(
   "lockForConfiguration:",
+);
+late final _sel_magnetometerData = objc.registerName("magnetometerData");
+late final _sel_magnetometerUpdateInterval = objc.registerName(
+  "magnetometerUpdateInterval",
 );
 late final _sel_makeTextWritingDirectionLeftToRight_ = objc.registerName(
   "makeTextWritingDirectionLeftToRight:",
@@ -17127,6 +19199,9 @@ late final _sel_sendAction_to_from_forEvent_ = objc.registerName(
   "sendAction:to:from:forEvent:",
 );
 late final _sel_sendEvent_ = objc.registerName("sendEvent:");
+late final _sel_setAccelerometerUpdateInterval_ = objc.registerName(
+  "setAccelerometerUpdateInterval:",
+);
 late final _sel_setActiveColorSpace_ = objc.registerName(
   "setActiveColorSpace:",
 );
@@ -17199,6 +19274,9 @@ late final _sel_setCinematicVideoTrackingFocusWithDetectedObjectID_focusMode_ =
       "setCinematicVideoTrackingFocusWithDetectedObjectID:focusMode:",
     );
 late final _sel_setDelegate_ = objc.registerName("setDelegate:");
+late final _sel_setDeviceMotionUpdateInterval_ = objc.registerName(
+  "setDeviceMotionUpdateInterval:",
+);
 late final _sel_setDynamicAspectRatio_completionHandler_ = objc.registerName(
   "setDynamicAspectRatio:completionHandler:",
 );
@@ -17239,11 +19317,17 @@ late final _sel_setGeometricDistortionCorrectionEnabled_ = objc.registerName(
 late final _sel_setGlobalToneMappingEnabled_ = objc.registerName(
   "setGlobalToneMappingEnabled:",
 );
+late final _sel_setGyroUpdateInterval_ = objc.registerName(
+  "setGyroUpdateInterval:",
+);
 late final _sel_setIdleTimerDisabled_ = objc.registerName(
   "setIdleTimerDisabled:",
 );
 late final _sel_setKeepAliveTimeout_handler_ = objc.registerName(
   "setKeepAliveTimeout:handler:",
+);
+late final _sel_setMagnetometerUpdateInterval_ = objc.registerName(
+  "setMagnetometerUpdateInterval:",
 );
 late final _sel_setMinimumBackgroundFetchInterval_ = objc.registerName(
   "setMinimumBackgroundFetchInterval:",
@@ -17274,6 +19358,9 @@ late final _sel_setScheduledLocalNotifications_ = objc.registerName(
   "setScheduledLocalNotifications:",
 );
 late final _sel_setShortcutItems_ = objc.registerName("setShortcutItems:");
+late final _sel_setShowsDeviceMovementDisplay_ = objc.registerName(
+  "setShowsDeviceMovementDisplay:",
+);
 late final _sel_setSmoothAutoFocusEnabled_ = objc.registerName(
   "setSmoothAutoFocusEnabled:",
 );
@@ -17329,13 +19416,41 @@ late final _sel_showSystemUserInterface_ = objc.registerName(
   "showSystemUserInterface:",
 );
 late final _sel_showWritingTools_ = objc.registerName("showWritingTools:");
+late final _sel_showsDeviceMovementDisplay = objc.registerName(
+  "showsDeviceMovementDisplay",
+);
 late final _sel_smartFramingMonitor = objc.registerName("smartFramingMonitor");
 late final _sel_spatialCaptureDiscomfortReasons = objc.registerName(
   "spatialCaptureDiscomfortReasons",
 );
+late final _sel_startAccelerometerUpdates = objc.registerName(
+  "startAccelerometerUpdates",
+);
+late final _sel_startAccelerometerUpdatesToQueue_withHandler_ = objc
+    .registerName("startAccelerometerUpdatesToQueue:withHandler:");
+late final _sel_startDeviceMotionUpdates = objc.registerName(
+  "startDeviceMotionUpdates",
+);
+late final _sel_startDeviceMotionUpdatesToQueue_withHandler_ = objc
+    .registerName("startDeviceMotionUpdatesToQueue:withHandler:");
+late final _sel_startDeviceMotionUpdatesUsingReferenceFrame_ = objc
+    .registerName("startDeviceMotionUpdatesUsingReferenceFrame:");
+late final _sel_startDeviceMotionUpdatesUsingReferenceFrame_toQueue_withHandler_ =
+    objc.registerName(
+      "startDeviceMotionUpdatesUsingReferenceFrame:toQueue:withHandler:",
+    );
 late final _sel_startDownloadingUbiquitousItemAtURL_error_ = objc.registerName(
   "startDownloadingUbiquitousItemAtURL:error:",
 );
+late final _sel_startGyroUpdates = objc.registerName("startGyroUpdates");
+late final _sel_startGyroUpdatesToQueue_withHandler_ = objc.registerName(
+  "startGyroUpdatesToQueue:withHandler:",
+);
+late final _sel_startMagnetometerUpdates = objc.registerName(
+  "startMagnetometerUpdates",
+);
+late final _sel_startMagnetometerUpdatesToQueue_withHandler_ = objc
+    .registerName("startMagnetometerUpdatesToQueue:withHandler:");
 late final _sel_statusBarFrame = objc.registerName("statusBarFrame");
 late final _sel_statusBarOrientation = objc.registerName(
   "statusBarOrientation",
@@ -17344,6 +19459,16 @@ late final _sel_statusBarOrientationAnimationDuration = objc.registerName(
   "statusBarOrientationAnimationDuration",
 );
 late final _sel_statusBarStyle = objc.registerName("statusBarStyle");
+late final _sel_stopAccelerometerUpdates = objc.registerName(
+  "stopAccelerometerUpdates",
+);
+late final _sel_stopDeviceMotionUpdates = objc.registerName(
+  "stopDeviceMotionUpdates",
+);
+late final _sel_stopGyroUpdates = objc.registerName("stopGyroUpdates");
+late final _sel_stopMagnetometerUpdates = objc.registerName(
+  "stopMagnetometerUpdates",
+);
 late final _sel_stringWithFileSystemRepresentation_length_ = objc.registerName(
   "stringWithFileSystemRepresentation:length:",
 );
@@ -17366,6 +19491,9 @@ late final _sel_supportsAlternateIcons = objc.registerName(
 late final _sel_supportsMultipleScenes = objc.registerName(
   "supportsMultipleScenes",
 );
+late final _sel_supportsSecureCoding = objc.registerName(
+  "supportsSecureCoding",
+);
 late final _sel_systemName = objc.registerName("systemName");
 late final _sel_systemPreferredCamera = objc.registerName(
   "systemPreferredCamera",
@@ -17382,6 +19510,7 @@ late final _sel_textInputContextIdentifier = objc.registerName(
   "textInputContextIdentifier",
 );
 late final _sel_textInputMode = objc.registerName("textInputMode");
+late final _sel_timestamp = objc.registerName("timestamp");
 late final _sel_toggleBoldface_ = objc.registerName("toggleBoldface:");
 late final _sel_toggleInspector_ = objc.registerName("toggleInspector:");
 late final _sel_toggleItalics_ = objc.registerName("toggleItalics:");

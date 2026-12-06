@@ -13,6 +13,7 @@ class MainActivity : FlutterActivity() {
     AppPathsMethodChannel.register(flutterEngine, applicationContext)
     UrlLauncherMethodChannel.register(flutterEngine, applicationContext)
     PermissionsMethodChannel.register(flutterEngine, this)
+    AccelerometerEventChannel.register(flutterEngine, applicationContext)
     KeyValueStoreMethodChannel.register(flutterEngine, applicationContext)
 
     // 기능 #5 — Pigeon Native Interop 호스트 구현 등록.

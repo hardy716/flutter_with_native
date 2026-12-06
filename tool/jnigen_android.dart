@@ -52,6 +52,14 @@ Future<void> main(List<String> args) async {
         'androidx.core.app.ActivityCompat',
         'android.Manifest',
         'android.app.Activity',
+
+        // #8 센서 스트림 — SensorEventListener 는 '내가 넘기는' 인터페이스라
+        // JNIgen 이 Dart 구현체를 만들 수 있다. 권한(#7)의 Activity 콜백과
+        // 다른 점이 바로 이것이다.
+        'android.hardware.SensorManager',
+        'android.hardware.Sensor',
+        'android.hardware.SensorEvent',
+        'android.hardware.SensorEventListener',
       ],
     ),
   ).generate();

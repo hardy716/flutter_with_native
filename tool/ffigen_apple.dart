@@ -38,6 +38,9 @@ const Map<String, String> _entryPoints = <String, String>{
   'UIApplication': '$_frameworks/UIKit.framework/Headers/UIApplication.h',
   // #7 권한 — 카메라 권한 상태는 AVCaptureDevice 로 읽는다
   'AVCaptureDevice': '$_frameworks/AVFoundation.framework/Headers/AVCaptureDevice.h',
+  // #8 센서 스트림 — CoreMotion. iOS 시뮬레이터에는 가속도계가 없어서
+  // isAccelerometerAvailable 이 false 다.
+  'CMMotionManager': '$_frameworks/CoreMotion.framework/Headers/CMMotionManager.h',
 };
 
 /// Dart 바인딩을 생성할 Objective-C 인터페이스.
@@ -50,6 +53,9 @@ const Set<String> _includedInterfaces = <String>{
   'NSFileManager', // #3
   'UIApplication', // #4
   'AVCaptureDevice', // #7
+  'CMMotionManager', // #8
+  'CMAccelerometerData', // #8
+  'CMLogItem', // #8
 };
 
 /// 값을 써야 하는 열거형.

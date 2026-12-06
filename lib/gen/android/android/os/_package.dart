@@ -4,6 +4,7 @@ export 'Bundle.dart';
 export 'CancellationSignal.dart';
 export 'Handler.dart';
 export 'Looper.dart';
+export 'MemoryFile.dart';
 export 'OutcomeReceiver.dart';
 export 'Parcel.dart';
 export 'ParcelFileDescriptor.dart';

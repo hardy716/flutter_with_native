@@ -20,6 +20,7 @@ import UIKit
     AppPathsMethodChannel.register(messenger: messenger)
     UrlLauncherMethodChannel.register(messenger: messenger)
     PermissionsMethodChannel.register(messenger: messenger)
+    AccelerometerEventChannel.register(messenger: messenger)
     KeyValueStoreMethodChannel.register(messenger: messenger)
 
     // 기능 #5 — Pigeon Native Interop 호스트 구현 등록.

@@ -7,6 +7,7 @@ import 'features/f04_url_launcher/url_launcher_page.dart';
 import 'features/f05_key_value_store/key_value_store_page.dart';
 import 'features/f06_secure_storage/secure_storage_page.dart';
 import 'features/f07_permissions/permissions_page.dart';
+import 'features/f08_sensor_stream/sensor_stream_page.dart';
 
 void main() {
   runApp(const FlutterWithNativeApp());
@@ -68,6 +69,11 @@ class FeatureListPage extends StatelessWidget {
         title: PermissionsPage.routeTitle,
         subtitle: 'Bottom-up 한계 · Activity 콜백을 잡을 수 없다',
         build: (_) => const PermissionsPage(),
+      ),
+      (
+        title: SensorStreamPage.routeTitle,
+        subtitle: 'Pigeon NI 불가 · EventChannel vs Bottom-up',
+        build: (_) => const SensorStreamPage(),
       ),
     ];
 

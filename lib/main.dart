@@ -8,6 +8,7 @@ import 'features/f05_key_value_store/key_value_store_page.dart';
 import 'features/f06_secure_storage/secure_storage_page.dart';
 import 'features/f07_permissions/permissions_page.dart';
 import 'features/f08_sensor_stream/sensor_stream_page.dart';
+import 'features/f09_image_processor/image_processor_page.dart';
 
 void main() {
   runApp(const FlutterWithNativeApp());
@@ -74,6 +75,11 @@ class FeatureListPage extends StatelessWidget {
         title: SensorStreamPage.routeTitle,
         subtitle: 'Pigeon NI 불가 · EventChannel vs Bottom-up',
         build: (_) => const SensorStreamPage(),
+      ),
+      (
+        title: ImageProcessorPage.routeTitle,
+        subtitle: 'Top-down · 대용량 Uint8List + Background Isolate',
+        build: (_) => const ImageProcessorPage(),
       ),
     ];
 

@@ -21,6 +21,7 @@ import UIKit
     UrlLauncherMethodChannel.register(messenger: messenger)
     PermissionsMethodChannel.register(messenger: messenger)
     AccelerometerEventChannel.register(messenger: messenger)
+    ImageProcessorMethodChannel.register(messenger: messenger)
     KeyValueStoreMethodChannel.register(messenger: messenger)
 
     // 기능 #5 — Pigeon Native Interop 호스트 구현 등록.
@@ -35,6 +36,11 @@ import UIKit
     // 기능 #6 — Pigeon Native Interop, @async (async throws) 구현
     if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "SecureStorageApi") {
       SecureStorageApiSetup.register(api: SecureStorageImpl(), registrar: registrar)
+    }
+
+    // 기능 #9 — Pigeon Native Interop, 대용량 바이트 전달
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "ImageProcessorApi") {
+      ImageProcessorApiSetup.register(api: ImageProcessorImpl(), registrar: registrar)
     }
   }
 }

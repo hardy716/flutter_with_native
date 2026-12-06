@@ -304,31 +304,36 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 #if defined(__OBJC__)
 
 @class NSString;
-@class SecureStoragePigeonError;
+@class NSData;
+@class ImageProcessorPigeonError;
 @class NSNumber;
-/// Generated setup class from Pigeon to register implemented SecureStorageApi classes.
-SWIFT_CLASS("_TtC6Runner21SecureStorageApiSetup")
-@interface SecureStorageApiSetup : NSObject
+/// Generated setup class from Pigeon to register implemented ImageProcessorApi classes.
+SWIFT_CLASS("_TtC6Runner22ImageProcessorApiSetup")
+@interface ImageProcessorApiSetup : NSObject
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 /// Returns the instance generated Dart code should use for <code>name</code> (or the default
 /// instance).
 /// Prefers the most recent registration whose engine key is <code>engineId</code>, then
 /// <code>affinityKey</code>, then the most recent registration. <code>Int64.min</code> means unknown.
-+ (SecureStorageApiSetup * _Nullable)pigeonResolveInstanceWithEngineId:(int64_t)engineId affinityKey:(int64_t)affinityKey name:(NSString * _Nonnull)name SWIFT_WARN_UNUSED_RESULT;
++ (ImageProcessorApiSetup * _Nullable)pigeonResolveInstanceWithEngineId:(int64_t)engineId affinityKey:(int64_t)affinityKey name:(NSString * _Nonnull)name SWIFT_WARN_UNUSED_RESULT;
 /// Returns the engine key <code>instance</code> was registered with, or <code>Int64.min</code> if unknown.
-+ (int64_t)pigeonEngineKeyOf:(SecureStorageApiSetup * _Nonnull)instance SWIFT_WARN_UNUSED_RESULT;
-/// 값을 암호화해 저장한다.
-- (void)writeWithKey:(NSString * _Nonnull)keyArg value:(NSString * _Nonnull)valueArg wrappedError:(SecureStoragePigeonError * _Nonnull)wrappedError completionHandler:(void (^ _Nonnull)(void))completionHandler;
-/// 값을 복호화해 읽는다. 없으면 null.
-- (void)readWithKey:(NSString * _Nonnull)keyArg wrappedError:(SecureStoragePigeonError * _Nonnull)wrappedError completionHandler:(void (^ _Nonnull)(NSString * _Nullable))completionHandler;
-/// 키를 지운다. 없던 키면 false.
-- (void)deleteWithKey:(NSString * _Nonnull)keyArg wrappedError:(SecureStoragePigeonError * _Nonnull)wrappedError completionHandler:(void (^ _Nonnull)(NSNumber * _Nullable))completionHandler;
-/// 이 앱이 저장한 항목을 전부 지운다. 지운 개수를 돌려준다.
-- (void)deleteAllWithWrappedError:(SecureStoragePigeonError * _Nonnull)wrappedError completionHandler:(void (^ _Nonnull)(NSNumber * _Nullable))completionHandler;
++ (int64_t)pigeonEngineKeyOf:(ImageProcessorApiSetup * _Nonnull)instance SWIFT_WARN_UNUSED_RESULT;
+/// RGBA 바이트 배열을 그레이스케일로 바꿔 돌려준다.
+/// 들어가는 것도 나오는 것도 큰 <code>Uint8List</code> 다. 경계를 왕복하는 데이터가
+/// 가장 많은 경우다.
+- (NSData * _Nullable)grayscaleWithRgba:(NSData * _Nonnull)rgbaArg wrappedError:(ImageProcessorPigeonError * _Nonnull)wrappedError SWIFT_WARN_UNUSED_RESULT;
+/// 입력을 그대로 돌려준다.
+/// 네이티브 연산이 사실상 없으므로 측정값이 거의 전부 <em>전송 비용</em>이다.
+/// grayscale 과 비교하면 “연산이 비용을 얼마나 덮는지”를 분리해 볼 수 있다.
+- (NSData * _Nullable)echoBytesWithData:(NSData * _Nonnull)dataArg wrappedError:(ImageProcessorPigeonError * _Nonnull)wrappedError SWIFT_WARN_UNUSED_RESULT;
+/// 평균 밝기만 돌려준다.
+/// 들어가는 데이터는 크지만 나오는 것은 <code>double</code> 하나다. 입력만 큰 경우와
+/// 왕복 모두 큰 경우를 나눠 보기 위해 둔다.
+- (NSNumber * _Nullable)averageLuminanceWithRgba:(NSData * _Nonnull)rgbaArg wrappedError:(ImageProcessorPigeonError * _Nonnull)wrappedError SWIFT_WARN_UNUSED_RESULT;
 @end
 
-SWIFT_CLASS("_TtC6Runner26SecureStorageNumberWrapper")
-@interface SecureStorageNumberWrapper : NSObject <NSCopying>
+SWIFT_CLASS("_TtC6Runner27ImageProcessorNumberWrapper")
+@interface ImageProcessorNumberWrapper : NSObject <NSCopying>
 - (nonnull instancetype)initWithNumber:(NSNumber * _Nonnull)number type:(NSInteger)type OBJC_DESIGNATED_INITIALIZER;
 - (id _Nonnull)copyWithZone:(struct _NSZone * _Nullable)zone SWIFT_WARN_UNUSED_RESULT;
 @property (nonatomic, strong) NSNumber * _Nonnull number;
@@ -340,8 +345,8 @@ SWIFT_CLASS("_TtC6Runner26SecureStorageNumberWrapper")
 @end
 
 /// Error class for passing custom error details to Dart side.
-SWIFT_CLASS("_TtC6Runner24SecureStoragePigeonError")
-@interface SecureStoragePigeonError : NSObject
+SWIFT_CLASS("_TtC6Runner25ImageProcessorPigeonError")
+@interface ImageProcessorPigeonError : NSObject
 @property (nonatomic, copy) NSString * _Nullable code;
 @property (nonatomic, copy) NSString * _Nullable message;
 @property (nonatomic, copy) NSString * _Nullable details;
@@ -349,14 +354,13 @@ SWIFT_CLASS("_TtC6Runner24SecureStoragePigeonError")
 - (nonnull instancetype)initWithCode:(NSString * _Nullable)code message:(NSString * _Nullable)message details:(NSString * _Nullable)details OBJC_DESIGNATED_INITIALIZER;
 @end
 
-SWIFT_CLASS("_TtC6Runner31SecureStoragePigeonInternalNull")
-@interface SecureStoragePigeonInternalNull : NSObject
+SWIFT_CLASS("_TtC6Runner32ImageProcessorPigeonInternalNull")
+@interface ImageProcessorPigeonInternalNull : NSObject
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
-@class NSData;
-SWIFT_CLASS("_TtC6Runner28SecureStoragePigeonTypedData")
-@interface SecureStoragePigeonTypedData : NSObject
+SWIFT_CLASS("_TtC6Runner29ImageProcessorPigeonTypedData")
+@interface ImageProcessorPigeonTypedData : NSObject
 @property (nonatomic, readonly, strong) NSData * _Nonnull data;
 @property (nonatomic, readonly) NSInteger type;
 - (nonnull instancetype)initWithData:(NSData * _Nonnull)data type:(NSInteger)type OBJC_DESIGNATED_INITIALIZER;

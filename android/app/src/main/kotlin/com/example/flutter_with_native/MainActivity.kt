@@ -14,6 +14,7 @@ class MainActivity : FlutterActivity() {
     UrlLauncherMethodChannel.register(flutterEngine, applicationContext)
     PermissionsMethodChannel.register(flutterEngine, this)
     AccelerometerEventChannel.register(flutterEngine, applicationContext)
+    ImageProcessorMethodChannel.register(flutterEngine)
     KeyValueStoreMethodChannel.register(flutterEngine, applicationContext)
 
     // 기능 #5 — Pigeon Native Interop 호스트 구현 등록.
@@ -31,6 +32,9 @@ class MainActivity : FlutterActivity() {
       SecureStorageImpl(applicationContext),
       flutterEngine,
     )
+
+    // 기능 #9 — Pigeon Native Interop, 대용량 바이트 전달
+    ImageProcessorApiRegistrar().register(ImageProcessorImpl(), flutterEngine)
   }
 
   /**

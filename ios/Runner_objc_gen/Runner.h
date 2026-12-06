@@ -304,36 +304,58 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 #if defined(__OBJC__)
 
 @class NSString;
-@class NSData;
-@class ImageProcessorPigeonError;
+@class ConnectivityPigeonError;
 @class NSNumber;
-/// Generated setup class from Pigeon to register implemented ImageProcessorApi classes.
-SWIFT_CLASS("_TtC6Runner22ImageProcessorApiSetup")
-@interface ImageProcessorApiSetup : NSObject
+/// Generated setup class from Pigeon to register implemented ConnectivityApi classes.
+SWIFT_CLASS("_TtC6Runner20ConnectivityApiSetup")
+@interface ConnectivityApiSetup : NSObject
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 /// Returns the instance generated Dart code should use for <code>name</code> (or the default
 /// instance).
 /// Prefers the most recent registration whose engine key is <code>engineId</code>, then
 /// <code>affinityKey</code>, then the most recent registration. <code>Int64.min</code> means unknown.
-+ (ImageProcessorApiSetup * _Nullable)pigeonResolveInstanceWithEngineId:(int64_t)engineId affinityKey:(int64_t)affinityKey name:(NSString * _Nonnull)name SWIFT_WARN_UNUSED_RESULT;
++ (ConnectivityApiSetup * _Nullable)pigeonResolveInstanceWithEngineId:(int64_t)engineId affinityKey:(int64_t)affinityKey name:(NSString * _Nonnull)name SWIFT_WARN_UNUSED_RESULT;
 /// Returns the engine key <code>instance</code> was registered with, or <code>Int64.min</code> if unknown.
-+ (int64_t)pigeonEngineKeyOf:(ImageProcessorApiSetup * _Nonnull)instance SWIFT_WARN_UNUSED_RESULT;
-/// RGBA 바이트 배열을 그레이스케일로 바꿔 돌려준다.
-/// 들어가는 것도 나오는 것도 큰 <code>Uint8List</code> 다. 경계를 왕복하는 데이터가
-/// 가장 많은 경우다.
-- (NSData * _Nullable)grayscaleWithRgba:(NSData * _Nonnull)rgbaArg wrappedError:(ImageProcessorPigeonError * _Nonnull)wrappedError SWIFT_WARN_UNUSED_RESULT;
-/// 입력을 그대로 돌려준다.
-/// 네이티브 연산이 사실상 없으므로 측정값이 거의 전부 <em>전송 비용</em>이다.
-/// grayscale 과 비교하면 “연산이 비용을 얼마나 덮는지”를 분리해 볼 수 있다.
-- (NSData * _Nullable)echoBytesWithData:(NSData * _Nonnull)dataArg wrappedError:(ImageProcessorPigeonError * _Nonnull)wrappedError SWIFT_WARN_UNUSED_RESULT;
-/// 평균 밝기만 돌려준다.
-/// 들어가는 데이터는 크지만 나오는 것은 <code>double</code> 하나다. 입력만 큰 경우와
-/// 왕복 모두 큰 경우를 나눠 보기 위해 둔다.
-- (NSNumber * _Nullable)averageLuminanceWithRgba:(NSData * _Nonnull)rgbaArg wrappedError:(ImageProcessorPigeonError * _Nonnull)wrappedError SWIFT_WARN_UNUSED_RESULT;
++ (int64_t)pigeonEngineKeyOf:(ConnectivityApiSetup * _Nonnull)instance SWIFT_WARN_UNUSED_RESULT;
+/// 지금 연결 상태를 한 번 읽는다.
+- (NSNumber * _Nullable)currentWithWrappedError:(ConnectivityPigeonError * _Nonnull)wrappedError SWIFT_WARN_UNUSED_RESULT;
+/// 감시를 시작한다. 시작 직후 현재 상태로 한 번 콜백이 온다.
+- (void)startMonitoringWithWrappedError:(ConnectivityPigeonError * _Nonnull)wrappedError;
+/// 감시를 멈춘다.
+- (void)stopMonitoringWithWrappedError:(ConnectivityPigeonError * _Nonnull)wrappedError;
 @end
 
-SWIFT_CLASS("_TtC6Runner27ImageProcessorNumberWrapper")
-@interface ImageProcessorNumberWrapper : NSObject <NSCopying>
+/// 네이티브가 Dart 를 부르는 쪽.
+/// Generated protocol from Pigeon that represents Flutter messages that can be called from Swift.
+SWIFT_PROTOCOL("_TtP6Runner24ConnectivityEventsBridge_")
+@protocol ConnectivityEventsBridge
+/// 연결 상태가 바뀌었다.
+/// <code>@async</code> 를 붙여 봤지만 Android 의 동작은 달라지지 않았다. Pigeon 이
+/// 생성하는 JNI 브릿지는 <code>onStatusChanged$async</code> 를 켜지 않아서
+/// (<code>[if ($impl.onStatusChanged$async) r'onStatusChanged(J)V']</code> 가 항상
+/// 거짓), 어느 쪽이든 동기 콜백이 된다. 자세한 내용은
+/// docs/findings/f10-connectivity.md 참조.
+- (void)onStatusChangedWithStatus:(int64_t)statusArg error:(ConnectivityPigeonError * _Nonnull)error;
+@end
+
+SWIFT_CLASS("_TtC6Runner27ConnectivityEventsRegistrar")
+@interface ConnectivityEventsRegistrar : NSObject
+/// Registers the Dart implementation <code>api</code> under <code>name</code> (or the default instance
+/// when <code>name</code> is omitted).
+/// Called by generated Dart code. <code>engineId</code> and <code>affinityKey</code> identify the engine
+/// that registered <code>api</code>, or are <code>Int64.min</code> when unknown.
+/// Registering an instance that is already registered under <code>name</code> updates its
+/// keys and keeps its position.
++ (void)registerInstanceWithApi:(id <ConnectivityEventsBridge> _Nonnull)api engineId:(int64_t)engineId affinityKey:(int64_t)affinityKey name:(NSString * _Nonnull)name;
+/// Removes <code>api</code> from the registrations under <code>name</code> (or the default instance
+/// when <code>name</code> is omitted), leaving other registrations in place.
+/// Instances are matched by identity. Does nothing if <code>api</code> is not registered.
++ (void)unregisterInstanceWithApi:(id <ConnectivityEventsBridge> _Nonnull)api name:(NSString * _Nonnull)name;
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@end
+
+SWIFT_CLASS("_TtC6Runner25ConnectivityNumberWrapper")
+@interface ConnectivityNumberWrapper : NSObject <NSCopying>
 - (nonnull instancetype)initWithNumber:(NSNumber * _Nonnull)number type:(NSInteger)type OBJC_DESIGNATED_INITIALIZER;
 - (id _Nonnull)copyWithZone:(struct _NSZone * _Nullable)zone SWIFT_WARN_UNUSED_RESULT;
 @property (nonatomic, strong) NSNumber * _Nonnull number;
@@ -345,8 +367,8 @@ SWIFT_CLASS("_TtC6Runner27ImageProcessorNumberWrapper")
 @end
 
 /// Error class for passing custom error details to Dart side.
-SWIFT_CLASS("_TtC6Runner25ImageProcessorPigeonError")
-@interface ImageProcessorPigeonError : NSObject
+SWIFT_CLASS("_TtC6Runner23ConnectivityPigeonError")
+@interface ConnectivityPigeonError : NSObject
 @property (nonatomic, copy) NSString * _Nullable code;
 @property (nonatomic, copy) NSString * _Nullable message;
 @property (nonatomic, copy) NSString * _Nullable details;
@@ -354,19 +376,28 @@ SWIFT_CLASS("_TtC6Runner25ImageProcessorPigeonError")
 - (nonnull instancetype)initWithCode:(NSString * _Nullable)code message:(NSString * _Nullable)message details:(NSString * _Nullable)details OBJC_DESIGNATED_INITIALIZER;
 @end
 
-SWIFT_CLASS("_TtC6Runner32ImageProcessorPigeonInternalNull")
-@interface ImageProcessorPigeonInternalNull : NSObject
+SWIFT_CLASS("_TtC6Runner30ConnectivityPigeonInternalNull")
+@interface ConnectivityPigeonInternalNull : NSObject
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
-SWIFT_CLASS("_TtC6Runner29ImageProcessorPigeonTypedData")
-@interface ImageProcessorPigeonTypedData : NSObject
+@class NSData;
+SWIFT_CLASS("_TtC6Runner27ConnectivityPigeonTypedData")
+@interface ConnectivityPigeonTypedData : NSObject
 @property (nonatomic, readonly, strong) NSData * _Nonnull data;
 @property (nonatomic, readonly) NSInteger type;
 - (nonnull instancetype)initWithData:(NSData * _Nonnull)data type:(NSInteger)type OBJC_DESIGNATED_INITIALIZER;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
+
+/// 네트워크 연결 종류.
+typedef SWIFT_ENUM(NSInteger, NetworkStatus, closed) {
+  NetworkStatusNone = 0,
+  NetworkStatusWifi = 1,
+  NetworkStatusCellular = 2,
+  NetworkStatusOther = 3,
+};
 
 #endif
 #if __has_attribute(external_source_symbol)

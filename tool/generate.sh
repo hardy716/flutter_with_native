@@ -23,7 +23,14 @@ dart run tool/jnigen_android.dart
 dart run tool/ffigen_apple.dart
 
 echo "==> 3/4  Kotlin 컴파일 (Pigeon 의 JNIgen 단계가 읽을 .class 생성)"
-flutter build apk --release
+# `flutter build apk` 가 아니라 gradle 태스크를 직접 부른다.
+#
+# 스키마의 시그니처 모양을 바꾸면(예: @async 추가/제거) 생성 파일 둘의
+# 세대가 잠시 어긋난다. native_interop.g.dart 는 새 스키마로, g.jni.dart 는
+# 이전에 컴파일된 Kotlin 으로 생성되기 때문이다. 이 상태에서
+# `flutter build apk` 를 돌리면 Dart 컴파일이 먼저 실패해 교착에 빠진다.
+# compileReleaseKotlin 은 Dart 를 건드리지 않는다.
+(cd android && ./gradlew compileReleaseKotlin -q)
 
 echo "==> 4/4  Top-down 바인딩 (Pigeon Native Interop)"
 if compgen -G "pigeons/*.dart" > /dev/null; then

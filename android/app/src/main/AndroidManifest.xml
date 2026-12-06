@@ -8,6 +8,10 @@
          성격이다. permission_handler 도 같은 선언을 요구한다. -->
     <uses-permission android:name="android.permission.CAMERA"/>
 
+    <!-- 기능 #10 연결 상태. ConnectivityManager 조회에 필요하다.
+         런타임 권한이 아니라 설치 시 부여되는 일반 권한이다. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+
     <application
         android:label="flutter_with_native"
         android:name="${applicationName}"

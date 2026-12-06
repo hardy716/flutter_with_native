@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'features/f01_device_info/device_info_page.dart';
+import 'features/f02_package_info/package_info_page.dart';
 
 void main() {
   runApp(const FlutterWithNativeApp());
@@ -32,6 +33,11 @@ class FeatureListPage extends StatelessWidget {
         title: DeviceInfoPage.routeTitle,
         subtitle: 'Bottom-up · android.os.Build / UIDevice',
         build: (_) => const DeviceInfoPage(),
+      ),
+      (
+        title: PackageInfoPage.routeTitle,
+        subtitle: 'Bottom-up · Context/PackageManager / NSBundle',
+        build: (_) => const PackageInfoPage(),
       ),
     ];
 

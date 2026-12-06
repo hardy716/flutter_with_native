@@ -1,5 +1,5 @@
 // AUTO GENERATED — 직접 수정하지 말 것.
-// 재생성: dart run tool/ffigen_device_info.dart
+// 재생성: dart run tool/ffigen_apple.dart
 // coverage:ignore-file
 
 // AUTO GENERATED FILE, DO NOT EDIT.
@@ -12,6 +12,48 @@ import 'package:objective_c/objective_c.dart' as objc;
 import 'package:ffi/ffi.dart' as pkg_ffi;
 
 const _$objcVersionCheck = objc.ObjCVersionCheck(9, 6);
+
+/// NSBundleResourceRequestAdditions
+extension NSBundleResourceRequestAdditions on objc.NSBundle {
+  /// preservationPriorityForTag:
+  double preservationPriorityForTag(objc.NSString tag) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = tag.ref;
+    objc.checkOsVersionInternal(
+      'NSBundle.preservationPriorityForTag:',
+      iOS: (false, (9, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_mabicuFpret(
+            _$$ref.pointer,
+            _sel_preservationPriorityForTag_,
+            _$$ref$1.pointer,
+          )
+        : _objc_msgSend_mabicu(
+            _$$ref.pointer,
+            _sel_preservationPriorityForTag_,
+            _$$ref$1.pointer,
+          );
+  }
+
+  /// setPreservationPriority:forTags:
+  void setPreservationPriority(double priority, {required objc.NSSet forTags}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = forTags.ref;
+    objc.checkOsVersionInternal(
+      'NSBundle.setPreservationPriority:forTags:',
+      iOS: (false, (9, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_130mcug(
+      _$$ref.pointer,
+      _sel_setPreservationPriority_forTags_,
+      priority,
+      _$$ref$1.pointer,
+    );
+  }
+}
 
 /// WARNING: NSUUID is a stub. To generate bindings for this class, include
 /// NSUUID in your config's objc-interfaces list.
@@ -407,6 +449,14 @@ enum UIUserInterfaceIdiom {
   };
 }
 
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(symbol: 'OBJC_CLASS_\$_NSBundle')
+external ffi.Pointer<objc.ObjCObjectImpl> _class_NSBundle_raw;
+final _class_NSBundle = objc.getClass(
+  "NSBundle",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class_NSBundle_raw,
+  ).cast(),
+);
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(symbol: 'OBJC_CLASS_\$_UIDevice')
 external ffi.Pointer<objc.ObjCObjectImpl> _class_UIDevice_raw;
 final _class_UIDevice = objc.getClass(
@@ -415,6 +465,25 @@ final _class_UIDevice = objc.getClass(
     _class_UIDevice_raw,
   ).cast(),
 );
+final _objc_msgSend_130mcug = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Double,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        double,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
 final _objc_msgSend_151sglz = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -571,6 +640,40 @@ final _objc_msgSend_91o635 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
       )
     >();
+final _objc_msgSend_mabicu = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Double Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      double Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
+final _objc_msgSend_mabicuFpret = objc.msgSendFpretPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Double Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      double Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
 final _objc_msgSend_rtovu5 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -617,9 +720,15 @@ late final _sel_name = objc.registerName("name");
 late final _sel_new = objc.registerName("new");
 late final _sel_orientation = objc.registerName("orientation");
 late final _sel_playInputClick = objc.registerName("playInputClick");
+late final _sel_preservationPriorityForTag_ = objc.registerName(
+  "preservationPriorityForTag:",
+);
 late final _sel_proximityState = objc.registerName("proximityState");
 late final _sel_setBatteryMonitoringEnabled_ = objc.registerName(
   "setBatteryMonitoringEnabled:",
+);
+late final _sel_setPreservationPriority_forTags_ = objc.registerName(
+  "setPreservationPriority:forTags:",
 );
 late final _sel_setProximityMonitoringEnabled_ = objc.registerName(
   "setProximityMonitoringEnabled:",

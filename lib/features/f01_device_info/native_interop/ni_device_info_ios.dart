@@ -1,7 +1,7 @@
 // NSString.toDartString() 확장은 package:objective_c 가 제공한다.
 import 'package:objective_c/objective_c.dart';
 
-import '../../../gen/ios/uikit_device.dart';
+import '../../../gen/ios/apple_bindings.dart';
 import '../device_info.dart';
 
 /// FFIgen 바인딩을 통한 iOS 구현 (Bottom-up).

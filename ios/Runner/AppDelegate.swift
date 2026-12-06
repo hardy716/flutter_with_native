@@ -12,7 +12,9 @@ import UIKit
 
   func didInitializeImplicitFlutterEngine(_ engineBridge: FlutterImplicitEngineBridge) {
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
-    DeviceInfoMethodChannel.register(
-      messenger: engineBridge.applicationRegistrar.messenger())
+
+    let messenger = engineBridge.applicationRegistrar.messenger()
+    DeviceInfoMethodChannel.register(messenger: messenger)
+    PackageInfoMethodChannel.register(messenger: messenger)
   }
 }

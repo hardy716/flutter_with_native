@@ -213,15 +213,18 @@ lib/
   main.dart                            # 기능 목록 → 각 비교 페이지
 pigeons/                               # Top-down 기능의 Pigeon 정의
 tool/
-  jnigen_*.dart
-  ffigen_*.dart
+  jnigen_android.dart                  # Android 바인딩 (앱 전체에서 하나)
+  ffigen_apple.dart                    # iOS 바인딩 (앱 전체에서 하나)
+  add_ios_source.py                    # Xcode 프로젝트에 Swift 파일 등록
   generate.sh                          # 빌드 순서를 고정하는 스크립트
 android/app/src/main/kotlin/           # MethodChannel 핸들러 + Pigeon 구현체
 ios/Runner/
 docs/
 ```
 
-생성물을 커밋하는 이유: 생성에 Android SDK/Xcode 툴체인이 필요하므로, 저장소를 받은 사람이 코드를 바로 읽을 수 있어야 한다.
+생성물을 커밋하는 이유: 생성에 Android SDK/Xcode 툴체인이 필요하므로, 저장소를 받은 사람이 코드를 바로 읽을 수 있어야 한다. `analysis_options.yaml`에서 `lib/gen/**`을 분석 대상에서 제외한다.
+
+**생성기 설정은 기능별로 나누지 않고 플랫폼당 하나만 둔다.** 기능마다 설정 파일을 두면 두 기능이 같은 클래스(예: `android.content.Context`)를 요구할 때 동일한 extension type이 두 파일에 생성되어, 한 곳에서 둘 다 import 하는 순간 충돌한다. 어떤 기능이 어떤 클래스를 필요로 하는지는 설정 파일 안의 주석으로 구분한다.
 
 ### 6.2 비교 페이지가 보여줄 것
 
@@ -289,9 +292,9 @@ set -euo pipefail
 # ① JNIgen이 읽을 .class 파일을 먼저 만든다
 (cd android && ./gradlew compileReleaseKotlin)
 
-# ② Bottom-up 바인딩
-dart run tool/jnigen_device_info.dart
-dart run tool/ffigen_device_info.dart
+# ② Bottom-up 바인딩 (플랫폼당 설정 하나, 기능이 늘면 그 안의 목록에 추가)
+dart run tool/jnigen_android.dart
+dart run tool/ffigen_apple.dart
 
 # ③ Top-down (내부적으로 jnigen/ffigen을 다시 실행)
 dart run pigeon --input pigeons/key_value_store.dart

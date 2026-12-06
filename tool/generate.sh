@@ -16,8 +16,8 @@ echo "==> 1/3  Android Kotlin 컴파일 (JNIgen이 읽을 .class 생성)"
 flutter pub get
 
 echo "==> 2/3  Bottom-up 바인딩 (JNIgen / FFIgen)"
-dart run tool/jnigen_device_info.dart
-dart run tool/ffigen_device_info.dart
+dart run tool/jnigen_android.dart
+dart run tool/ffigen_apple.dart
 
 echo "==> 3/3  Top-down 바인딩 (Pigeon Native Interop)"
 # 기능 #5부터 사용한다. 아직 pigeon 정의 파일이 없다.

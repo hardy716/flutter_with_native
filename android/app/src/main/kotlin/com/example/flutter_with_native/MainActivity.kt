@@ -12,6 +12,7 @@ class MainActivity : FlutterActivity() {
     PackageInfoMethodChannel.register(flutterEngine, applicationContext)
     AppPathsMethodChannel.register(flutterEngine, applicationContext)
     UrlLauncherMethodChannel.register(flutterEngine, applicationContext)
+    PermissionsMethodChannel.register(flutterEngine, this)
     KeyValueStoreMethodChannel.register(flutterEngine, applicationContext)
 
     // 기능 #5 — Pigeon Native Interop 호스트 구현 등록.
@@ -29,5 +30,21 @@ class MainActivity : FlutterActivity() {
       SecureStorageImpl(applicationContext),
       flutterEngine,
     )
+  }
+
+  /**
+   * 권한 요청 결과를 MethodChannel 구현으로 넘긴다.
+   *
+   * 이 재정의가 Bottom-up 과의 결정적 차이다. JNIgen 바인딩만으로는 이
+   * 콜백을 받을 수 없어서, Dart 가 사용자의 응답을 알 수 없다.
+   */
+  override fun onRequestPermissionsResult(
+    requestCode: Int,
+    permissions: Array<out String>,
+    grantResults: IntArray,
+  ) {
+    if (!PermissionsMethodChannel.onRequestPermissionsResult(requestCode, grantResults)) {
+      super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+    }
   }
 }

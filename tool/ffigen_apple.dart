@@ -36,6 +36,8 @@ const Map<String, String> _entryPoints = <String, String>{
   'NSFileManager': '$_frameworks/Foundation.framework/Headers/NSFileManager.h',
   // #4 URL 열기 — UIApplication 은 반드시 메인 스레드에서 써야 한다
   'UIApplication': '$_frameworks/UIKit.framework/Headers/UIApplication.h',
+  // #7 권한 — 카메라 권한 상태는 AVCaptureDevice 로 읽는다
+  'AVCaptureDevice': '$_frameworks/AVFoundation.framework/Headers/AVCaptureDevice.h',
 };
 
 /// Dart 바인딩을 생성할 Objective-C 인터페이스.
@@ -47,12 +49,14 @@ const Set<String> _includedInterfaces = <String>{
   'NSBundle', // #2
   'NSFileManager', // #3
   'UIApplication', // #4
+  'AVCaptureDevice', // #7
 };
 
 /// 값을 써야 하는 열거형.
 const Set<String> _includedEnums = <String>{
   'NSSearchPathDirectory', // #3
   'NSSearchPathDomainMask', // #3
+  'AVAuthorizationStatus', // #7
 };
 
 Future<void> main(List<String> args) async {

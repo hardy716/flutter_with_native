@@ -2,6 +2,11 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<!-- 기능 #7 권한 요청.
+	     이 키가 없으면 requestAccessForMediaType 호출 시 앱이 즉시 죽는다.
+	     Android 의 <uses-permission> 과 같은 성격의 플랫폼 요구사항이다. -->
+	<key>NSCameraUsageDescription</key>
+	<string>권한 비교 예제에서 카메라 권한 흐름을 보여주기 위해 사용합니다.</string>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>

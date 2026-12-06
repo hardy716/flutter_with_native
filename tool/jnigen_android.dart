@@ -46,6 +46,12 @@ Future<void> main(List<String> args) async {
         // #4 URL 열기 — Intent 를 만들어 startActivity 로 던진다
         'android.content.Intent',
         'android.net.Uri',
+
+        // #7 권한 — 확인은 Context 로, 요청은 Activity 로 한다
+        'androidx.core.content.ContextCompat',
+        'androidx.core.app.ActivityCompat',
+        'android.Manifest',
+        'android.app.Activity',
       ],
     ),
   ).generate();

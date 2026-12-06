@@ -23,7 +23,7 @@ const _$objcVersionCheck = objc.ObjCVersionCheck(9, 6);
     >,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapBlockingBlock_1pl9qdv(
+external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_1hznzoi(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
   ffi.Pointer<
@@ -43,7 +43,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapBlockingBlock_1pl9qdv(
     >,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapBlockingBlock_1s56lr9(
+external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_1pl9qdv(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
   ffi.Pointer<
@@ -63,7 +63,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapBlockingBlock_1s56lr9(
     >,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapBlockingBlock_pfv6jd(
+external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_1s56lr9(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
   ffi.Pointer<
@@ -83,7 +83,47 @@ external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapBlockingBlock_pfv6jd(
     >,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapBlockingBlock_xtuoz7(
+external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_fgo1sw(
+  int port,
+  ffi.Pointer<objc.DOBJC_Context> context,
+  ffi.Pointer<
+    ffi.NativeFunction<ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> args)>
+  >
+  directInvoke,
+);
+
+@ffi.Native<
+  ffi.Pointer<objc.ObjCBlockImpl> Function(
+    ffi.Int64,
+    ffi.Pointer<objc.DOBJC_Context>,
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> args)
+      >
+    >,
+  )
+>(isLeaf: true)
+external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_pfv6jd(
+  int port,
+  ffi.Pointer<objc.DOBJC_Context> context,
+  ffi.Pointer<
+    ffi.NativeFunction<ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> args)>
+  >
+  directInvoke,
+);
+
+@ffi.Native<
+  ffi.Pointer<objc.ObjCBlockImpl> Function(
+    ffi.Int64,
+    ffi.Pointer<objc.DOBJC_Context>,
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> args)
+      >
+    >,
+  )
+>(isLeaf: true)
+external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapBlockingBlock_xtuoz7(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
   ffi.Pointer<
@@ -98,7 +138,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapBlockingBlock_xtuoz7(
     ffi.Pointer<objc.DOBJC_Context>,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapListenerBlock_1pl9qdv(
+external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_1hznzoi(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
 );
@@ -109,7 +149,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapListenerBlock_1pl9qdv(
     ffi.Pointer<objc.DOBJC_Context>,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapListenerBlock_1s56lr9(
+external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_1pl9qdv(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
 );
@@ -120,7 +160,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapListenerBlock_1s56lr9(
     ffi.Pointer<objc.DOBJC_Context>,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapListenerBlock_pfv6jd(
+external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_1s56lr9(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
 );
@@ -131,10 +171,5484 @@ external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapListenerBlock_pfv6jd(
     ffi.Pointer<objc.DOBJC_Context>,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapListenerBlock_xtuoz7(
+external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_fgo1sw(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
 );
+
+@ffi.Native<
+  ffi.Pointer<objc.ObjCBlockImpl> Function(
+    ffi.Int64,
+    ffi.Pointer<objc.DOBJC_Context>,
+  )
+>(isLeaf: true)
+external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_pfv6jd(
+  int port,
+  ffi.Pointer<objc.DOBJC_Context> context,
+);
+
+@ffi.Native<
+  ffi.Pointer<objc.ObjCBlockImpl> Function(
+    ffi.Int64,
+    ffi.Pointer<objc.DOBJC_Context>,
+  )
+>(isLeaf: true)
+external ffi.Pointer<objc.ObjCBlockImpl> _qonpt5_wrapListenerBlock_xtuoz7(
+  int port,
+  ffi.Pointer<objc.DOBJC_Context> context,
+);
+
+/// !
+/// @enum AVAuthorizationStatus
+/// @abstract
+/// Constants indicating the client's authorization to the underlying hardware supporting a media type.
+///
+/// @constant AVAuthorizationStatusNotDetermined
+/// Indicates that the user has not yet made a choice regarding whether the client can access the hardware.
+/// @constant AVAuthorizationStatusRestricted
+/// The client is not authorized to access the hardware for the media type. The user cannot change the client's status, possibly due to active restrictions such as parental controls being in place.
+/// @constant AVAuthorizationStatusDenied
+/// The user explicitly denied access to the hardware supporting a media type for the client.
+/// @constant AVAuthorizationStatusAuthorized
+/// The client is authorized to access the hardware supporting a media type.
+enum AVAuthorizationStatus {
+  AVAuthorizationStatusNotDetermined(0),
+  AVAuthorizationStatusRestricted(1),
+  AVAuthorizationStatusDenied(2),
+  AVAuthorizationStatusAuthorized(3);
+
+  final int value;
+  const AVAuthorizationStatus(this.value);
+
+  static AVAuthorizationStatus fromValue(int value) => switch (value) {
+    0 => AVAuthorizationStatusNotDetermined,
+    1 => AVAuthorizationStatusRestricted,
+    2 => AVAuthorizationStatusDenied,
+    3 => AVAuthorizationStatusAuthorized,
+    _ => throw ArgumentError('Unknown value for AVAuthorizationStatus: $value'),
+  };
+}
+
+/// !
+/// @enum AVCaptureAutoFocusRangeRestriction
+/// @abstract
+/// Constants indicating the restriction of the receiver's autofocus system to a particular range of focus scan, if it supports range restrictions.
+///
+/// @constant AVCaptureAutoFocusRangeRestrictionNone
+/// Indicates that the autofocus system should not restrict the focus range.
+/// @constant AVCaptureAutoFocusRangeRestrictionNear
+/// Indicates that the autofocus system should restrict the focus range for subject matter that is near to the camera.
+/// @constant AVCaptureAutoFocusRangeRestrictionFar
+/// Indicates that the autofocus system should restrict the focus range for subject matter that is far from the camera.
+enum AVCaptureAutoFocusRangeRestriction {
+  AVCaptureAutoFocusRangeRestrictionNone(0),
+  AVCaptureAutoFocusRangeRestrictionNear(1),
+  AVCaptureAutoFocusRangeRestrictionFar(2);
+
+  final int value;
+  const AVCaptureAutoFocusRangeRestriction(this.value);
+
+  static AVCaptureAutoFocusRangeRestriction fromValue(int value) =>
+      switch (value) {
+        0 => AVCaptureAutoFocusRangeRestrictionNone,
+        1 => AVCaptureAutoFocusRangeRestrictionNear,
+        2 => AVCaptureAutoFocusRangeRestrictionFar,
+        _ => throw ArgumentError(
+          'Unknown value for AVCaptureAutoFocusRangeRestriction: $value',
+        ),
+      };
+}
+
+/// Constants indicating the current camera lens smudge detection status.
+enum AVCaptureCameraLensSmudgeDetectionStatus {
+  /// Indicates that the detection is not enabled.
+  AVCaptureCameraLensSmudgeDetectionStatusDisabled(0),
+
+  /// Indicates that the most recent detection found no smudge on the camera lens.
+  AVCaptureCameraLensSmudgeDetectionStatusSmudgeNotDetected(1),
+
+  /// Indicates that the most recent detection found the camera lens to be smudged.
+  AVCaptureCameraLensSmudgeDetectionStatusSmudged(2),
+
+  /// Indicates that the detection result has not settled, commonly caused by excessive camera movement or the content of the scene.
+  AVCaptureCameraLensSmudgeDetectionStatusUnknown(3);
+
+  final int value;
+  const AVCaptureCameraLensSmudgeDetectionStatus(this.value);
+
+  static AVCaptureCameraLensSmudgeDetectionStatus fromValue(int value) =>
+      switch (value) {
+        0 => AVCaptureCameraLensSmudgeDetectionStatusDisabled,
+        1 => AVCaptureCameraLensSmudgeDetectionStatusSmudgeNotDetected,
+        2 => AVCaptureCameraLensSmudgeDetectionStatusSmudged,
+        3 => AVCaptureCameraLensSmudgeDetectionStatusUnknown,
+        _ => throw ArgumentError(
+          'Unknown value for AVCaptureCameraLensSmudgeDetectionStatus: $value',
+        ),
+      };
+}
+
+/// !
+/// @enum AVCaptureCenterStageControlMode
+/// @abstract
+/// Constants indicating the current Center Stage control mode.
+///
+/// @constant AVCaptureCenterStageControlModeUser
+/// Indicates that the application is unaware of the Center Stage feature. Its enablement is entirely under user control in Control Center.
+/// @constant AVCaptureCenterStageControlModeApp
+/// Indicates that the application controls the Center Stage feature, disallowing input from the user in Control Center.
+/// @constant AVCaptureCenterStageControlModeCooperative
+/// Indicates that both the user and application cooperatively share control of the Center Stage feature.
+enum AVCaptureCenterStageControlMode {
+  AVCaptureCenterStageControlModeUser(0),
+  AVCaptureCenterStageControlModeApp(1),
+  AVCaptureCenterStageControlModeCooperative(2);
+
+  final int value;
+  const AVCaptureCenterStageControlMode(this.value);
+
+  static AVCaptureCenterStageControlMode fromValue(int value) =>
+      switch (value) {
+        0 => AVCaptureCenterStageControlModeUser,
+        1 => AVCaptureCenterStageControlModeApp,
+        2 => AVCaptureCenterStageControlModeCooperative,
+        _ => throw ArgumentError(
+          'Unknown value for AVCaptureCenterStageControlMode: $value',
+        ),
+      };
+}
+
+/// Constants indicating the focus behavior when recording a Cinematic Video.
+enum AVCaptureCinematicVideoFocusMode {
+  /// Indicates that no focus mode is specified, in which case weak focus is used as default.
+  AVCaptureCinematicVideoFocusModeNone(0),
+
+  /// Indicates that the subject should remain in focus until it exits the scene.
+  AVCaptureCinematicVideoFocusModeStrong(1),
+
+  /// Indicates that the Cinematic Video algorithm should automatically adjust focus according to the prominence of the subjects in the scene.
+  AVCaptureCinematicVideoFocusModeWeak(2);
+
+  final int value;
+  const AVCaptureCinematicVideoFocusMode(this.value);
+
+  static AVCaptureCinematicVideoFocusMode fromValue(int value) =>
+      switch (value) {
+        0 => AVCaptureCinematicVideoFocusModeNone,
+        1 => AVCaptureCinematicVideoFocusModeStrong,
+        2 => AVCaptureCinematicVideoFocusModeWeak,
+        _ => throw ArgumentError(
+          'Unknown value for AVCaptureCinematicVideoFocusMode: $value',
+        ),
+      };
+}
+
+/// Constants indicating active or supported video color space.
+enum AVCaptureColorSpace {
+  /// The sRGB color space ( https://www.w3.org/Graphics/Color/srgb ).
+  AVCaptureColorSpace_sRGB(0),
+
+  /// The P3 D65 wide color space which uses Illuminant D65 as the white point.
+  AVCaptureColorSpace_P3_D65(1),
+
+  /// The BT2020 wide color space which uses Illuminant D65 as the white point and Hybrid Log-Gamma as the transfer function.
+  AVCaptureColorSpace_HLG_BT2020(2),
+
+  /// The Apple Log Color space, which uses BT2020 as the color primaries, and an Apple defined Log curve as a transfer function. When you set this as the active color space on an ``AVCaptureDevice``, any ``AVCapturePhotoOutput`` or ``AVCaptureStillImageOutput`` connected to the same ``AVCaptureDevice`` is made inactive (its ``AVCaptureConnection/active`` property returns `false`).
+  AVCaptureColorSpace_AppleLog(3),
+
+  /// The Apple Log 2 Color space, which uses Apple Gamut as the color primaries, and an Apple defined Log curve as a transfer function. When you set this as the active color space on an ``AVCaptureDevice``, any ``AVCapturePhotoOutput`` or ``AVCaptureStillImageOutput`` connected to the same ``AVCaptureDevice`` is made inactive (its ``AVCaptureConnection/active`` property returns `false`).
+  AVCaptureColorSpace_AppleLog2(4);
+
+  final int value;
+  const AVCaptureColorSpace(this.value);
+
+  static AVCaptureColorSpace fromValue(int value) => switch (value) {
+    0 => AVCaptureColorSpace_sRGB,
+    1 => AVCaptureColorSpace_P3_D65,
+    2 => AVCaptureColorSpace_HLG_BT2020,
+    3 => AVCaptureColorSpace_AppleLog,
+    4 => AVCaptureColorSpace_AppleLog2,
+    _ => throw ArgumentError('Unknown value for AVCaptureColorSpace: $value'),
+  };
+}
+
+/// AVCaptureDefaultDevice
+extension AVCaptureDefaultDevice on AVCaptureDevice {
+  /// !
+  /// @method defaultDeviceWithDeviceType:mediaType:position:
+  /// @abstract
+  /// Returns an AVCaptureDevice instance for the default device of the given device type, media type, and position.
+  ///
+  /// @param deviceType
+  /// The device type supported by the returned device. It must be a valid AVCaptureDeviceType.
+  /// @param mediaType
+  /// The media type, such as AVMediaTypeVideo, AVMediaTypeAudio, or AVMediaTypeMuxed, supported by the returned device. Pass nil to consider devices with any media type.
+  /// @param position
+  /// The position supported by the returned device. Pass AVCaptureDevicePositionUnspecified to consider devices with any position.
+  /// @result
+  /// The default device with the given device type, media type and position or nil if no device with that media type exists and nil otherwise.
+  ///
+  /// @discussion
+  /// This method returns the default device of the given combination of device type, media type, and position currently available on the system.
+  static AVCaptureDevice? defaultDeviceWithDeviceType(
+    objc.NSString deviceType, {
+    objc.NSString? mediaType,
+    required AVCaptureDevicePosition position,
+  }) {
+    final _$$ref = deviceType.ref;
+    final _$$ref$1 = mediaType?.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.defaultDeviceWithDeviceType:mediaType:position:',
+      iOS: (false, (10, 0, 0)),
+      macOS: (false, (10, 15, 0)),
+    );
+    final $ret = _objc_msgSend_1fta60l(
+      _class_AVCaptureDevice,
+      _sel_defaultDeviceWithDeviceType_mediaType_position_,
+      _$$ref.pointer,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+      position.value,
+    );
+    return $ret.address == 0
+        ? null
+        : AVCaptureDevice.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+/// !
+/// @class AVCaptureDevice
+/// @abstract
+/// An AVCaptureDevice represents a physical device that provides realtime input media data, such as video and audio.
+///
+/// @discussion
+/// Each instance of AVCaptureDevice corresponds to a device, such as a camera or microphone. Instances of AVCaptureDevice cannot be created directly. An array of all currently available devices can also be obtained using the AVCaptureDeviceDiscoverySession. Devices can provide one or more streams of a given media type. Applications can search for devices matching desired criteria by using AVCaptureDeviceDiscoverySession, or may obtain a reference to the default device matching desired criteria by using +[AVCaptureDevice defaultDeviceWithDeviceType:mediaType:position:].
+///
+/// Instances of AVCaptureDevice can be used to provide media data to an AVCaptureSession by creating an AVCaptureDeviceInput with the device and adding that to the capture session.
+extension type AVCaptureDevice._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject {
+  /// Constructs a [AVCaptureDevice] that points to the same underlying object as [other].
+  AVCaptureDevice.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    assert(isA(object$));
+  }
+
+  /// Constructs a [AVCaptureDevice] that wraps the given raw object pointer.
+  AVCaptureDevice.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [AVCaptureDevice].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class_AVCaptureDevice,
+        );
+
+  /// alloc
+  static AVCaptureDevice alloc() {
+    final $ret = _objc_msgSend_151sglz(_class_AVCaptureDevice, _sel_alloc);
+    return AVCaptureDevice.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// allocWithZone:
+  static AVCaptureDevice allocWithZone(ffi.Pointer<objc.NSZone> zone) {
+    final $ret = _objc_msgSend_1cwp428(
+      _class_AVCaptureDevice,
+      _sel_allocWithZone_,
+      zone,
+    );
+    return AVCaptureDevice.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// !
+  /// @method defaultDeviceWithMediaType:
+  /// @abstract
+  /// Returns an AVCaptureDevice instance for the default device of the given media type.
+  ///
+  /// @param mediaType
+  /// The media type, such as AVMediaTypeVideo, AVMediaTypeAudio, or AVMediaTypeMuxed, supported by the returned device.
+  /// @result
+  /// The default device with the given media type, or nil if no device with that media type exists.
+  ///
+  /// @discussion
+  /// This method returns the default device of the given media type currently available on the system. For example, for AVMediaTypeVideo, this method will return the built in camera that is primarily used for capture and recording. Media type constants are defined in AVMediaFormat.h.
+  static AVCaptureDevice? defaultDeviceWithMediaType(objc.NSString mediaType) {
+    final _$$ref = mediaType.ref;
+    final $ret = _objc_msgSend_1sotr3r(
+      _class_AVCaptureDevice,
+      _sel_defaultDeviceWithMediaType_,
+      _$$ref.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : AVCaptureDevice.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @method deviceWithUniqueID:
+  /// @abstract
+  /// Returns an AVCaptureDevice instance with the given unique ID.
+  ///
+  /// @param deviceUniqueID
+  /// The unique ID of the device instance to be returned.
+  /// @result
+  /// An AVCaptureDevice instance with the given unique ID, or nil if no device with that unique ID is available.
+  ///
+  /// @discussion
+  /// Every available capture device has a unique ID that persists on one system across device connections and disconnections, application restarts, and reboots of the system itself. This method can be used to recall or track the status of a specific device whose unique ID has previously been saved.
+  static AVCaptureDevice? deviceWithUniqueID(objc.NSString deviceUniqueID) {
+    final _$$ref = deviceUniqueID.ref;
+    final $ret = _objc_msgSend_1sotr3r(
+      _class_AVCaptureDevice,
+      _sel_deviceWithUniqueID_,
+      _$$ref.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : AVCaptureDevice.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @method devices
+  /// @abstract
+  /// Returns an array of devices currently available for use as media input sources.
+  ///
+  /// @result
+  /// An NSArray of AVCaptureDevice instances for each available device.
+  ///
+  /// @discussion
+  /// This method returns an array of AVCaptureDevice instances for input devices currently connected and available for capture. The returned array contains all devices that are available at the time the method is called. Applications should observe AVCaptureDeviceWasConnectedNotification and AVCaptureDeviceWasDisconnectedNotification to be notified when the list of available devices has changed.
+  @Deprecated('Use AVCaptureDeviceDiscoverySession instead.')
+  static objc.NSArray devices() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.devices',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_class_AVCaptureDevice, _sel_devices);
+    return objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @method devicesWithMediaType:
+  /// @abstract
+  /// Returns an array of devices currently available for use as sources of media with the given media type.
+  ///
+  /// @param mediaType
+  /// The media type, such as AVMediaTypeVideo, AVMediaTypeAudio, or AVMediaTypeMuxed, supported by each returned device.
+  /// @result
+  /// An NSArray of AVCaptureDevice instances for each available device.
+  ///
+  /// @discussion
+  /// This method returns an array of AVCaptureDevice instances for input devices currently connected and available for capture that provide media of the given type. Media type constants are defined in AVMediaFormat.h. The returned array contains all devices that are available at the time the method is called. Applications should observe AVCaptureDeviceWasConnectedNotification and AVCaptureDeviceWasDisconnectedNotification to be notified when the list of available devices has changed.
+  @Deprecated('Use AVCaptureDeviceDiscoverySession instead.')
+  static objc.NSArray devicesWithMediaType(objc.NSString mediaType) {
+    final _$$ref = mediaType.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.devicesWithMediaType:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $ret = _objc_msgSend_1sotr3r(
+      _class_AVCaptureDevice,
+      _sel_devicesWithMediaType_,
+      _$$ref.pointer,
+    );
+    return objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+extension AVCaptureDevice$Methods on AVCaptureDevice {
+  /// !
+  /// @property activeFormat
+  /// @abstract
+  /// The currently active format of the receiver.
+  ///
+  /// @discussion
+  /// This property can be used to get or set the currently active device format.
+  ///
+  /// -setActiveFormat: throws an NSInvalidArgumentException if set to a format not present in the formats array.
+  ///
+  /// -setActiveFormat: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  ///
+  /// Clients can observe automatic changes to the receiver's activeFormat by key value observing this property.
+  ///
+  /// On iOS, use of AVCaptureDevice's setActiveFormat: and AVCaptureSession's setSessionPreset: are mutually exclusive. If you set a capture device's active format, the session to which it is attached changes its preset to AVCaptureSessionPresetInputPriority. Likewise if you set the AVCaptureSession's sessionPreset property, the session assumes control of its input devices, and configures their activeFormat appropriately. Note that audio devices do not expose any user-configurable formats on iOS. To configure audio input on iOS, you should use the AVAudioSession APIs instead (see AVAudioSession.h).
+  ///
+  /// The activeFormat, activeVideoMinFrameDuration, and activeVideoMaxFrameDuration properties may be set simultaneously by using AVCaptureSession's begin/commitConfiguration methods:
+  ///
+  /// [session beginConfiguration]; // the session to which the receiver's AVCaptureDeviceInput is added.
+  /// if ( [device lockForConfiguration:&error] ) {
+  /// [device setActiveFormat:newFormat];
+  /// [device setActiveVideoMinFrameDuration:newMinDuration];
+  /// [device setActiveVideoMaxFrameDuration:newMaxDuration];
+  /// [device unlockForConfiguration];
+  /// }
+  /// [session commitConfiguration]; // The new format and frame rates are applied together in commitConfiguration
+  ///
+  /// Note that when configuring a session to use an active format intended for high resolution still photography and applying one or more of the following operations to an AVCaptureVideoDataOutput, the system may not meet the target framerate: zoom, orientation changes, format conversion.
+  AVCaptureDeviceFormat get activeFormat {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.activeFormat',
+      iOS: (false, (7, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_activeFormat);
+    return AVCaptureDeviceFormat.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @property activeInputSource
+  /// @abstract
+  /// The currently active input source of the receiver.
+  ///
+  /// @discussion
+  /// This property can be used to get or set the currently active device input source. -setActiveInputSource: throws an NSInvalidArgumentException if set to a value not present in the inputSources array. -setActiveInputSource: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's activeInputSource by key value observing this property.
+  AVCaptureDeviceInputSource? get activeInputSource {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.activeInputSource',
+      iOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_activeInputSource);
+    return $ret.address == 0
+        ? null
+        : AVCaptureDeviceInputSource.fromPointer(
+            $ret,
+            retain: true,
+            release: true,
+          );
+  }
+
+  /// !
+  /// @property activeVideoMaxFrameDuration
+  /// @abstract
+  /// A property indicating the receiver's current active maximum frame duration (the reciprocal of its min frame rate).
+  ///
+  /// @discussion
+  /// An AVCaptureDevice's activeVideoMaxFrameDuration property is the reciprocal of its active minimum frame rate. To limit the min frame rate of the capture device, clients may set this property to a value supported by the receiver's activeFormat (see AVCaptureDeviceFormat's videoSupportedFrameRateRanges property). Clients may set this property's value to kCMTimeInvalid to return activeVideoMaxFrameDuration to its default value for the given activeFormat.
+  ///
+  /// -setActiveVideoMaxFrameDuration: throws an NSInvalidArgumentException if set to an unsupported value.
+  ///
+  /// -setActiveVideoMaxFrameDuration: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  ///
+  /// Clients can observe automatic changes to the receiver's activeVideoMaxFrameDuration by key value observing this property.
+  ///
+  /// On iOS, the receiver's activeVideoMaxFrameDuration resets to its default value under the following conditions:
+  /// - The receiver's activeFormat changes
+  /// - The receiver's AVCaptureDeviceInput's session's sessionPreset changes
+  /// - The receiver's AVCaptureDeviceInput is added to a session
+  ///
+  /// When exposureMode is AVCaptureExposureModeCustom, frame rate and exposure duration are interrelated. If you call setExposureModeCustomWithDuration:ISO:completionHandler: with an exposureDuration longer than the current activeVideoMaxFrameDuration, the activeVideoMaxFrameDuration will be lengthened to accommodate the longer exposure time. Setting a shorter exposure duration does not automatically change the activeVideoMinFrameDuration or activeVideoMaxFrameDuration. To explicitly increase the frame rate in custom exposure mode, you must set the activeVideoMaxFrameDuration to a shorter value. If your new max frame duration is shorter than the current exposureDuration, the exposureDuration will shorten as well to accommodate the new frame rate.
+  ///
+  /// When autoVideoFrameRateEnabled is true, setting activeVideoMaxFrameDuration throws an NSInvalidArgumentException.
+  CMTime get activeVideoMaxFrameDuration {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.activeVideoMaxFrameDuration',
+      iOS: (false, (7, 0, 0)),
+      macOS: (false, (10, 9, 0)),
+    );
+    final $ptr = pkg_ffi.calloc<CMTime>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_1f8hvjsStret(
+            $ptr,
+            _$$ref.pointer,
+            _sel_activeVideoMaxFrameDuration,
+          )
+        : $ptr.ref = _objc_msgSend_1f8hvjs(
+            _$$ref.pointer,
+            _sel_activeVideoMaxFrameDuration,
+          );
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<CMTime>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<CMTime>($finalizable);
+  }
+
+  /// !
+  /// @property activeVideoMinFrameDuration
+  /// @abstract
+  /// A property indicating the receiver's current active minimum frame duration (the reciprocal of its max frame rate).
+  ///
+  /// @discussion
+  /// An AVCaptureDevice's activeVideoMinFrameDuration property is the reciprocal of its active maximum frame rate. To limit the max frame rate of the capture device, clients may set this property to a value supported by the receiver's activeFormat (see AVCaptureDeviceFormat's videoSupportedFrameRateRanges property). Clients may set this property's value to kCMTimeInvalid to return activeVideoMinFrameDuration to its default value for the given activeFormat.
+  ///
+  /// -setActiveVideoMinFrameDuration: throws an NSInvalidArgumentException if set to an unsupported value.
+  ///
+  /// -setActiveVideoMinFrameDuration: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  ///
+  /// Clients can observe automatic changes to the receiver's activeVideoMinFrameDuration by key value observing this property.
+  ///
+  /// On iOS, the receiver's activeVideoMinFrameDuration resets to its default value under the following conditions:
+  /// - The receiver's activeFormat changes
+  /// - The receiver's AVCaptureDeviceInput's session's sessionPreset changes
+  /// - The receiver's AVCaptureDeviceInput is added to a session
+  ///
+  /// When exposureMode is AVCaptureExposureModeCustom, setting the activeVideoMinFrameDuration affects max frame rate, but not exposureDuration. You may use setExposureModeCustomWithDuration:ISO:completionHandler: to set a shorter exposureDuration than your activeVideoMinFrameDuration, if desired.
+  ///
+  /// When autoVideoFrameRateEnabled is true, setting activeVideoMinFrameDuration throws an NSInvalidArgumentException.
+  CMTime get activeVideoMinFrameDuration {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.activeVideoMinFrameDuration',
+      iOS: (false, (7, 0, 0)),
+    );
+    final $ptr = pkg_ffi.calloc<CMTime>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_1f8hvjsStret(
+            $ptr,
+            _$$ref.pointer,
+            _sel_activeVideoMinFrameDuration,
+          )
+        : $ptr.ref = _objc_msgSend_1f8hvjs(
+            _$$ref.pointer,
+            _sel_activeVideoMinFrameDuration,
+          );
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<CMTime>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<CMTime>($finalizable);
+  }
+
+  /// !
+  /// @property formats
+  /// @abstract
+  /// An array of AVCaptureDeviceFormat objects supported by the receiver.
+  ///
+  /// @discussion
+  /// This property can be used to enumerate the formats natively supported by the receiver. The capture device's activeFormat property may be set to one of the formats in this array. Clients can observe automatic changes to the receiver's formats by key value observing this property.
+  objc.NSArray get formats {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.formats',
+      iOS: (false, (7, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_formats);
+    return objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @method hasMediaType:
+  /// @abstract
+  /// Returns whether the receiver provides media with the given media type.
+  ///
+  /// @param mediaType
+  /// A media type, such as AVMediaTypeVideo, AVMediaTypeAudio, or AVMediaTypeMuxed.
+  /// @result
+  /// YES if the device outputs the given media type, NO otherwise.
+  ///
+  /// @discussion
+  /// Media type constants are defined in AVMediaFormat.h.
+  bool hasMediaType(objc.NSString mediaType) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = mediaType.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.hasMediaType:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_19nvye5(
+      _$$ref.pointer,
+      _sel_hasMediaType_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// !
+  /// @property inputSources
+  /// @abstract
+  /// An array of AVCaptureDeviceInputSource objects supported by the receiver.
+  ///
+  /// @discussion
+  /// Some devices can capture data from one of multiple data sources (different input jacks on the same audio device, for example). For devices with multiple possible data sources, inputSources can be used to enumerate the possible choices. Clients can observe automatic changes to the receiver's inputSources by key value observing this property.
+  objc.NSArray get inputSources {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.inputSources',
+      iOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_inputSources);
+    return objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// Indicates whether the receiver should enable auto video frame rate.
+  ///
+  /// When you enable this property, the device automatically adjusts the active frame rate, depending on light level. Under low light conditions, it decreases the frame rate to properly expose the scene. For formats with a maximum frame rate of 30 fps, the device switches the frame rate between 30 - 24. For formats with a maximum frame rate of 60 fps, the device switches the frame rate between 60 - 30 - 24.
+  ///
+  /// Setting this property throws an `NSInvalidArgumentException` if the active format's ``AVCaptureDeviceFormat/autoVideoFrameRateSupported`` returns `false`. When you change the device's active format, this property resets to its default value of `false`.
+  ///
+  /// If you set this property to `true`, frame rate is under device control, and you may not set ``activeVideoMinFrameDuration`` or ``activeVideoMaxFrameDuration``. Doing so throws an `NSInvalidArgumentException`.
+  ///
+  /// - Note: Setting this property to `true` throws an `NSInvalidArgumentException` if ``videoFrameDurationLocked`` or ``followingExternalSyncDevice`` are `true`.
+  bool get isAutoVideoFrameRateEnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isAutoVideoFrameRateEnabled',
+      iOS: (false, (18, 0, 0)),
+      macOS: (false, (15, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isAutoVideoFrameRateEnabled,
+    );
+  }
+
+  /// !
+  /// @property connected
+  /// @abstract
+  /// Indicates whether the device is connected and available to the system.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the device represented by the receiver is connected and available for use as a capture device. Clients can key value observe the value of this property to be notified when a device is no longer available. When the value of this property becomes NO for a given instance, it will not become YES again. If the same physical device again becomes available to the system, it will be represented using a new instance of AVCaptureDevice.
+  bool get isConnected {
+    final _$$ref = object$.ref;
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isConnected);
+  }
+
+  /// Whether the device is following an external sync device.
+  ///
+  /// See ``AVCaptureDeviceInput/followExternalSyncDevice:videoFrameDuration:delegate:`` for more information on external sync.
+  bool get isFollowingExternalSyncDevice {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isFollowingExternalSyncDevice',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isFollowingExternalSyncDevice,
+    );
+  }
+
+  /// !
+  /// @property inUseByAnotherApplication
+  /// @abstract
+  /// Indicates whether the device is in use by another application.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the device represented by the receiver is in use by another application. Clients can key value observe the value of this property to be notified when another app starts or stops using this device.
+  bool get isInUseByAnotherApplication {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isInUseByAnotherApplication',
+      iOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isInUseByAnotherApplication,
+    );
+  }
+
+  /// !
+  /// @property suspended
+  /// @abstract
+  /// Indicates whether the device is suspended.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the device represented by the receiver is currently suspended. Some devices disallow data capture due to a feature on the device. For example, isSuspended returns YES for the external iSight when its privacy iris is closed, or for the internal iSight on a notebook when the notebook's display is closed. Clients can key value observe the value of this property to be notified when the device becomes suspended or unsuspended.
+  bool get isSuspended {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isSuspended',
+      iOS: (false, (14, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isSuspended);
+  }
+
+  /// Whether the device's video frame rate (expressed as a duration) is currently locked.
+  ///
+  /// Returns `true` when an ``AVCaptureDeviceInput`` associated with the device has its ``AVCaptureDeviceInput/activeLockedVideoFrameDuration`` property set to something other than `kCMTimeInvalid`. See ``AVCaptureDeviceInput/activeLockedVideoFrameDuration`` for more information on video frame duration locking.
+  bool get isVideoFrameDurationLocked {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isVideoFrameDurationLocked',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isVideoFrameDurationLocked,
+    );
+  }
+
+  /// !
+  /// @property linkedDevices
+  /// @abstract
+  /// An array of AVCaptureDevice objects physically linked to the receiver.
+  ///
+  /// @discussion
+  /// The value of this property is an array of AVCaptureDevice objects that are a part of the same physical device as the receiver. For example, for the external iSight camera, linkedDevices returns an array containing an AVCaptureDevice for the external iSight microphone.
+  objc.NSArray get linkedDevices {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.linkedDevices',
+      iOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_linkedDevices);
+    return objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @property localizedName
+  /// @abstract
+  /// A localized human-readable name for the receiver.
+  ///
+  /// @discussion
+  /// This property can be used for displaying the name of a capture device in a user interface.
+  objc.NSString get localizedName {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.localizedName',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_localizedName);
+    return objc.NSString.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @method lockForConfiguration:
+  /// @abstract
+  /// Requests exclusive access to configure device hardware properties.
+  ///
+  /// @param outError
+  /// On return, if the device could not be locked, points to an NSError describing why the failure occurred.
+  /// @result
+  /// A BOOL indicating whether the device was successfully locked for configuration.
+  ///
+  /// @discussion
+  /// In order to set hardware properties on an AVCaptureDevice, such as focusMode and exposureMode, clients must first acquire a lock on the device. Clients should only hold the device lock if they require settable device properties to remain unchanged. Holding the device lock unnecessarily may degrade capture quality in other applications sharing the device.
+  bool lockForConfiguration() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.lockForConfiguration:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_1dom33q(
+        _$$ref.pointer,
+        _sel_lockForConfiguration_,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// !
+  /// @property manufacturer
+  /// @abstract
+  /// The human-readable manufacturer name for the receiver.
+  ///
+  /// @discussion
+  /// This property can be used to identify capture devices from a particular manufacturer. All Apple devices return "Apple Inc.". Devices from third party manufacturers may return an empty string.
+  objc.NSString get manufacturer {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.manufacturer',
+      iOS: (false, (14, 0, 0)),
+      macOS: (false, (10, 9, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_manufacturer);
+    return objc.NSString.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// The minimum frame duration that can be passed as the `videoFrameDuration` when directing your device input to follow an external sync device.
+  ///
+  /// Use this property as the minimum allowable frame duration to pass to ``AVCaptureDeviceInput/follow:externalSyncDevice:videoFrameDuration:delegate:`` when you want to follow an external sync device. This property returns `kCMTimeInvalid` when the device's' current configuration does not support external sync device following.
+  CMTime get minSupportedExternalSyncFrameDuration {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.minSupportedExternalSyncFrameDuration',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    final $ptr = pkg_ffi.calloc<CMTime>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_1f8hvjsStret(
+            $ptr,
+            _$$ref.pointer,
+            _sel_minSupportedExternalSyncFrameDuration,
+          )
+        : $ptr.ref = _objc_msgSend_1f8hvjs(
+            _$$ref.pointer,
+            _sel_minSupportedExternalSyncFrameDuration,
+          );
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<CMTime>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<CMTime>($finalizable);
+  }
+
+  /// The maximum frame rate (expressed as a minimum duration) that can be set on an input associated with this device.
+  ///
+  /// `kCMTimeInvalid` is returned when the device or its current configuration does not support locked frame rate. Use ``AVCaptureDeviceInput/activeLockedVideoFrameDuration`` to set the locked frame rate on the input.
+  CMTime get minSupportedLockedVideoFrameDuration {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.minSupportedLockedVideoFrameDuration',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    final $ptr = pkg_ffi.calloc<CMTime>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_1f8hvjsStret(
+            $ptr,
+            _$$ref.pointer,
+            _sel_minSupportedLockedVideoFrameDuration,
+          )
+        : $ptr.ref = _objc_msgSend_1f8hvjs(
+            _$$ref.pointer,
+            _sel_minSupportedLockedVideoFrameDuration,
+          );
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<CMTime>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<CMTime>($finalizable);
+  }
+
+  /// !
+  /// @property modelID
+  /// @abstract
+  /// The model ID of the receiver.
+  ///
+  /// @discussion
+  /// The value of this property is an identifier unique to all devices of the same model. The value is persistent across device connections and disconnections, and across different systems. For example, the model ID of the camera built in to two identical iPhone models will be the same even though they are different physical devices.
+  objc.NSString get modelID {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_modelID);
+    return objc.NSString.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @property activeFormat
+  /// @abstract
+  /// The currently active format of the receiver.
+  ///
+  /// @discussion
+  /// This property can be used to get or set the currently active device format.
+  ///
+  /// -setActiveFormat: throws an NSInvalidArgumentException if set to a format not present in the formats array.
+  ///
+  /// -setActiveFormat: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  ///
+  /// Clients can observe automatic changes to the receiver's activeFormat by key value observing this property.
+  ///
+  /// On iOS, use of AVCaptureDevice's setActiveFormat: and AVCaptureSession's setSessionPreset: are mutually exclusive. If you set a capture device's active format, the session to which it is attached changes its preset to AVCaptureSessionPresetInputPriority. Likewise if you set the AVCaptureSession's sessionPreset property, the session assumes control of its input devices, and configures their activeFormat appropriately. Note that audio devices do not expose any user-configurable formats on iOS. To configure audio input on iOS, you should use the AVAudioSession APIs instead (see AVAudioSession.h).
+  ///
+  /// The activeFormat, activeVideoMinFrameDuration, and activeVideoMaxFrameDuration properties may be set simultaneously by using AVCaptureSession's begin/commitConfiguration methods:
+  ///
+  /// [session beginConfiguration]; // the session to which the receiver's AVCaptureDeviceInput is added.
+  /// if ( [device lockForConfiguration:&error] ) {
+  /// [device setActiveFormat:newFormat];
+  /// [device setActiveVideoMinFrameDuration:newMinDuration];
+  /// [device setActiveVideoMaxFrameDuration:newMaxDuration];
+  /// [device unlockForConfiguration];
+  /// }
+  /// [session commitConfiguration]; // The new format and frame rates are applied together in commitConfiguration
+  ///
+  /// Note that when configuring a session to use an active format intended for high resolution still photography and applying one or more of the following operations to an AVCaptureVideoDataOutput, the system may not meet the target framerate: zoom, orientation changes, format conversion.
+  set activeFormat(AVCaptureDeviceFormat value) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = value.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setActiveFormat:',
+      iOS: (false, (7, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setActiveFormat_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// !
+  /// @property activeInputSource
+  /// @abstract
+  /// The currently active input source of the receiver.
+  ///
+  /// @discussion
+  /// This property can be used to get or set the currently active device input source. -setActiveInputSource: throws an NSInvalidArgumentException if set to a value not present in the inputSources array. -setActiveInputSource: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's activeInputSource by key value observing this property.
+  set activeInputSource(AVCaptureDeviceInputSource? value) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = value?.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setActiveInputSource:',
+      iOS: (true, null),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setActiveInputSource_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// !
+  /// @property activeVideoMaxFrameDuration
+  /// @abstract
+  /// A property indicating the receiver's current active maximum frame duration (the reciprocal of its min frame rate).
+  ///
+  /// @discussion
+  /// An AVCaptureDevice's activeVideoMaxFrameDuration property is the reciprocal of its active minimum frame rate. To limit the min frame rate of the capture device, clients may set this property to a value supported by the receiver's activeFormat (see AVCaptureDeviceFormat's videoSupportedFrameRateRanges property). Clients may set this property's value to kCMTimeInvalid to return activeVideoMaxFrameDuration to its default value for the given activeFormat.
+  ///
+  /// -setActiveVideoMaxFrameDuration: throws an NSInvalidArgumentException if set to an unsupported value.
+  ///
+  /// -setActiveVideoMaxFrameDuration: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  ///
+  /// Clients can observe automatic changes to the receiver's activeVideoMaxFrameDuration by key value observing this property.
+  ///
+  /// On iOS, the receiver's activeVideoMaxFrameDuration resets to its default value under the following conditions:
+  /// - The receiver's activeFormat changes
+  /// - The receiver's AVCaptureDeviceInput's session's sessionPreset changes
+  /// - The receiver's AVCaptureDeviceInput is added to a session
+  ///
+  /// When exposureMode is AVCaptureExposureModeCustom, frame rate and exposure duration are interrelated. If you call setExposureModeCustomWithDuration:ISO:completionHandler: with an exposureDuration longer than the current activeVideoMaxFrameDuration, the activeVideoMaxFrameDuration will be lengthened to accommodate the longer exposure time. Setting a shorter exposure duration does not automatically change the activeVideoMinFrameDuration or activeVideoMaxFrameDuration. To explicitly increase the frame rate in custom exposure mode, you must set the activeVideoMaxFrameDuration to a shorter value. If your new max frame duration is shorter than the current exposureDuration, the exposureDuration will shorten as well to accommodate the new frame rate.
+  ///
+  /// When autoVideoFrameRateEnabled is true, setting activeVideoMaxFrameDuration throws an NSInvalidArgumentException.
+  set activeVideoMaxFrameDuration(CMTime value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setActiveVideoMaxFrameDuration:',
+      iOS: (false, (7, 0, 0)),
+      macOS: (false, (10, 9, 0)),
+    );
+    _objc_msgSend_1hznzoi(
+      _$$ref.pointer,
+      _sel_setActiveVideoMaxFrameDuration_,
+      value,
+    );
+  }
+
+  /// !
+  /// @property activeVideoMinFrameDuration
+  /// @abstract
+  /// A property indicating the receiver's current active minimum frame duration (the reciprocal of its max frame rate).
+  ///
+  /// @discussion
+  /// An AVCaptureDevice's activeVideoMinFrameDuration property is the reciprocal of its active maximum frame rate. To limit the max frame rate of the capture device, clients may set this property to a value supported by the receiver's activeFormat (see AVCaptureDeviceFormat's videoSupportedFrameRateRanges property). Clients may set this property's value to kCMTimeInvalid to return activeVideoMinFrameDuration to its default value for the given activeFormat.
+  ///
+  /// -setActiveVideoMinFrameDuration: throws an NSInvalidArgumentException if set to an unsupported value.
+  ///
+  /// -setActiveVideoMinFrameDuration: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  ///
+  /// Clients can observe automatic changes to the receiver's activeVideoMinFrameDuration by key value observing this property.
+  ///
+  /// On iOS, the receiver's activeVideoMinFrameDuration resets to its default value under the following conditions:
+  /// - The receiver's activeFormat changes
+  /// - The receiver's AVCaptureDeviceInput's session's sessionPreset changes
+  /// - The receiver's AVCaptureDeviceInput is added to a session
+  ///
+  /// When exposureMode is AVCaptureExposureModeCustom, setting the activeVideoMinFrameDuration affects max frame rate, but not exposureDuration. You may use setExposureModeCustomWithDuration:ISO:completionHandler: to set a shorter exposureDuration than your activeVideoMinFrameDuration, if desired.
+  ///
+  /// When autoVideoFrameRateEnabled is true, setting activeVideoMinFrameDuration throws an NSInvalidArgumentException.
+  set activeVideoMinFrameDuration(CMTime value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setActiveVideoMinFrameDuration:',
+      iOS: (false, (7, 0, 0)),
+    );
+    _objc_msgSend_1hznzoi(
+      _$$ref.pointer,
+      _sel_setActiveVideoMinFrameDuration_,
+      value,
+    );
+  }
+
+  /// Indicates whether the receiver should enable auto video frame rate.
+  ///
+  /// When you enable this property, the device automatically adjusts the active frame rate, depending on light level. Under low light conditions, it decreases the frame rate to properly expose the scene. For formats with a maximum frame rate of 30 fps, the device switches the frame rate between 30 - 24. For formats with a maximum frame rate of 60 fps, the device switches the frame rate between 60 - 30 - 24.
+  ///
+  /// Setting this property throws an `NSInvalidArgumentException` if the active format's ``AVCaptureDeviceFormat/autoVideoFrameRateSupported`` returns `false`. When you change the device's active format, this property resets to its default value of `false`.
+  ///
+  /// If you set this property to `true`, frame rate is under device control, and you may not set ``activeVideoMinFrameDuration`` or ``activeVideoMaxFrameDuration``. Doing so throws an `NSInvalidArgumentException`.
+  ///
+  /// - Note: Setting this property to `true` throws an `NSInvalidArgumentException` if ``videoFrameDurationLocked`` or ``followingExternalSyncDevice`` are `true`.
+  set isAutoVideoFrameRateEnabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setAutoVideoFrameRateEnabled:',
+      iOS: (false, (18, 0, 0)),
+      macOS: (false, (15, 0, 0)),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setAutoVideoFrameRateEnabled_,
+      value,
+    );
+  }
+
+  /// !
+  /// @method supportsAVCaptureSessionPreset:
+  /// @abstract
+  /// Returns whether the receiver can be used in an AVCaptureSession configured with the given preset.
+  ///
+  /// @param preset
+  /// An AVCaptureSession preset.
+  /// @result
+  /// YES if the receiver can be used with the given preset, NO otherwise.
+  ///
+  /// @discussion
+  /// An AVCaptureSession instance can be associated with a preset that configures its inputs and outputs to fulfill common use cases. This method can be used to determine if the receiver can be used in a capture session with the given preset. Presets are defined in AVCaptureSession.h.
+  bool supportsAVCaptureSessionPreset(objc.NSString preset) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = preset.ref;
+    return _objc_msgSend_19nvye5(
+      _$$ref.pointer,
+      _sel_supportsAVCaptureSessionPreset_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// !
+  /// @property transportType
+  /// @abstract
+  /// The transport type of the receiver (e.g. USB, PCI, etc).
+  ///
+  /// @discussion
+  /// This property can be used to discover the transport type of a capture device. Transport types are defined in <IOKit/audio/IOAudioTypes.h> as kIOAudioDeviceTransportType*.
+  int get transportType {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.transportType',
+      iOS: (true, null),
+    );
+    return _objc_msgSend_1gcq84o(_$$ref.pointer, _sel_transportType);
+  }
+
+  /// !
+  /// @property uniqueID
+  /// @abstract
+  /// An ID unique to the model of device corresponding to the receiver.
+  ///
+  /// @discussion
+  /// Every available capture device has a unique ID that persists on one system across device connections and disconnections, application restarts, and reboots of the system itself. Applications can store the value returned by this property to recall or track the status of a specific device in the future.
+  objc.NSString get uniqueID {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.uniqueID',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_uniqueID);
+    return objc.NSString.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @method unlockForConfiguration
+  /// @abstract
+  /// Release exclusive control over device hardware properties.
+  ///
+  /// @discussion
+  /// This method should be called to match an invocation of lockForConfiguration: when an application no longer needs to keep device hardware properties from changing automatically.
+  void unlockForConfiguration() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.unlockForConfiguration',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_unlockForConfiguration);
+  }
+}
+
+/// AVCaptureDeviceAuthorization
+extension AVCaptureDeviceAuthorization on AVCaptureDevice {
+  /// !
+  /// @method authorizationStatusForMediaType:
+  /// @abstract
+  /// Returns the client's authorization status for accessing the underlying hardware that supports a given media type.
+  ///
+  /// @param mediaType
+  /// The media type, either AVMediaTypeVideo or AVMediaTypeAudio
+  /// @result
+  /// The authorization status of the client
+  ///
+  /// @discussion
+  /// This method returns the AVAuthorizationStatus of the client for accessing the underlying hardware supporting the media type. Media type constants are defined in AVMediaFormat.h. If any media type other than AVMediaTypeVideo or AVMediaTypeAudio is supplied, an NSInvalidArgumentException will be thrown. If the status is AVAuthorizationStatusNotDetermined, you may use the +requestAccessForMediaType:completionHandler: method to request access by prompting the user.
+  static AVAuthorizationStatus authorizationStatusForMediaType(
+    objc.NSString mediaType,
+  ) {
+    final _$$ref = mediaType.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.authorizationStatusForMediaType:',
+      iOS: (false, (7, 0, 0)),
+      macOS: (false, (10, 14, 0)),
+    );
+    final $ret = _objc_msgSend_1966nw1(
+      _class_AVCaptureDevice,
+      _sel_authorizationStatusForMediaType_,
+      _$$ref.pointer,
+    );
+    return AVAuthorizationStatus.fromValue($ret);
+  }
+
+  /// !
+  /// @method requestAccessForMediaType:completionHandler:
+  /// @abstract
+  /// Requests access to the underlying hardware for the media type, showing a dialog to the user if necessary.
+  ///
+  /// @param mediaType
+  /// The media type, either AVMediaTypeVideo or AVMediaTypeAudio
+  /// @param handler
+  /// A block called with the result of requesting access
+  ///
+  /// @discussion
+  /// Use this function to request access to the hardware for a given media type. Media type constants are defined in AVMediaFormat.h. If any media type other than AVMediaTypeVideo or AVMediaTypeAudio is supplied, an NSInvalidArgumentException will be thrown.
+  ///
+  /// This call will not block while the user is being asked for access, allowing the client to continue running. Until access has been granted, any AVCaptureDevices for the media type will vend silent audio samples or black video frames. The user is only asked for permission the first time the client requests access. Later calls use the permission granted by the user.
+  ///
+  /// Note that the authorization dialog will automatically be shown if the status is AVAuthorizationStatusNotDetermined when creating an AVCaptureDeviceInput.
+  ///
+  /// Invoking this method with AVMediaTypeAudio is equivalent to calling -[AVAudioSession requestRecordPermission:].
+  ///
+  /// The completion handler is called on an arbitrary dispatch queue. It is the client's responsibility to ensure that any UIKit-related updates are called on the main queue or main thread as a result.
+  static void requestAccessForMediaType(
+    objc.NSString mediaType, {
+    required objc.ObjCBlock<ffi.Void Function(ffi.Bool)> completionHandler,
+  }) {
+    final _$$ref = mediaType.ref;
+    final _$$ref$1 = completionHandler.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.requestAccessForMediaType:completionHandler:',
+      iOS: (false, (7, 0, 0)),
+      macOS: (false, (10, 14, 0)),
+    );
+    _objc_msgSend_o762yo(
+      _class_AVCaptureDevice,
+      _sel_requestAccessForMediaType_completionHandler_,
+      _$$ref.pointer,
+      _$$ref$1.pointer,
+    );
+  }
+}
+
+/// AVCaptureDeviceBackgroundReplacement
+extension AVCaptureDeviceBackgroundReplacement on AVCaptureDevice {
+  /// !
+  /// @property backgroundReplacementActive
+  /// @abstract
+  /// Indicates whether Background Replacement is currently active on a particular AVCaptureDevice.
+  ///
+  /// @discussion
+  /// This property is key-value observable.
+  bool get isBackgroundReplacementActive {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isBackgroundReplacementActive',
+      iOS: (false, (18, 0, 0)),
+      macOS: (false, (15, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isBackgroundReplacementActive,
+    );
+  }
+
+  /// !
+  /// @property backgroundReplacementEnabled
+  /// @abstract
+  /// A class property indicating whether the user has enabled the Background Replacement feature for this application.
+  static bool getIsBackgroundReplacementEnabled() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isBackgroundReplacementEnabled',
+      iOS: (false, (18, 0, 0)),
+      macOS: (false, (15, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _class_AVCaptureDevice,
+      _sel_isBackgroundReplacementEnabled,
+    );
+  }
+}
+
+/// AVCaptureDeviceCalibration
+extension AVCaptureDeviceCalibration on AVCaptureDevice {
+  /// !
+  /// @method extrinsicMatrixFromDevice:toDevice:
+  /// @abstract
+  /// An NSData containing the relative extrinsic matrix from one AVCaptureDevice to another.
+  /// @param fromDevice
+  /// The AVCaptureDevice to use as the source. Must be non nil or an NSInvalidArgumentException is thrown.
+  /// @param toDevice
+  /// The AVCaptureDevice to use as the destination. Must be non nil or an NSInvalidArgumentException is thrown.
+  ///
+  /// @discussion
+  /// The extrinsic matrix consists of a unitless 3x3 rotation matrix (R) on the left and a translation (t) 3x1 column vector on the right. The translation vector's units are millimeters. The extrinsics of the "toDevice" camera are expressed with respect to a reference camera "fromDevice". If X_from is a 3D point in "fromCamera"'s coordinate system, then it can be projected into "toCamera"'s coordinate system with X_to = [R | t] * X_from. Note that a matrix_float4x3 matrix is column major with 3 rows and 4 columns. The extrinsicMatrix is only provided for physical cameras for which factory calibrations exist. Virtual device cameras return nil.
+  /// /                       \
+  /// /   \   | r1,1  r1,2  r1,3 | t1 |
+  /// |R|t| = | r2,1  r2,2  r2,3 | t2 |
+  /// \   /   | r3,1  r3,2  r3,3 | t3 |
+  /// \                       /
+  ///
+  /// Note that if you enable video stabilization (see AVCaptureConnection.preferredVideoStabilizationMode), the pixels in stabilized video frames no longer match the relative extrinsicMatrix from one device to another due to warping. The extrinsicMatrix and camera intrinsics should only be used when video stabilization is disabled.
+  static objc.NSData? extrinsicMatrixFromDevice(
+    AVCaptureDevice fromDevice, {
+    required AVCaptureDevice toDevice,
+  }) {
+    final _$$ref = fromDevice.ref;
+    final _$$ref$1 = toDevice.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.extrinsicMatrixFromDevice:toDevice:',
+      iOS: (false, (13, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_15qeuct(
+      _class_AVCaptureDevice,
+      _sel_extrinsicMatrixFromDevice_toDevice_,
+      _$$ref.pointer,
+      _$$ref$1.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSData.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+/// AVCaptureDeviceCenterStage
+extension AVCaptureDeviceCenterStage on AVCaptureDevice {
+  /// !
+  /// @property centerStageRectOfInterest
+  /// @abstract
+  /// Specifies the effective region within the output pixel buffer that will be used to perform Center Stage framing.
+  ///
+  /// @discussion
+  /// Applications that wish to apply additional processing (such as cropping) on top of Center Stage's output can use this property to guide Center Stage's framing.
+  ///
+  /// The rectangle's origin is top left and is relative to the coordinate space of the output pixel buffer. The default value of this property is the value CGRectMake(0, 0, 1, 1), where {0,0} represents the top left of the picture area, and {1,1} represents the bottom right on an unrotated picture. This rectangle of interest is applied prior to rotation, mirroring or scaling.
+  ///
+  /// Pixels outside of this rectangle of interest will be blackened out.
+  ///
+  /// Setting this property has no impact on objects specified in the metadata output.
+  ///
+  /// -setCenterStageRectOfInterest: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:. -setCenterStageRectOfInterest: throws an NSInvalidArgumentException if none of the AVCaptureDeviceFormats supported by the receiver support CenterStage. -setCenterStageRectOfInterest: throws an NSInvalidArgumentException if +centerStageEnabled is NO on the AVCaptureDevice class. -setCenterStageRectOfInterest: throws an NSInvalidArgumentException if the provided rectOfInterest goes outside the normalized (0-1) coordinate space.
+  objc.CGRect get centerStageRectOfInterest {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.centerStageRectOfInterest',
+      iOS: (false, (16, 4, 0)),
+      macOS: (false, (13, 3, 0)),
+    );
+    final $ptr = pkg_ffi.calloc<objc.CGRect>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_bu1hbwStret(
+            $ptr,
+            _$$ref.pointer,
+            _sel_centerStageRectOfInterest,
+          )
+        : $ptr.ref = _objc_msgSend_bu1hbw(
+            _$$ref.pointer,
+            _sel_centerStageRectOfInterest,
+          );
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<objc.CGRect>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<objc.CGRect>($finalizable);
+  }
+
+  /// !
+  /// @property centerStageActive
+  /// @abstract
+  /// Indicates whether Center Stage is currently active on a particular AVCaptureDevice.
+  ///
+  /// @discussion
+  /// This readonly property returns YES when Center Stage is currently active on the receiver. When active, the camera automatically adjusts to keep people optimally framed within the field of view. The field of view may pan, tighten or widen as needed. Certain restrictions come into play when Center Stage is active:
+  /// - The device's minAvailableVideoZoomFactor and maxAvailableVideoZoomFactor become restricted (see AVCaptureDeviceFormat's videoMinZoomFactorForCenterStage and videoMaxZoomFactorForCenterStage).
+  /// - The device's activeVideoMinFrameDuration and activeVideoMaxFrameDuration are limited (see AVCaptureDeviceFormat's videoFrameRateRangeForCenterStage).
+  /// Center Stage may be enabled via user control or application control, depending on the current +AVCaptureDevice.centerStageControlMode. When +AVCaptureDevice.centerStageEnabled is YES, a particular AVCaptureDevice instance may return YES for this property, depending whether it supports the feature in its current configuration. Some device features are mutually exclusive to Center Stage:
+  /// - If depth data delivery is enabled on any output, such as AVCaptureDepthDataOutput, or -AVCapturePhotoOutput.depthDataDeliveryEnabled, Center Stage is deactivated.
+  /// - If geometricDistortionCorrectionSupported is YES, geometricDistortionCorrectionEnabled must also be YES, or Center Stage is deactivated.
+  /// This property is key-value observable.
+  bool get isCenterStageActive {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isCenterStageActive',
+      iOS: (false, (14, 5, 0)),
+      macOS: (false, (12, 3, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isCenterStageActive);
+  }
+
+  /// !
+  /// @property centerStageRectOfInterestSupported
+  /// @abstract
+  /// Indicates whether the device supports the Center Stage Rect of Interest feature.
+  ///
+  /// @discussion
+  /// This property returns YES if the device supports Center Stage Rect of Interest.
+  bool get isCenterStageRectOfInterestSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isCenterStageRectOfInterestSupported',
+      iOS: (true, null),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isCenterStageRectOfInterestSupported,
+    );
+  }
+
+  /// !
+  /// @property centerStageRectOfInterest
+  /// @abstract
+  /// Specifies the effective region within the output pixel buffer that will be used to perform Center Stage framing.
+  ///
+  /// @discussion
+  /// Applications that wish to apply additional processing (such as cropping) on top of Center Stage's output can use this property to guide Center Stage's framing.
+  ///
+  /// The rectangle's origin is top left and is relative to the coordinate space of the output pixel buffer. The default value of this property is the value CGRectMake(0, 0, 1, 1), where {0,0} represents the top left of the picture area, and {1,1} represents the bottom right on an unrotated picture. This rectangle of interest is applied prior to rotation, mirroring or scaling.
+  ///
+  /// Pixels outside of this rectangle of interest will be blackened out.
+  ///
+  /// Setting this property has no impact on objects specified in the metadata output.
+  ///
+  /// -setCenterStageRectOfInterest: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:. -setCenterStageRectOfInterest: throws an NSInvalidArgumentException if none of the AVCaptureDeviceFormats supported by the receiver support CenterStage. -setCenterStageRectOfInterest: throws an NSInvalidArgumentException if +centerStageEnabled is NO on the AVCaptureDevice class. -setCenterStageRectOfInterest: throws an NSInvalidArgumentException if the provided rectOfInterest goes outside the normalized (0-1) coordinate space.
+  set centerStageRectOfInterest(objc.CGRect value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setCenterStageRectOfInterest:',
+      iOS: (false, (16, 4, 0)),
+      macOS: (false, (13, 3, 0)),
+    );
+    _objc_msgSend_1okkq16(
+      _$$ref.pointer,
+      _sel_setCenterStageRectOfInterest_,
+      value,
+    );
+  }
+
+  /// !
+  /// @property centerStageControlMode
+  /// @abstract
+  /// A class property indicating the current mode of Center Stage control (user, app, or cooperative).
+  ///
+  /// @discussion
+  /// This class property determines how the Center Stage feature is controlled. When set to the default value of AVCaptureCenterStageControlModeUser, centerStageEnabled may not be set programmatically and throws an NSInvalidArgumentException. In User mode, the feature may only be set by the user in Control Center. If you wish to take Center Stage control away from the user and exclusively enable / disable it programmatically, set this property to AVCaptureCenterStageControlModeApp. When under exclusive app control, Center Stage user control is disallowed (for instance, the toggle is grayed out in Control Center). If you wish to take control of Center Stage, but also cooperate with the user by listening for and appropriately reacting to their changes to the centerStageEnabled property, set this property to AVCaptureCenterStageControlModeCooperative. Note that in this mode, the onus is on you, the app developer, to honor user intent and conform your AVCaptureSession configuration to make Center Stage active (see the AVCaptureDevice instance property centerStageActive). In cooperative mode, the centerStageEnabled property may change at any time (such as when the user enables / disables the feature in Control Center).
+  static AVCaptureCenterStageControlMode getCenterStageControlMode() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.centerStageControlMode',
+      iOS: (false, (14, 5, 0)),
+      macOS: (false, (12, 3, 0)),
+    );
+    final $ret = _objc_msgSend_e1qj8x(
+      _class_AVCaptureDevice,
+      _sel_centerStageControlMode,
+    );
+    return AVCaptureCenterStageControlMode.fromValue($ret);
+  }
+
+  /// !
+  /// @property centerStageEnabled
+  /// @abstract
+  /// A class property indicating whether the Center Stage feature is currently enabled or disabled (such as in Control Center or programmatically via your app).
+  ///
+  /// @discussion
+  /// This property may only be set if centerStageControlMode is AVCaptureCenterStageControlModeApp or AVCaptureCenterStageControlModeCooperative, and otherwise throws an NSInvalidArgumentException. When centerStageControlMode is AVCaptureCenterStageControlModeUser or AVCaptureCenterStageControlModeCooperative, this property may change according to user desire (such as enabling / disabling the feature in Control Center), so you should key-value observe it.
+  static bool getIsCenterStageEnabled() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isCenterStageEnabled',
+      iOS: (false, (14, 5, 0)),
+      macOS: (false, (12, 3, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _class_AVCaptureDevice,
+      _sel_isCenterStageEnabled,
+    );
+  }
+
+  /// !
+  /// @property centerStageControlMode
+  /// @abstract
+  /// A class property indicating the current mode of Center Stage control (user, app, or cooperative).
+  ///
+  /// @discussion
+  /// This class property determines how the Center Stage feature is controlled. When set to the default value of AVCaptureCenterStageControlModeUser, centerStageEnabled may not be set programmatically and throws an NSInvalidArgumentException. In User mode, the feature may only be set by the user in Control Center. If you wish to take Center Stage control away from the user and exclusively enable / disable it programmatically, set this property to AVCaptureCenterStageControlModeApp. When under exclusive app control, Center Stage user control is disallowed (for instance, the toggle is grayed out in Control Center). If you wish to take control of Center Stage, but also cooperate with the user by listening for and appropriately reacting to their changes to the centerStageEnabled property, set this property to AVCaptureCenterStageControlModeCooperative. Note that in this mode, the onus is on you, the app developer, to honor user intent and conform your AVCaptureSession configuration to make Center Stage active (see the AVCaptureDevice instance property centerStageActive). In cooperative mode, the centerStageEnabled property may change at any time (such as when the user enables / disables the feature in Control Center).
+  static void setCenterStageControlMode(AVCaptureCenterStageControlMode value) {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setCenterStageControlMode:',
+      iOS: (false, (14, 5, 0)),
+      macOS: (false, (12, 3, 0)),
+    );
+    _objc_msgSend_1wy8485(
+      _class_AVCaptureDevice,
+      _sel_setCenterStageControlMode_,
+      value.value,
+    );
+  }
+
+  /// !
+  /// @property centerStageEnabled
+  /// @abstract
+  /// A class property indicating whether the Center Stage feature is currently enabled or disabled (such as in Control Center or programmatically via your app).
+  ///
+  /// @discussion
+  /// This property may only be set if centerStageControlMode is AVCaptureCenterStageControlModeApp or AVCaptureCenterStageControlModeCooperative, and otherwise throws an NSInvalidArgumentException. When centerStageControlMode is AVCaptureCenterStageControlModeUser or AVCaptureCenterStageControlModeCooperative, this property may change according to user desire (such as enabling / disabling the feature in Control Center), so you should key-value observe it.
+  static void setIsCenterStageEnabled(bool value) {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setCenterStageEnabled:',
+      iOS: (false, (14, 5, 0)),
+      macOS: (false, (12, 3, 0)),
+    );
+    _objc_msgSend_1s56lr9(
+      _class_AVCaptureDevice,
+      _sel_setCenterStageEnabled_,
+      value,
+    );
+  }
+}
+
+/// AVCaptureDeviceCinematicVideoCapture
+extension AVCaptureDeviceCinematicVideoCapture on AVCaptureDevice {
+  /// The current scene monitoring statuses related to Cinematic Video capture.
+  ///
+  /// Monitor this property via key-value observation to present a UI informing the user that they should reframe their scene for a better Cinematic Video experience ("scene is too dark").
+  objc.NSSet get cinematicVideoCaptureSceneMonitoringStatuses {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.cinematicVideoCaptureSceneMonitoringStatuses',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_cinematicVideoCaptureSceneMonitoringStatuses,
+    );
+    return objc.NSSet.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+/// AVCaptureDeviceColorSpaceSupport
+extension AVCaptureDeviceColorSpaceSupport on AVCaptureDevice {
+  /// !
+  /// @property activeColorSpace
+  /// @abstract
+  /// Indicates the receiver's current active color space.
+  ///
+  /// @discussion
+  /// By default, an AVCaptureDevice attached to an AVCaptureSession is automatically configured for wide color by the AVCaptureSession (see AVCaptureSession automaticallyConfiguresCaptureDeviceForWideColor). You may also set the activeColorSpace manually. To prevent the AVCaptureSession from undoing your work, remember to set AVCaptureSession's automaticallyConfiguresCaptureDeviceForWideColor property to NO. Changing the receiver's activeColorSpace while the session is running requires a disruptive reconfiguration of the capture render pipeline. Movie captures in progress will be ended immediately; unfulfilled photo requests will be aborted; video preview will temporarily freeze. -setActiveColorSpace: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:.
+  AVCaptureColorSpace get activeColorSpace {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.activeColorSpace',
+      iOS: (false, (10, 0, 0)),
+      macOS: (false, (10, 15, 0)),
+    );
+    final $ret = _objc_msgSend_yaeek3(_$$ref.pointer, _sel_activeColorSpace);
+    return AVCaptureColorSpace.fromValue($ret);
+  }
+
+  /// !
+  /// @property activeColorSpace
+  /// @abstract
+  /// Indicates the receiver's current active color space.
+  ///
+  /// @discussion
+  /// By default, an AVCaptureDevice attached to an AVCaptureSession is automatically configured for wide color by the AVCaptureSession (see AVCaptureSession automaticallyConfiguresCaptureDeviceForWideColor). You may also set the activeColorSpace manually. To prevent the AVCaptureSession from undoing your work, remember to set AVCaptureSession's automaticallyConfiguresCaptureDeviceForWideColor property to NO. Changing the receiver's activeColorSpace while the session is running requires a disruptive reconfiguration of the capture render pipeline. Movie captures in progress will be ended immediately; unfulfilled photo requests will be aborted; video preview will temporarily freeze. -setActiveColorSpace: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:.
+  set activeColorSpace(AVCaptureColorSpace value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setActiveColorSpace:',
+      iOS: (false, (10, 0, 0)),
+      macOS: (false, (10, 15, 0)),
+    );
+    _objc_msgSend_1n6xeq7(
+      _$$ref.pointer,
+      _sel_setActiveColorSpace_,
+      value.value,
+    );
+  }
+}
+
+/// AVCaptureDeviceContinuityCamera
+extension AVCaptureDeviceContinuityCamera on AVCaptureDevice {
+  /// !
+  /// @property continuityCamera
+  /// @abstract
+  /// A property that reports YES if the receiver is a Continuity Camera.
+  ///
+  /// @discussion
+  /// Access this property to discover if the receiver is a Continuity Camera (external iPhone webcam).
+  bool get isContinuityCamera {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isContinuityCamera',
+      iOS: (false, (16, 0, 0)),
+      macOS: (false, (13, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isContinuityCamera);
+  }
+}
+
+/// AVCaptureDeviceDepthSupport
+extension AVCaptureDeviceDepthSupport on AVCaptureDevice {
+  /// !
+  /// @property activeDepthDataFormat
+  /// @abstract
+  /// The currently active depth data format of the receiver.
+  ///
+  /// @discussion
+  /// This property can be used to get or set the device's currently active depth data format. -setActiveDepthDataFormat: throws an NSInvalidArgumentException if set to a format not present in the activeFormat's -supportedDepthDataFormats array. -setActiveDepthDataFormat: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's activeDepthDataFormat by key value observing this property. On devices where depth data is not supported, this property returns nil.
+  ///
+  /// The frame rate of depth data may not be set directly. Depth data frame rate is synchronized to the device's activeMin/MaxFrameDurations. It may match the device's current frame rate, or lower, if depth data cannot be produced fast enough for the active video frame rate.
+  ///
+  /// Delivery of depth data to a AVCaptureDepthDataOutput may increase the system load, resulting in a reduced video frame rate for thermal sustainability.
+  AVCaptureDeviceFormat? get activeDepthDataFormat {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.activeDepthDataFormat',
+      iOS: (false, (11, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_activeDepthDataFormat,
+    );
+    return $ret.address == 0
+        ? null
+        : AVCaptureDeviceFormat.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @property activeDepthDataMinFrameDuration
+  /// @abstract
+  /// A property indicating the receiver's current active minimum depth data frame duration (the reciprocal of its maximum depth data frame rate).
+  ///
+  /// @discussion
+  /// This property may be used to set an upper limit to the frame rate at which depth data is produced. Lowering the depth data frame rate typically lowers power consumption which will increase the time the camera can run before an elevated system pressure state is reached.
+  ///
+  /// Setting this property to kCMTimeInvalid resets it to the active depth data format's default min frame duration. Setting this property to kCMTimePositiveInfinity results in a depth data frame rate of 0.
+  ///
+  /// The activeDepthDataMinFrameDuration gets reset whenever either the active video format or the active depth data format changes.
+  ///
+  /// -setActiveDepthDataMinFrameDuration: throws an NSRangeException if set to a value that is outside of the active depth data format's supported frame rate range.
+  /// -setActiveDepthDataMinFrameDuration: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  CMTime get activeDepthDataMinFrameDuration {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.activeDepthDataMinFrameDuration',
+      iOS: (false, (12, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ptr = pkg_ffi.calloc<CMTime>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_1f8hvjsStret(
+            $ptr,
+            _$$ref.pointer,
+            _sel_activeDepthDataMinFrameDuration,
+          )
+        : $ptr.ref = _objc_msgSend_1f8hvjs(
+            _$$ref.pointer,
+            _sel_activeDepthDataMinFrameDuration,
+          );
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<CMTime>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<CMTime>($finalizable);
+  }
+
+  /// !
+  /// @property maxAvailableVideoZoomFactor
+  /// @abstract
+  /// Indicates the maximum zoom factor available for the AVCaptureDevice's videoZoomFactor property.
+  ///
+  /// @discussion
+  /// On non-virtual devices the maxAvailableVideoZoomFactor is always equal to the activeFormat.videoMaxZoomFactor. If the device's videoZoomFactor property is assigned a value greater than activeFormat.videoMaxZoomFactor, an NSRangeException is thrown.
+  /// On a virtual device the maxAvailableVideoZoomFactor can change when the device is delivering depth data to one or more outputs (see -[AVCaptureDeviceFormat supportedVideoZoomFactorsForDepthDataDelivery]). When depth data delivery is enabled, allowed zoom factor values are governed by -[AVCaptureDeviceFormat supportedVideoZoomFactorsForDepthDataDelivery] and this contains the absolute maximum zoom of all allowed zoom factors.
+  /// Setting the videoZoomFactor to a value less than or equal to activeFormat.videoMaxZoomFactor, but greater than maxAvailableVideoZoomFactor results in the value being clamped to the maxAvailableVideoZoomFactor. Clients can key value observe the value of this property.
+  double get maxAvailableVideoZoomFactor {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.maxAvailableVideoZoomFactor',
+      iOS: (false, (11, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_1ukqyt8Fpret(
+            _$$ref.pointer,
+            _sel_maxAvailableVideoZoomFactor,
+          )
+        : _objc_msgSend_1ukqyt8(
+            _$$ref.pointer,
+            _sel_maxAvailableVideoZoomFactor,
+          );
+  }
+
+  /// !
+  /// @property minAvailableVideoZoomFactor
+  /// @abstract
+  /// Indicates the minimum zoom factor available for the AVCaptureDevice's videoZoomFactor property.
+  ///
+  /// @discussion
+  /// On non-virtual devices the minAvailableVideoZoomFactor is always 1.0. If the device's videoZoomFactor property is assigned a value smaller than 1.0, an NSRangeException is thrown.
+  /// On a virtual device the minAvailableVideoZoomFactor can change when the device is delivering depth data to one or more outputs (see -[AVCaptureDeviceFormat supportedVideoZoomFactorsForDepthDataDelivery]). When depth data delivery is enabled, allowed zoom factor values are governed by -[AVCaptureDeviceFormat supportedVideoZoomFactorsForDepthDataDelivery] and this contains the absolute minimum zoom of all allowed zoom factors.
+  /// Setting the videoZoomFactor to a value greater than or equal to 1.0, but lower than minAvailableVideoZoomFactor results in the value being clamped to the minAvailableVideoZoomFactor. Clients can key value observe the value of this property.
+  double get minAvailableVideoZoomFactor {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.minAvailableVideoZoomFactor',
+      iOS: (false, (11, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_1ukqyt8Fpret(
+            _$$ref.pointer,
+            _sel_minAvailableVideoZoomFactor,
+          )
+        : _objc_msgSend_1ukqyt8(
+            _$$ref.pointer,
+            _sel_minAvailableVideoZoomFactor,
+          );
+  }
+
+  /// !
+  /// @property activeDepthDataFormat
+  /// @abstract
+  /// The currently active depth data format of the receiver.
+  ///
+  /// @discussion
+  /// This property can be used to get or set the device's currently active depth data format. -setActiveDepthDataFormat: throws an NSInvalidArgumentException if set to a format not present in the activeFormat's -supportedDepthDataFormats array. -setActiveDepthDataFormat: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's activeDepthDataFormat by key value observing this property. On devices where depth data is not supported, this property returns nil.
+  ///
+  /// The frame rate of depth data may not be set directly. Depth data frame rate is synchronized to the device's activeMin/MaxFrameDurations. It may match the device's current frame rate, or lower, if depth data cannot be produced fast enough for the active video frame rate.
+  ///
+  /// Delivery of depth data to a AVCaptureDepthDataOutput may increase the system load, resulting in a reduced video frame rate for thermal sustainability.
+  set activeDepthDataFormat(AVCaptureDeviceFormat? value) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = value?.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setActiveDepthDataFormat:',
+      iOS: (false, (11, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setActiveDepthDataFormat_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// !
+  /// @property activeDepthDataMinFrameDuration
+  /// @abstract
+  /// A property indicating the receiver's current active minimum depth data frame duration (the reciprocal of its maximum depth data frame rate).
+  ///
+  /// @discussion
+  /// This property may be used to set an upper limit to the frame rate at which depth data is produced. Lowering the depth data frame rate typically lowers power consumption which will increase the time the camera can run before an elevated system pressure state is reached.
+  ///
+  /// Setting this property to kCMTimeInvalid resets it to the active depth data format's default min frame duration. Setting this property to kCMTimePositiveInfinity results in a depth data frame rate of 0.
+  ///
+  /// The activeDepthDataMinFrameDuration gets reset whenever either the active video format or the active depth data format changes.
+  ///
+  /// -setActiveDepthDataMinFrameDuration: throws an NSRangeException if set to a value that is outside of the active depth data format's supported frame rate range.
+  /// -setActiveDepthDataMinFrameDuration: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  set activeDepthDataMinFrameDuration(CMTime value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setActiveDepthDataMinFrameDuration:',
+      iOS: (false, (12, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1hznzoi(
+      _$$ref.pointer,
+      _sel_setActiveDepthDataMinFrameDuration_,
+      value,
+    );
+  }
+}
+
+/// AVCaptureDeviceDeskViewCamera
+extension AVCaptureDeviceDeskViewCamera on AVCaptureDevice {
+  /// !
+  /// @property companionDeskViewCamera
+  /// @abstract
+  /// A reference to the Desk View Camera that is associated with and derived from this camera.
+  ///
+  /// @discussion
+  /// The companionDeskViewCamera property allows you to discover if the receiver has a paired Desk View Camera which derives its desk framing from the receiver's ultra wide frame. In the presence of multiple Continuity Cameras, this property allows you to pair a particular Continuity Camera with its associated Desk View Camera.
+  AVCaptureDevice? get companionDeskViewCamera {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.companionDeskViewCamera',
+      iOS: (false, (16, 0, 0)),
+      macOS: (false, (13, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_companionDeskViewCamera,
+    );
+    return $ret.address == 0
+        ? null
+        : AVCaptureDevice.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+/// AVCaptureDeviceEdgeLight
+extension AVCaptureDeviceEdgeLight on AVCaptureDevice {
+  /// A class property indicating whether the edge light UI is actively being shown on a screen.
+  ///
+  /// This readonly property reflects whether the edge light UI is actively being shown on a screen. It is key-value observable.
+  static bool getIsEdgeLightActive() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isEdgeLightActive',
+      iOS: (false, (26, 2, 0)),
+      macOS: (false, (26, 2, 0)),
+    );
+    return _objc_msgSend_91o635(_class_AVCaptureDevice, _sel_isEdgeLightActive);
+  }
+
+  /// A class property indicating whether the Edge Light feature is currently enabled in Control Center.
+  ///
+  /// This readonly property changes to reflect the Edge Light state in Control Center. It is key-value observable.
+  static bool getIsEdgeLightEnabled() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isEdgeLightEnabled',
+      iOS: (false, (26, 2, 0)),
+      macOS: (false, (26, 2, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _class_AVCaptureDevice,
+      _sel_isEdgeLightEnabled,
+    );
+  }
+}
+
+/// AVCaptureDeviceExposure
+extension AVCaptureDeviceExposure on AVCaptureDevice {
+  /// !
+  /// @property ISO
+  /// @abstract
+  /// The current exposure ISO value.
+  ///
+  /// @discussion
+  /// This property controls the sensor's sensitivity to light by means of a gain value applied to the signal. Only ISO values between activeFormat.minISO and activeFormat.maxISO are supported. Higher values will result in noisier images. This property is key-value observable. It can be read at any time, regardless of exposure mode, but can only be set via setExposureModeCustomWithDuration:ISO:completionHandler:.
+  double get ISO {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.ISO',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_2cgrxlFpret(_$$ref.pointer, _sel_ISO)
+        : _objc_msgSend_2cgrxl(_$$ref.pointer, _sel_ISO);
+  }
+
+  /// !
+  /// @constant activeMaxExposureDuration
+  /// @abstract
+  /// The maximum exposure (integration) time that may be used by the auto exposure algorithm.
+  ///
+  /// @discussion
+  /// When an AVCaptureDevice's exposureMode is set to AVCaptureExposureModeAutoExpose or AVCaptureExposureModeContinuousAutoExposure, the auto exposure algorithm picks a default max exposure duration that is tuned for the current configuration, balancing low light image quality with motion preservation. By querying or key-value observing this property, you may find out the current max exposure duration in use. You may also override the default value by setting this property to a value between activeFormat.maxExposureDuration and activeFormat.minExposureDuration. An NSRangeException is thrown if you pass an out-of-bounds exposure duration. Setting the property to the special value of kCMTimeInvalid resets the auto exposure max duration to the device's default for your current configuration. When the device's activeFormat or the AVCaptureSession's sessionPreset changes, this property resets to the default max exposure duration for the new format or session preset.
+  ///
+  /// On some devices, the auto exposure algorithm picks a different max exposure duration for a given format depending whether you used the -[AVCaptureSession setSessionPreset:] API or the -[AVCaptureDevice setActiveFormat:] API to set the format. To ensure uniform default handling of max exposure duration, you can set your AVCaptureDeviceInput's unifiedAutoExposureDefaultsEnabled property to YES.
+  CMTime get activeMaxExposureDuration {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.activeMaxExposureDuration',
+      iOS: (false, (12, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ptr = pkg_ffi.calloc<CMTime>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_1f8hvjsStret(
+            $ptr,
+            _$$ref.pointer,
+            _sel_activeMaxExposureDuration,
+          )
+        : $ptr.ref = _objc_msgSend_1f8hvjs(
+            _$$ref.pointer,
+            _sel_activeMaxExposureDuration,
+          );
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<CMTime>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<CMTime>($finalizable);
+  }
+
+  /// !
+  /// @property automaticallyAdjustsFaceDrivenAutoExposureEnabled
+  /// @abstract
+  /// Indicates whether the receiver should automatically adjust face-driven auto exposure.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL that determines the receiver's automatic adjustment of face-driven auto exposure. Default is YES on all platforms, if the receiver supports auto exposure. This property must be set to NO before manually setting faceDrivenAutoExposureEnabled to YES/NO. -setAutomaticallyAdjustsFaceDrivenAutoExposureEnabled: throws an NSInvalidArgumentException if the receiver doesn't support auto exposure. -setAutomaticallyAdjustsFaceDrivenAutoExposureEnabled: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:. After setting automaticallyAdjustsFaceDrivenAutoExposureEnabled, call -setExposureMode: to apply the change.
+  bool get automaticallyAdjustsFaceDrivenAutoExposureEnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.automaticallyAdjustsFaceDrivenAutoExposureEnabled',
+      iOS: (false, (15, 4, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_automaticallyAdjustsFaceDrivenAutoExposureEnabled,
+    );
+  }
+
+  /// The default rectangle of interest used for a given exposure point of interest.
+  ///
+  /// - Parameter pointOfInterest: The point of interest for which you want the default rectangle of interest.
+  ///
+  /// For example, pass `(0.5, 0.5)` to get the exposure rectangle of interest used for the default exposure point of interest at `(0.5, 0.5)`.
+  ///
+  /// This method returns `CGRectNull` if ``exposureRectOfInterestSupported`` returns `false`.
+  objc.CGRect defaultRectForExposurePointOfInterest(
+    objc.CGPoint pointOfInterest,
+  ) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.defaultRectForExposurePointOfInterest:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    final $ptr = pkg_ffi.calloc<objc.CGRect>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_o5dvpjStret(
+            $ptr,
+            _$$ref.pointer,
+            _sel_defaultRectForExposurePointOfInterest_,
+            pointOfInterest,
+          )
+        : $ptr.ref = _objc_msgSend_o5dvpj(
+            _$$ref.pointer,
+            _sel_defaultRectForExposurePointOfInterest_,
+            pointOfInterest,
+          );
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<objc.CGRect>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<objc.CGRect>($finalizable);
+  }
+
+  /// !
+  /// @property exposureDuration
+  /// @abstract
+  /// The length of time over which exposure takes place.
+  ///
+  /// @discussion
+  /// Only exposure duration values between activeFormat.minExposureDuration and activeFormat.maxExposureDuration are supported. This property is key-value observable. It can be read at any time, regardless of exposure mode, but can only be set via setExposureModeCustomWithDuration:ISO:completionHandler:.
+  CMTime get exposureDuration {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.exposureDuration',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ptr = pkg_ffi.calloc<CMTime>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_1f8hvjsStret(
+            $ptr,
+            _$$ref.pointer,
+            _sel_exposureDuration,
+          )
+        : $ptr.ref = _objc_msgSend_1f8hvjs(
+            _$$ref.pointer,
+            _sel_exposureDuration,
+          );
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<CMTime>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<CMTime>($finalizable);
+  }
+
+  /// !
+  /// @property exposureMode
+  /// @abstract
+  /// Indicates current exposure mode of the receiver, if it has adjustable exposure.
+  ///
+  /// @discussion
+  /// The value of this property is an AVCaptureExposureMode that determines the receiver's exposure mode, if it has adjustable exposure. -setExposureMode: throws an NSInvalidArgumentException if set to an unsupported value (see -isExposureModeSupported:). -setExposureMode: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. When using AVCapturePhotoOutput and capturing photos with AVCapturePhotoSettings' photoQualityPrioritization property set to AVCapturePhotoQualityPrioritizationBalanced or higher, the receiver's ISO and exposureDuration values may be overridden when exposing the photo if the scene is dark enough to warrant some form of multi-image fusion to improve quality. To ensure that the receiver's ISO and exposureDuration values are honored while in AVCaptureExposureModeCustom or AVCaptureExposureModeLocked, you must set your AVCapturePhotoSettings.photoQualityPrioritization property to AVCapturePhotoQualityPrioritizationSpeed. The same rule applies if you are using the deprecated AVCapturePhotoSettings.autoStillImageStabilizationEnabled property; you must set it to NO to preserve your custom exposure values in the photo capture. Likewise if you're using AVCaptureStillImageOutput, automaticallyEnablesStillImageStabilizationWhenAvailable must be set to NO to preserve your custom exposure values in a still image capture. Clients can observe automatic changes to the receiver's exposureMode by key value observing this property.
+  AVCaptureExposureMode get exposureMode {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.exposureMode',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $ret = _objc_msgSend_mzpwv6(_$$ref.pointer, _sel_exposureMode);
+    return AVCaptureExposureMode.fromValue($ret);
+  }
+
+  /// !
+  /// @property exposurePointOfInterest
+  /// @abstract
+  /// Indicates current exposure point of interest of the receiver, if it has one.
+  ///
+  /// @discussion
+  /// The value of this property is a CGPoint that determines the receiver's exposure point of interest, if it has adjustable exposure. A value of (0,0) indicates that the camera should adjust exposure based on the top left corner of the image, while a value of (1,1) indicates that it should adjust exposure based on the bottom right corner. The default value is (0.5,0.5). -setExposurePointOfInterest: throws an NSInvalidArgumentException if isExposurePointOfInterestSupported returns NO. -setExposurePointOfInterest: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Note that setting exposurePointOfInterest alone does not initiate an exposure operation. After setting exposurePointOfInterest, call -setExposureMode: to apply the new point of interest.
+  objc.CGPoint get exposurePointOfInterest {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.exposurePointOfInterest',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_1uwdhlk(_$$ref.pointer, _sel_exposurePointOfInterest);
+  }
+
+  /// The device's current exposure rectangle of interest, if it has one.
+  ///
+  /// The value of this property is a ``CGRect`` determining the device's exposure rectangle of interest. Use this as an alternative to setting ``exposurePointOfInterest``, as it allows you to specify both a location and size. For example, a value of `CGRectMake(0, 0, 1, 1)` tells the device to use the entire field of view when determining the exposure, while `CGRectMake(0, 0, 0.25, 0.25)` indicates the top left sixteenth, and `CGRectMake(0.75, 0.75, 0.25, 0.25)` indicates the bottom right sixteenth. Setting ``exposureRectOfInterest`` throws an `NSInvalidArgumentException` if ``exposureRectOfInterestSupported`` returns `false`. Setting ``exposureRectOfInterest`` throws an `NSInvalidArgumentException` if your provided rectangle's size is smaller than the ``minExposureRectOfInterestSize``. Setting ``exposureRectOfInterest`` throws an `NSGenericException` if you call it without first obtaining exclusive access to the device using ``AVCaptureDevice/lockForConfiguration:``. Setting ``exposureRectOfInterest`` updates the device's ``exposurePointOfInterest`` to the center of your provided rectangle of interest. If you later set the device's ``exposurePointOfInterest``, the ``exposureRectOfInterest`` resets to the default sized rectangle of interest for the new exposure point of interest. If you change your ``AVCaptureDevice/activeFormat``, the point of interest and rectangle of interest both revert to their default values. You can observe automatic changes to the device's ``exposureRectOfInterest`` by key-value observing this property.
+  ///
+  /// - Note: Setting ``exposureRectOfInterest`` alone does not initiate an exposure operation. After setting ``exposureRectOfInterest``, set ``exposureMode`` to apply the new rectangle of interest.
+  objc.CGRect get exposureRectOfInterest {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.exposureRectOfInterest',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    final $ptr = pkg_ffi.calloc<objc.CGRect>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_bu1hbwStret(
+            $ptr,
+            _$$ref.pointer,
+            _sel_exposureRectOfInterest,
+          )
+        : $ptr.ref = _objc_msgSend_bu1hbw(
+            _$$ref.pointer,
+            _sel_exposureRectOfInterest,
+          );
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<objc.CGRect>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<objc.CGRect>($finalizable);
+  }
+
+  /// !
+  /// @property exposureTargetBias
+  /// @abstract
+  /// Bias applied to the target exposure value, in EV units.
+  ///
+  /// @discussion
+  /// When exposureMode is AVCaptureExposureModeContinuousAutoExposure or AVCaptureExposureModeLocked, the bias will affect both metering (exposureTargetOffset), and the actual exposure level (exposureDuration and ISO). When the exposure mode is AVCaptureExposureModeCustom, it will only affect metering. This property is key-value observable. It can be read at any time, but can only be set via setExposureTargetBias:completionHandler:.
+  double get exposureTargetBias {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.exposureTargetBias',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_2cgrxlFpret(_$$ref.pointer, _sel_exposureTargetBias)
+        : _objc_msgSend_2cgrxl(_$$ref.pointer, _sel_exposureTargetBias);
+  }
+
+  /// !
+  /// @property exposureTargetOffset
+  /// @abstract
+  /// Indicates the metered exposure level's offset from the target exposure value, in EV units.
+  ///
+  /// @discussion
+  /// The value of this read-only property indicates the difference between the metered exposure level of the current scene and the target exposure value. This property is key-value observable.
+  double get exposureTargetOffset {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.exposureTargetOffset',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_2cgrxlFpret(_$$ref.pointer, _sel_exposureTargetOffset)
+        : _objc_msgSend_2cgrxl(_$$ref.pointer, _sel_exposureTargetOffset);
+  }
+
+  /// !
+  /// @property adjustingExposure
+  /// @abstract
+  /// Indicates whether the receiver is currently adjusting camera exposure.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver's camera exposure is being automatically adjusted because its exposure mode is AVCaptureExposureModeAutoExpose or AVCaptureExposureModeContinuousAutoExposure. Clients can observe the value of this property to determine whether the camera exposure is stable or is being automatically adjusted.
+  bool get isAdjustingExposure {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isAdjustingExposure',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isAdjustingExposure);
+  }
+
+  /// !
+  /// @method isExposureModeSupported:
+  /// @abstract
+  /// Returns whether the receiver supports the given exposure mode.
+  ///
+  /// @param exposureMode
+  /// An AVCaptureExposureMode to be checked.
+  /// @result
+  /// YES if the receiver supports the given exposure mode, NO otherwise.
+  ///
+  /// @discussion
+  /// The receiver's exposureMode property can only be set to a certain mode if this method returns YES for that mode.
+  bool isExposureModeSupported(AVCaptureExposureMode exposureMode) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isExposureModeSupported:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_13xzx52(
+      _$$ref.pointer,
+      _sel_isExposureModeSupported_,
+      exposureMode.value,
+    );
+  }
+
+  /// !
+  /// @property exposurePointOfInterestSupported:
+  /// @abstract
+  /// Indicates whether the receiver supports exposure points of interest.
+  ///
+  /// @discussion
+  /// The receiver's exposurePointOfInterest property can only be set if this property returns YES.
+  bool get isExposurePointOfInterestSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isExposurePointOfInterestSupported',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isExposurePointOfInterestSupported,
+    );
+  }
+
+  /// Whether the device supports exposure rectangles of interest.
+  ///
+  /// You may only set the device's ``exposureRectOfInterest`` property if this property returns `true`.
+  bool get isExposureRectOfInterestSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isExposureRectOfInterestSupported',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isExposureRectOfInterestSupported,
+    );
+  }
+
+  /// !
+  /// @property faceDrivenAutoExposureEnabled
+  /// @abstract
+  /// Indicates whether face-driven auto exposure is enabled on the receiver.
+  ///
+  /// @discussion
+  /// Default is YES for all apps linked on or after iOS 15.4 when the receiver supports auto exposure. -setFaceDrivenAutoExposureEnabled: throws an NSInvalidArgumentException if automaticallyAdjustsFaceDrivenAutoExposureEnabled returns YES. -setFaceDrivenAutoExposureEnabled: throws an NSInvalidArgumentException if the receiver doesn't support auto exposure. -setFaceDrivenAutoExposureEnabled: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:. Note that setting faceDrivenAutoExposureEnabled alone does not initiate this exposure change operation. After setting faceDrivenAutoExposureEnabled, call -setExposureMode: to apply the change.
+  bool get isFaceDrivenAutoExposureEnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isFaceDrivenAutoExposureEnabled',
+      iOS: (false, (15, 4, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isFaceDrivenAutoExposureEnabled,
+    );
+  }
+
+  /// !
+  /// @property lensAperture
+  /// @abstract
+  /// The size of the lens diaphragm.
+  ///
+  /// @discussion
+  /// The value of this property is a float indicating the size (f number) of the lens diaphragm. This property does not change.
+  double get lensAperture {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.lensAperture',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_2cgrxlFpret(_$$ref.pointer, _sel_lensAperture)
+        : _objc_msgSend_2cgrxl(_$$ref.pointer, _sel_lensAperture);
+  }
+
+  /// !
+  /// @property maxExposureTargetBias
+  /// @abstract
+  /// A float indicating the maximum supported exposure bias, in EV units.
+  ///
+  /// @discussion
+  /// This read-only property indicates the maximum supported exposure bias.
+  double get maxExposureTargetBias {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.maxExposureTargetBias',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_2cgrxlFpret(_$$ref.pointer, _sel_maxExposureTargetBias)
+        : _objc_msgSend_2cgrxl(_$$ref.pointer, _sel_maxExposureTargetBias);
+  }
+
+  /// The minimum size you may use when specifying a rectangle of interest.
+  ///
+  /// The size returned is in normalized coordinates, and depends on the current ``AVCaptureDevice/activeFormat``. If ``exposureRectOfInterestSupported`` returns `false`, this property returns { 0, 0 }.
+  objc.CGSize get minExposureRectOfInterestSize {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.minExposureRectOfInterestSize',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    return _objc_msgSend_1vdfken(
+      _$$ref.pointer,
+      _sel_minExposureRectOfInterestSize,
+    );
+  }
+
+  /// !
+  /// @property minExposureTargetBias
+  /// @abstract
+  /// A float indicating the minimum supported exposure bias, in EV units.
+  ///
+  /// @discussion
+  /// This read-only property indicates the minimum supported exposure bias.
+  double get minExposureTargetBias {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.minExposureTargetBias',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_2cgrxlFpret(_$$ref.pointer, _sel_minExposureTargetBias)
+        : _objc_msgSend_2cgrxl(_$$ref.pointer, _sel_minExposureTargetBias);
+  }
+
+  /// !
+  /// @constant activeMaxExposureDuration
+  /// @abstract
+  /// The maximum exposure (integration) time that may be used by the auto exposure algorithm.
+  ///
+  /// @discussion
+  /// When an AVCaptureDevice's exposureMode is set to AVCaptureExposureModeAutoExpose or AVCaptureExposureModeContinuousAutoExposure, the auto exposure algorithm picks a default max exposure duration that is tuned for the current configuration, balancing low light image quality with motion preservation. By querying or key-value observing this property, you may find out the current max exposure duration in use. You may also override the default value by setting this property to a value between activeFormat.maxExposureDuration and activeFormat.minExposureDuration. An NSRangeException is thrown if you pass an out-of-bounds exposure duration. Setting the property to the special value of kCMTimeInvalid resets the auto exposure max duration to the device's default for your current configuration. When the device's activeFormat or the AVCaptureSession's sessionPreset changes, this property resets to the default max exposure duration for the new format or session preset.
+  ///
+  /// On some devices, the auto exposure algorithm picks a different max exposure duration for a given format depending whether you used the -[AVCaptureSession setSessionPreset:] API or the -[AVCaptureDevice setActiveFormat:] API to set the format. To ensure uniform default handling of max exposure duration, you can set your AVCaptureDeviceInput's unifiedAutoExposureDefaultsEnabled property to YES.
+  set activeMaxExposureDuration(CMTime value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setActiveMaxExposureDuration:',
+      iOS: (false, (12, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1hznzoi(
+      _$$ref.pointer,
+      _sel_setActiveMaxExposureDuration_,
+      value,
+    );
+  }
+
+  /// !
+  /// @property automaticallyAdjustsFaceDrivenAutoExposureEnabled
+  /// @abstract
+  /// Indicates whether the receiver should automatically adjust face-driven auto exposure.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL that determines the receiver's automatic adjustment of face-driven auto exposure. Default is YES on all platforms, if the receiver supports auto exposure. This property must be set to NO before manually setting faceDrivenAutoExposureEnabled to YES/NO. -setAutomaticallyAdjustsFaceDrivenAutoExposureEnabled: throws an NSInvalidArgumentException if the receiver doesn't support auto exposure. -setAutomaticallyAdjustsFaceDrivenAutoExposureEnabled: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:. After setting automaticallyAdjustsFaceDrivenAutoExposureEnabled, call -setExposureMode: to apply the change.
+  set automaticallyAdjustsFaceDrivenAutoExposureEnabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setAutomaticallyAdjustsFaceDrivenAutoExposureEnabled:',
+      iOS: (false, (15, 4, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setAutomaticallyAdjustsFaceDrivenAutoExposureEnabled_,
+      value,
+    );
+  }
+
+  /// !
+  /// @property exposureMode
+  /// @abstract
+  /// Indicates current exposure mode of the receiver, if it has adjustable exposure.
+  ///
+  /// @discussion
+  /// The value of this property is an AVCaptureExposureMode that determines the receiver's exposure mode, if it has adjustable exposure. -setExposureMode: throws an NSInvalidArgumentException if set to an unsupported value (see -isExposureModeSupported:). -setExposureMode: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. When using AVCapturePhotoOutput and capturing photos with AVCapturePhotoSettings' photoQualityPrioritization property set to AVCapturePhotoQualityPrioritizationBalanced or higher, the receiver's ISO and exposureDuration values may be overridden when exposing the photo if the scene is dark enough to warrant some form of multi-image fusion to improve quality. To ensure that the receiver's ISO and exposureDuration values are honored while in AVCaptureExposureModeCustom or AVCaptureExposureModeLocked, you must set your AVCapturePhotoSettings.photoQualityPrioritization property to AVCapturePhotoQualityPrioritizationSpeed. The same rule applies if you are using the deprecated AVCapturePhotoSettings.autoStillImageStabilizationEnabled property; you must set it to NO to preserve your custom exposure values in the photo capture. Likewise if you're using AVCaptureStillImageOutput, automaticallyEnablesStillImageStabilizationWhenAvailable must be set to NO to preserve your custom exposure values in a still image capture. Clients can observe automatic changes to the receiver's exposureMode by key value observing this property.
+  set exposureMode(AVCaptureExposureMode value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setExposureMode:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    _objc_msgSend_2i1opo(_$$ref.pointer, _sel_setExposureMode_, value.value);
+  }
+
+  /// !
+  /// @method setExposureModeCustomWithDuration:ISO:completionHandler:
+  /// @abstract
+  /// Sets exposureMode to AVCaptureExposureModeCustom and locks exposureDuration and ISO at explicit values.
+  ///
+  /// @param duration
+  /// The exposure duration, as described in the documentation for the exposureDuration property. A value of AVCaptureExposureDurationCurrent can be used to indicate that the caller does not wish to specify a value for exposureDuration. Note that changes to this property may result in changes to activeVideoMinFrameDuration and/or activeVideoMaxFrameDuration.
+  /// @param ISO
+  /// The exposure ISO value, as described in the documentation for the ISO property. A value of AVCaptureISOCurrent can be used to indicate that the caller does not wish to specify a value for ISO.
+  /// @param handler
+  /// A block to be called when both exposureDuration and ISO have been set to the values specified and exposureMode is set to AVCaptureExposureModeCustom. If setExposureModeCustomWithDuration:ISO:completionHandler: is called multiple times, the completion handlers will be called in FIFO order. The block receives a timestamp which matches that of the first buffer to which all settings have been applied. Note that the timestamp is synchronized to the device clock, and thus must be converted to the `AVCaptureSession/synchronizationClock` prior to comparison with the timestamps of buffers delivered via an AVCaptureVideoDataOutput. The client may pass nil for the handler parameter if knowledge of the operation's completion is not required.
+  ///
+  /// @discussion
+  /// This is the only way of setting exposureDuration and ISO. This method throws an NSRangeException if either exposureDuration or ISO is set to an unsupported level. This method throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. When using AVCapturePhotoOutput to capture photos, note that the photoQualityPrioritization property of AVCapturePhotoSettings defaults to AVCapturePhotoQualityPrioritizationBalanced, which allows photo capture to temporarily override the capture device's ISO and exposureDuration values if the scene is dark enough to warrant some form of multi-image fusion to improve quality. To ensure that the receiver's ISO and exposureDuration values are honored while in AVCaptureExposureModeCustom or AVCaptureExposureModeLocked, you must set your AVCapturePhotoSettings.photoQualityPrioritization property to AVCapturePhotoQualityPrioritizationSpeed. The same rule applies if you use the deprecated AVCapturePhotoSettings.autoStillImageStabilizationEnabled property or AVCaptureStillImageOutput.automaticallyEnablesStillImageStabilizationWhenAvailable property. You must set them to NO to preserve your custom or locked exposure settings.
+  void setExposureModeCustomWithDuration(
+    CMTime duration, {
+    required double ISO,
+    objc.ObjCBlock<ffi.Void Function(CMTime)>? completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = completionHandler?.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setExposureModeCustomWithDuration:ISO:completionHandler:',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1bdgr(
+      _$$ref.pointer,
+      _sel_setExposureModeCustomWithDuration_ISO_completionHandler_,
+      duration,
+      ISO,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// !
+  /// @property exposurePointOfInterest
+  /// @abstract
+  /// Indicates current exposure point of interest of the receiver, if it has one.
+  ///
+  /// @discussion
+  /// The value of this property is a CGPoint that determines the receiver's exposure point of interest, if it has adjustable exposure. A value of (0,0) indicates that the camera should adjust exposure based on the top left corner of the image, while a value of (1,1) indicates that it should adjust exposure based on the bottom right corner. The default value is (0.5,0.5). -setExposurePointOfInterest: throws an NSInvalidArgumentException if isExposurePointOfInterestSupported returns NO. -setExposurePointOfInterest: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Note that setting exposurePointOfInterest alone does not initiate an exposure operation. After setting exposurePointOfInterest, call -setExposureMode: to apply the new point of interest.
+  set exposurePointOfInterest(objc.CGPoint value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setExposurePointOfInterest:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    _objc_msgSend_iy8iz6(
+      _$$ref.pointer,
+      _sel_setExposurePointOfInterest_,
+      value,
+    );
+  }
+
+  /// The device's current exposure rectangle of interest, if it has one.
+  ///
+  /// The value of this property is a ``CGRect`` determining the device's exposure rectangle of interest. Use this as an alternative to setting ``exposurePointOfInterest``, as it allows you to specify both a location and size. For example, a value of `CGRectMake(0, 0, 1, 1)` tells the device to use the entire field of view when determining the exposure, while `CGRectMake(0, 0, 0.25, 0.25)` indicates the top left sixteenth, and `CGRectMake(0.75, 0.75, 0.25, 0.25)` indicates the bottom right sixteenth. Setting ``exposureRectOfInterest`` throws an `NSInvalidArgumentException` if ``exposureRectOfInterestSupported`` returns `false`. Setting ``exposureRectOfInterest`` throws an `NSInvalidArgumentException` if your provided rectangle's size is smaller than the ``minExposureRectOfInterestSize``. Setting ``exposureRectOfInterest`` throws an `NSGenericException` if you call it without first obtaining exclusive access to the device using ``AVCaptureDevice/lockForConfiguration:``. Setting ``exposureRectOfInterest`` updates the device's ``exposurePointOfInterest`` to the center of your provided rectangle of interest. If you later set the device's ``exposurePointOfInterest``, the ``exposureRectOfInterest`` resets to the default sized rectangle of interest for the new exposure point of interest. If you change your ``AVCaptureDevice/activeFormat``, the point of interest and rectangle of interest both revert to their default values. You can observe automatic changes to the device's ``exposureRectOfInterest`` by key-value observing this property.
+  ///
+  /// - Note: Setting ``exposureRectOfInterest`` alone does not initiate an exposure operation. After setting ``exposureRectOfInterest``, set ``exposureMode`` to apply the new rectangle of interest.
+  set exposureRectOfInterest(objc.CGRect value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setExposureRectOfInterest:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    _objc_msgSend_1okkq16(
+      _$$ref.pointer,
+      _sel_setExposureRectOfInterest_,
+      value,
+    );
+  }
+
+  /// !
+  /// @method setExposureTargetBias:completionHandler:
+  /// @abstract
+  /// Sets the bias to be applied to the target exposure value.
+  ///
+  /// @param bias
+  /// The bias to be applied to the exposure target value, as described in the documentation for the exposureTargetBias property.
+  /// @param handler
+  /// A block to be called when exposureTargetBias has been set to the value specified. If setExposureTargetBias:completionHandler: is called multiple times, the completion handlers will be called in FIFO order. The block receives a timestamp which matches that of the first buffer to which the setting has been applied. Note that the timestamp is synchronized to the device clock, and thus must be converted to the `AVCaptureSession/synchronizationClock` prior to comparison with the timestamps of buffers delivered via an AVCaptureVideoDataOutput. The client may pass nil for the handler parameter if knowledge of the operation's completion is not required.
+  ///
+  /// @discussion
+  /// This is the only way of setting exposureTargetBias. This method throws an NSRangeException if exposureTargetBias is set to an unsupported level. This method throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  void setExposureTargetBias(
+    double bias, {
+    objc.ObjCBlock<ffi.Void Function(CMTime)>? completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = completionHandler?.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setExposureTargetBias:completionHandler:',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1blh1va(
+      _$$ref.pointer,
+      _sel_setExposureTargetBias_completionHandler_,
+      bias,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// !
+  /// @property faceDrivenAutoExposureEnabled
+  /// @abstract
+  /// Indicates whether face-driven auto exposure is enabled on the receiver.
+  ///
+  /// @discussion
+  /// Default is YES for all apps linked on or after iOS 15.4 when the receiver supports auto exposure. -setFaceDrivenAutoExposureEnabled: throws an NSInvalidArgumentException if automaticallyAdjustsFaceDrivenAutoExposureEnabled returns YES. -setFaceDrivenAutoExposureEnabled: throws an NSInvalidArgumentException if the receiver doesn't support auto exposure. -setFaceDrivenAutoExposureEnabled: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:. Note that setting faceDrivenAutoExposureEnabled alone does not initiate this exposure change operation. After setting faceDrivenAutoExposureEnabled, call -setExposureMode: to apply the change.
+  set isFaceDrivenAutoExposureEnabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setFaceDrivenAutoExposureEnabled:',
+      iOS: (false, (15, 4, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setFaceDrivenAutoExposureEnabled_,
+      value,
+    );
+  }
+}
+
+/// AVCaptureDeviceFlash
+extension AVCaptureDeviceFlash on AVCaptureDevice {
+  /// !
+  /// @property flashMode
+  /// @abstract
+  /// Indicates current mode of the receiver's flash, if it has one.
+  ///
+  /// @discussion
+  /// The value of this property is an AVCaptureFlashMode that determines the mode of the receiver's flash, if it has one. -setFlashMode: throws an NSInvalidArgumentException if set to an unsupported value (see -isFlashModeSupported:). -setFlashMode: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's flashMode by key value observing this property.
+  ///
+  /// When using AVCapturePhotoOutput, AVCaptureDevice's flashMode property is ignored. You specify flashMode on a per photo basis by setting the AVCapturePhotoSettings.flashMode property.
+  @Deprecated('Use AVCapturePhotoSettings.flashMode instead.')
+  AVCaptureFlashMode get flashMode {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.flashMode',
+      iOS: (false, (4, 0, 0)),
+    );
+    final $ret = _objc_msgSend_1dz40vt(_$$ref.pointer, _sel_flashMode);
+    return AVCaptureFlashMode.fromValue($ret);
+  }
+
+  /// !
+  /// @property hasFlash
+  /// @abstract
+  /// Indicates whether the receiver has a flash.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver has a flash. The receiver's flashMode property can only be set when this property returns YES.
+  bool get hasFlash {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.hasFlash',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_hasFlash);
+  }
+
+  /// !
+  /// @property flashActive
+  /// @abstract
+  /// Indicates whether the receiver's flash is currently active.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver's flash is currently active. When the flash is active, it will flash if a still image is captured. When a still image is captured with the flash active, exposure and white balance settings are overridden for the still. This is true even when using AVCaptureExposureModeCustom and/or AVCaptureWhiteBalanceModeLocked. This property is key-value observable.
+  @Deprecated('Use AVCapturePhotoOutput\'s -isFlashScene instead.')
+  bool get isFlashActive {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isFlashActive',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isFlashActive);
+  }
+
+  /// !
+  /// @property flashAvailable
+  /// @abstract
+  /// Indicates whether the receiver's flash is currently available for use.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver's flash is currently available. The flash may become unavailable if, for example, the device overheats and needs to cool off. This property is key-value observable.
+  bool get isFlashAvailable {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isFlashAvailable',
+      iOS: (false, (5, 0, 0)),
+      macOS: (false, (10, 15, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isFlashAvailable);
+  }
+
+  /// !
+  /// @method isFlashModeSupported:
+  /// @abstract
+  /// Returns whether the receiver supports the given flash mode.
+  ///
+  /// @param flashMode
+  /// An AVCaptureFlashMode to be checked.
+  /// @result
+  /// YES if the receiver supports the given flash mode, NO otherwise.
+  ///
+  /// @discussion
+  /// The receiver's flashMode property can only be set to a certain mode if this method returns YES for that mode.
+  @Deprecated('Use AVCapturePhotoOutput\'s -supportedFlashModes instead.')
+  bool isFlashModeSupported(AVCaptureFlashMode flashMode) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isFlashModeSupported:',
+      iOS: (false, (4, 0, 0)),
+    );
+    return _objc_msgSend_10e1zgz(
+      _$$ref.pointer,
+      _sel_isFlashModeSupported_,
+      flashMode.value,
+    );
+  }
+
+  /// !
+  /// @property flashMode
+  /// @abstract
+  /// Indicates current mode of the receiver's flash, if it has one.
+  ///
+  /// @discussion
+  /// The value of this property is an AVCaptureFlashMode that determines the mode of the receiver's flash, if it has one. -setFlashMode: throws an NSInvalidArgumentException if set to an unsupported value (see -isFlashModeSupported:). -setFlashMode: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's flashMode by key value observing this property.
+  ///
+  /// When using AVCapturePhotoOutput, AVCaptureDevice's flashMode property is ignored. You specify flashMode on a per photo basis by setting the AVCapturePhotoSettings.flashMode property.
+  @Deprecated('Use AVCapturePhotoSettings.flashMode instead.')
+  set flashMode(AVCaptureFlashMode value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setFlashMode:',
+      iOS: (false, (4, 0, 0)),
+    );
+    _objc_msgSend_1y4m2nl(_$$ref.pointer, _sel_setFlashMode_, value.value);
+  }
+}
+
+/// AVCaptureDeviceFocus
+extension AVCaptureDeviceFocus on AVCaptureDevice {
+  /// !
+  /// @property autoFocusRangeRestriction
+  /// @abstract
+  /// Indicates current restriction of the receiver's autofocus system to a particular range of focus scan, if it supports range restrictions.
+  ///
+  /// @discussion
+  /// The value of this property is an AVCaptureAutoFocusRangeRestriction indicating how the autofocus system should limit its focus scan. The default value is AVCaptureAutoFocusRangeRestrictionNone. -setAutoFocusRangeRestriction: throws an NSInvalidArgumentException if isAutoFocusRangeRestrictionSupported returns NO. -setAutoFocusRangeRestriction: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. This property only has an effect when the focusMode property is set to AVCaptureFocusModeAutoFocus or AVCaptureFocusModeContinuousAutoFocus. Note that setting autoFocusRangeRestriction alone does not initiate a focus operation. After setting autoFocusRangeRestriction, call -setFocusMode: to apply the new restriction.
+  AVCaptureAutoFocusRangeRestriction get autoFocusRangeRestriction {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.autoFocusRangeRestriction',
+      iOS: (false, (7, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_net9ko(
+      _$$ref.pointer,
+      _sel_autoFocusRangeRestriction,
+    );
+    return AVCaptureAutoFocusRangeRestriction.fromValue($ret);
+  }
+
+  /// !
+  /// @property automaticallyAdjustsFaceDrivenAutoFocusEnabled
+  /// @abstract
+  /// Indicates whether the receiver should automatically adjust face-driven autofocus.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL that determines the receiver's automatic adjustment of face-driven autofocus. Default is YES on all platforms, if the receiver supports autofocus. This property must be set to NO before manually setting faceDrivenAutoFocusEnabled to YES/NO. -setAutomaticallyAdjustsFaceDrivenAutoFocusEnabled: throws an NSInvalidArgumentException if the receiver doesn't support autofocus. -setAutomaticallyAdjustsFaceDrivenAutoFocusEnabled: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:. After setting automaticallyAdjustsFaceDrivenAutoFocusEnabled, call -setFocusMode: to apply the change.
+  bool get automaticallyAdjustsFaceDrivenAutoFocusEnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.automaticallyAdjustsFaceDrivenAutoFocusEnabled',
+      iOS: (false, (15, 4, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_automaticallyAdjustsFaceDrivenAutoFocusEnabled,
+    );
+  }
+
+  /// The default rectangle of interest used for a given focus point of interest.
+  ///
+  /// - Parameter pointOfInterest: The point of interest for which you want the default rectangle of interest.
+  ///
+  /// For example, pass `(0.5, 0.5)` to get the focus rectangle of interest used for the default focus point of interest at `(0.5, 0.5)`.
+  ///
+  /// - Note: The particular default rectangle returned depends on the current focus mode.
+  ///
+  /// This method returns `CGRectNull` if ``focusRectOfInterestSupported`` returns `false`.
+  objc.CGRect defaultRectForFocusPointOfInterest(objc.CGPoint pointOfInterest) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.defaultRectForFocusPointOfInterest:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    final $ptr = pkg_ffi.calloc<objc.CGRect>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_o5dvpjStret(
+            $ptr,
+            _$$ref.pointer,
+            _sel_defaultRectForFocusPointOfInterest_,
+            pointOfInterest,
+          )
+        : $ptr.ref = _objc_msgSend_o5dvpj(
+            _$$ref.pointer,
+            _sel_defaultRectForFocusPointOfInterest_,
+            pointOfInterest,
+          );
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<objc.CGRect>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<objc.CGRect>($finalizable);
+  }
+
+  /// !
+  /// @property focusMode
+  /// @abstract
+  /// Indicates current focus mode of the receiver, if it has one.
+  ///
+  /// @discussion
+  /// The value of this property is an AVCaptureFocusMode that determines the receiver's focus mode, if it has one. -setFocusMode: throws an NSInvalidArgumentException if set to an unsupported value (see -isFocusModeSupported:). -setFocusMode: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's focusMode by key value observing this property.
+  AVCaptureFocusMode get focusMode {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.focusMode',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $ret = _objc_msgSend_15ppezf(_$$ref.pointer, _sel_focusMode);
+    return AVCaptureFocusMode.fromValue($ret);
+  }
+
+  /// !
+  /// @property focusPointOfInterest
+  /// @abstract
+  /// Indicates current focus point of interest of the receiver, if it has one.
+  ///
+  /// @discussion
+  /// The value of this property is a CGPoint that determines the receiver's focus point of interest, if it has one. A value of (0,0) indicates that the camera should focus on the top left corner of the image, while a value of (1,1) indicates that it should focus on the bottom right. The default value is (0.5,0.5). -setFocusPointOfInterest: throws an NSInvalidArgumentException if isFocusPointOfInterestSupported returns NO. -setFocusPointOfInterest: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's focusPointOfInterest by key value observing this property. Note that setting focusPointOfInterest alone does not initiate a focus operation. After setting focusPointOfInterest, call -setFocusMode: to apply the new point of interest.
+  objc.CGPoint get focusPointOfInterest {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.focusPointOfInterest',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_1uwdhlk(_$$ref.pointer, _sel_focusPointOfInterest);
+  }
+
+  /// The device's current focus rectangle of interest, if it has one.
+  ///
+  /// The value of this property is a ``CGRect`` determining the device's focus rectangle of interest. Use this as an alternative to setting ``focusPointOfInterest``, as it allows you to specify both a location and size. For example, a value of `CGRectMake(0, 0, 1, 1)` tells the device to use the entire field of view when determining the focus, while `CGRectMake(0, 0, 0.25, 0.25)` indicates the top left sixteenth, and `CGRectMake(0.75, 0.75, 0.25, 0.25)` indicates the bottom right sixteenth. Setting ``focusRectOfInterest`` throws an `NSInvalidArgumentException` if ``focusRectOfInterestSupported`` returns `false`. Setting ``focusRectOfInterest`` throws an `NSInvalidArgumentException` if your provided rectangle's size is smaller than the ``minFocusRectOfInterestSize``. Setting ``focusRectOfInterest`` throws an `NSGenericException` if you call it without first obtaining exclusive access to the device using ``AVCaptureDevice/lockForConfiguration:``. Setting ``focusRectOfInterest`` updates the device's ``focusPointOfInterest`` to the center of your provided rectangle of interest. If you later set the device's ``focusPointOfInterest``, the ``focusRectOfInterest`` resets to the default sized rectangle of interest for the new focus point of interest. If you change your ``AVCaptureDevice/activeFormat``, the point of interest and rectangle of interest both revert to their default values. You can observe automatic changes to the device's ``focusRectOfInterest`` by key-value observing this property.
+  ///
+  /// - Note: Setting ``focusRectOfInterest`` alone does not initiate a focus operation. After setting ``focusRectOfInterest``, set ``focusMode`` to apply the new rectangle of interest.
+  objc.CGRect get focusRectOfInterest {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.focusRectOfInterest',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    final $ptr = pkg_ffi.calloc<objc.CGRect>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_bu1hbwStret(
+            $ptr,
+            _$$ref.pointer,
+            _sel_focusRectOfInterest,
+          )
+        : $ptr.ref = _objc_msgSend_bu1hbw(
+            _$$ref.pointer,
+            _sel_focusRectOfInterest,
+          );
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<objc.CGRect>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<objc.CGRect>($finalizable);
+  }
+
+  /// !
+  /// @property adjustingFocus
+  /// @abstract
+  /// Indicates whether the receiver is currently performing a focus scan to adjust focus.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver's camera focus is being automatically adjusted by means of a focus scan, because its focus mode is AVCaptureFocusModeAutoFocus or AVCaptureFocusModeContinuousAutoFocus. Clients can observe the value of this property to determine whether the camera's focus is stable.
+  /// @seealso lensPosition
+  /// @seealso AVCaptureAutoFocusSystem
+  bool get isAdjustingFocus {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isAdjustingFocus',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isAdjustingFocus);
+  }
+
+  /// !
+  /// @property autoFocusRangeRestrictionSupported
+  /// @abstract
+  /// Indicates whether the receiver supports autofocus range restrictions.
+  ///
+  /// @discussion
+  /// The receiver's autoFocusRangeRestriction property can only be set if this property returns YES.
+  bool get isAutoFocusRangeRestrictionSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isAutoFocusRangeRestrictionSupported',
+      iOS: (false, (7, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isAutoFocusRangeRestrictionSupported,
+    );
+  }
+
+  /// !
+  /// @property faceDrivenAutoFocusEnabled
+  /// @abstract
+  /// Indicates whether face-driven autofocus is enabled on the receiver.
+  ///
+  /// @discussion
+  /// Default is YES for all apps linked on or after iOS 15.4 when the receiver supports autofocus. -setFaceDrivenAutoFocusEnabled: throws an NSInvalidArgumentException if automaticallyAdjustsFaceDrivenAutoFocusEnabled returns YES.  -setFaceDrivenAutoFocusEnabled: throws an NSInvalidArgumentException if the receiver doesn't support autofocus. -setFaceDrivenAutoFocusEnabled: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:. Note that setting faceDrivenAutoFocusEnabled alone does not initiate this focus change operation. After setting faceDrivenAutoFocusEnabled, call -setFocusMode: to apply the change.
+  bool get isFaceDrivenAutoFocusEnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isFaceDrivenAutoFocusEnabled',
+      iOS: (false, (15, 4, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isFaceDrivenAutoFocusEnabled,
+    );
+  }
+
+  /// !
+  /// @method isFocusModeSupported:
+  /// @abstract
+  /// Returns whether the receiver supports the given focus mode.
+  ///
+  /// @param focusMode
+  /// An AVCaptureFocusMode to be checked.
+  /// @result
+  /// YES if the receiver supports the given focus mode, NO otherwise.
+  ///
+  /// @discussion
+  /// The receiver's focusMode property can only be set to a certain mode if this method returns YES for that mode.
+  bool isFocusModeSupported(AVCaptureFocusMode focusMode) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isFocusModeSupported:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_101fq29(
+      _$$ref.pointer,
+      _sel_isFocusModeSupported_,
+      focusMode.value,
+    );
+  }
+
+  /// !
+  /// @property focusPointOfInterestSupported
+  /// @abstract
+  /// Indicates whether the receiver supports focus points of interest.
+  ///
+  /// @discussion
+  /// The receiver's focusPointOfInterest property can only be set if this property returns YES.
+  bool get isFocusPointOfInterestSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isFocusPointOfInterestSupported',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isFocusPointOfInterestSupported,
+    );
+  }
+
+  /// Whether the receiver supports focus rectangles of interest.
+  ///
+  /// You may only set the device's ``focusRectOfInterest`` property if this property returns `true`.
+  bool get isFocusRectOfInterestSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isFocusRectOfInterestSupported',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isFocusRectOfInterestSupported,
+    );
+  }
+
+  /// !
+  /// @property lockingFocusWithCustomLensPositionSupported
+  /// @abstract
+  /// Indicates whether the receiver supports a lens position other than AVCaptureLensPositionCurrent.
+  ///
+  /// @discussion
+  /// If lockingFocusWithCustomLensPositionSupported returns NO, setFocusModeLockedWithLensPosition: may only be called with AVCaptureLensPositionCurrent. Passing any other lens position will result in an exception.
+  bool get isLockingFocusWithCustomLensPositionSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isLockingFocusWithCustomLensPositionSupported',
+      iOS: (false, (10, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isLockingFocusWithCustomLensPositionSupported,
+    );
+  }
+
+  /// !
+  /// @property smoothAutoFocusEnabled
+  /// @abstract
+  /// Indicates whether the receiver should use smooth autofocus.
+  ///
+  /// @discussion
+  /// On a receiver where -isSmoothAutoFocusSupported returns YES and smoothAutoFocusEnabled is set to YES, a smooth autofocus will be engaged when the focus mode is set to AVCaptureFocusModeAutoFocus or AVCaptureFocusModeContinuousAutoFocus. Enabling smooth autofocus is appropriate for movie recording. Smooth autofocus is slower and less visually invasive. Disabling smooth autofocus is more appropriate for video processing where a fast autofocus is necessary. The default value is NO. Setting this property throws an NSInvalidArgumentException if -isSmoothAutoFocusSupported returns NO. The receiver must be locked for configuration using lockForConfiguration: before clients can set this method, otherwise an NSGenericException is thrown. Note that setting smoothAutoFocusEnabled alone does not initiate a focus operation. After setting smoothAutoFocusEnabled, call -setFocusMode: to apply the new smooth autofocus mode.
+  bool get isSmoothAutoFocusEnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isSmoothAutoFocusEnabled',
+      iOS: (false, (7, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isSmoothAutoFocusEnabled);
+  }
+
+  /// !
+  /// @property smoothAutoFocusSupported
+  /// @abstract
+  /// Indicates whether the receiver supports smooth autofocus.
+  ///
+  /// @discussion
+  /// The receiver's smoothAutoFocusEnabled property can only be set if this property returns YES.
+  bool get isSmoothAutoFocusSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isSmoothAutoFocusSupported',
+      iOS: (false, (7, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isSmoothAutoFocusSupported,
+    );
+  }
+
+  /// !
+  /// @property lensPosition
+  /// @abstract
+  /// Indicates the focus position of the lens.
+  ///
+  /// @discussion
+  /// The range of possible positions is 0.0 to 1.0, with 0.0 being the shortest distance at which the lens can focus and 1.0 the furthest. Note that 1.0 does not represent focus at infinity. The default value is 1.0. Note that a given lens position value does not correspond to an exact physical distance, nor does it represent a consistent focus distance from device to device. This property is key-value observable. It can be read at any time, regardless of focus mode, but can only be set via setFocusModeLockedWithLensPosition:completionHandler:.
+  double get lensPosition {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.lensPosition',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_2cgrxlFpret(_$$ref.pointer, _sel_lensPosition)
+        : _objc_msgSend_2cgrxl(_$$ref.pointer, _sel_lensPosition);
+  }
+
+  /// The minimum size you may use when specifying a rectangle of interest.
+  ///
+  /// The size returned is in normalized coordinates, and depends on the current ``AVCaptureDevice/activeFormat``. If ``focusRectOfInterestSupported`` returns `false`, this property returns { 0, 0 }.
+  objc.CGSize get minFocusRectOfInterestSize {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.minFocusRectOfInterestSize',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    return _objc_msgSend_1vdfken(
+      _$$ref.pointer,
+      _sel_minFocusRectOfInterestSize,
+    );
+  }
+
+  /// !
+  /// @property minimumFocusDistance
+  /// @abstract
+  /// A property indicating the minimum focus distance.
+  ///
+  /// @discussion
+  /// The minimum focus distance is given in millimeters, -1 if unknown. For virtual cameras (AVCaptureDeviceTypeBuiltInDualCamera, AVCaptureDeviceTypeBuiltInTripleCamera, etc.), the value reported is the smallest minimum focus distance of the auto-focus-capable cameras that it sources.
+  int get minimumFocusDistance {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.minimumFocusDistance',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    return _objc_msgSend_1hz7y9r(_$$ref.pointer, _sel_minimumFocusDistance);
+  }
+
+  /// !
+  /// @property autoFocusRangeRestriction
+  /// @abstract
+  /// Indicates current restriction of the receiver's autofocus system to a particular range of focus scan, if it supports range restrictions.
+  ///
+  /// @discussion
+  /// The value of this property is an AVCaptureAutoFocusRangeRestriction indicating how the autofocus system should limit its focus scan. The default value is AVCaptureAutoFocusRangeRestrictionNone. -setAutoFocusRangeRestriction: throws an NSInvalidArgumentException if isAutoFocusRangeRestrictionSupported returns NO. -setAutoFocusRangeRestriction: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. This property only has an effect when the focusMode property is set to AVCaptureFocusModeAutoFocus or AVCaptureFocusModeContinuousAutoFocus. Note that setting autoFocusRangeRestriction alone does not initiate a focus operation. After setting autoFocusRangeRestriction, call -setFocusMode: to apply the new restriction.
+  set autoFocusRangeRestriction(AVCaptureAutoFocusRangeRestriction value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setAutoFocusRangeRestriction:',
+      iOS: (false, (7, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_k6xbei(
+      _$$ref.pointer,
+      _sel_setAutoFocusRangeRestriction_,
+      value.value,
+    );
+  }
+
+  /// !
+  /// @property automaticallyAdjustsFaceDrivenAutoFocusEnabled
+  /// @abstract
+  /// Indicates whether the receiver should automatically adjust face-driven autofocus.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL that determines the receiver's automatic adjustment of face-driven autofocus. Default is YES on all platforms, if the receiver supports autofocus. This property must be set to NO before manually setting faceDrivenAutoFocusEnabled to YES/NO. -setAutomaticallyAdjustsFaceDrivenAutoFocusEnabled: throws an NSInvalidArgumentException if the receiver doesn't support autofocus. -setAutomaticallyAdjustsFaceDrivenAutoFocusEnabled: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:. After setting automaticallyAdjustsFaceDrivenAutoFocusEnabled, call -setFocusMode: to apply the change.
+  set automaticallyAdjustsFaceDrivenAutoFocusEnabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setAutomaticallyAdjustsFaceDrivenAutoFocusEnabled:',
+      iOS: (false, (15, 4, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setAutomaticallyAdjustsFaceDrivenAutoFocusEnabled_,
+      value,
+    );
+  }
+
+  /// Fix focus at a distance.
+  ///
+  /// - Parameter point: A normalized point of interest (i.e., [0,1]) in the coordinate space of the device.
+  /// - Parameter focusMode: Specify whether to focus strongly or weakly.
+  ///
+  /// The distance at which focus is set is determined internally using signals such as depth data.
+  void setCinematicVideoFixedFocusAtPoint(
+    objc.CGPoint point, {
+    required AVCaptureCinematicVideoFocusMode focusMode,
+  }) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setCinematicVideoFixedFocusAtPoint:focusMode:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    _objc_msgSend_1mhbfhs(
+      _$$ref.pointer,
+      _sel_setCinematicVideoFixedFocusAtPoint_focusMode_,
+      point,
+      focusMode.value,
+    );
+  }
+
+  /// Focus on and start tracking an object if it can be detected at the region specified by the point.
+  ///
+  /// - Parameter point: A normalized point of interest (i.e., [0,1]) in the coordinate space of the device.
+  /// - Parameter focusMode: Specify whether to focus strongly or weakly.
+  void setCinematicVideoTrackingFocusAtPoint(
+    objc.CGPoint point, {
+    required AVCaptureCinematicVideoFocusMode focusMode,
+  }) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setCinematicVideoTrackingFocusAtPoint:focusMode:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    _objc_msgSend_1mhbfhs(
+      _$$ref.pointer,
+      _sel_setCinematicVideoTrackingFocusAtPoint_focusMode_,
+      point,
+      focusMode.value,
+    );
+  }
+
+  /// Focus on and start tracking a detected object.
+  ///
+  /// - Parameter detectedObjectID: The ID of the detected object.
+  /// - Parameter focusMode: Specify whether to focus strongly or weakly.
+  void setCinematicVideoTrackingFocusWithDetectedObjectID(
+    int detectedObjectID, {
+    required AVCaptureCinematicVideoFocusMode focusMode,
+  }) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setCinematicVideoTrackingFocusWithDetectedObjectID:focusMode:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    _objc_msgSend_hnp91h(
+      _$$ref.pointer,
+      _sel_setCinematicVideoTrackingFocusWithDetectedObjectID_focusMode_,
+      detectedObjectID,
+      focusMode.value,
+    );
+  }
+
+  /// !
+  /// @property faceDrivenAutoFocusEnabled
+  /// @abstract
+  /// Indicates whether face-driven autofocus is enabled on the receiver.
+  ///
+  /// @discussion
+  /// Default is YES for all apps linked on or after iOS 15.4 when the receiver supports autofocus. -setFaceDrivenAutoFocusEnabled: throws an NSInvalidArgumentException if automaticallyAdjustsFaceDrivenAutoFocusEnabled returns YES.  -setFaceDrivenAutoFocusEnabled: throws an NSInvalidArgumentException if the receiver doesn't support autofocus. -setFaceDrivenAutoFocusEnabled: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:. Note that setting faceDrivenAutoFocusEnabled alone does not initiate this focus change operation. After setting faceDrivenAutoFocusEnabled, call -setFocusMode: to apply the change.
+  set isFaceDrivenAutoFocusEnabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setFaceDrivenAutoFocusEnabled:',
+      iOS: (false, (15, 4, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setFaceDrivenAutoFocusEnabled_,
+      value,
+    );
+  }
+
+  /// !
+  /// @property focusMode
+  /// @abstract
+  /// Indicates current focus mode of the receiver, if it has one.
+  ///
+  /// @discussion
+  /// The value of this property is an AVCaptureFocusMode that determines the receiver's focus mode, if it has one. -setFocusMode: throws an NSInvalidArgumentException if set to an unsupported value (see -isFocusModeSupported:). -setFocusMode: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's focusMode by key value observing this property.
+  set focusMode(AVCaptureFocusMode value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setFocusMode:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    _objc_msgSend_11mrr1j(_$$ref.pointer, _sel_setFocusMode_, value.value);
+  }
+
+  /// !
+  /// @method setFocusModeLockedWithLensPosition:completionHandler:
+  /// @abstract
+  /// Sets focusMode to AVCaptureFocusModeLocked and locks lensPosition at an explicit value.
+  ///
+  /// @param lensPosition
+  /// The lens position, as described in the documentation for the lensPosition property. A value of AVCaptureLensPositionCurrent can be used to indicate that the caller does not wish to specify a value for lensPosition.
+  /// @param handler
+  /// A block to be called when lensPosition has been set to the value specified and focusMode is set to AVCaptureFocusModeLocked. If setFocusModeLockedWithLensPosition:completionHandler: is called multiple times, the completion handlers will be called in FIFO order. The block receives a timestamp which matches that of the first buffer to which all settings have been applied. Note that the timestamp is synchronized to the device clock, and thus must be converted to the `AVCaptureSession/synchronizationClock` prior to comparison with the timestamps of buffers delivered via an AVCaptureVideoDataOutput. The client may pass nil for the handler parameter if knowledge of the operation's completion is not required.
+  ///
+  /// @discussion
+  /// This is the only way of setting lensPosition. This method throws an NSRangeException if lensPosition is set to an unsupported level. This method throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  void setFocusModeLockedWithLensPosition(
+    double lensPosition, {
+    objc.ObjCBlock<ffi.Void Function(CMTime)>? completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = completionHandler?.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setFocusModeLockedWithLensPosition:completionHandler:',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1blh1va(
+      _$$ref.pointer,
+      _sel_setFocusModeLockedWithLensPosition_completionHandler_,
+      lensPosition,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// !
+  /// @property focusPointOfInterest
+  /// @abstract
+  /// Indicates current focus point of interest of the receiver, if it has one.
+  ///
+  /// @discussion
+  /// The value of this property is a CGPoint that determines the receiver's focus point of interest, if it has one. A value of (0,0) indicates that the camera should focus on the top left corner of the image, while a value of (1,1) indicates that it should focus on the bottom right. The default value is (0.5,0.5). -setFocusPointOfInterest: throws an NSInvalidArgumentException if isFocusPointOfInterestSupported returns NO. -setFocusPointOfInterest: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's focusPointOfInterest by key value observing this property. Note that setting focusPointOfInterest alone does not initiate a focus operation. After setting focusPointOfInterest, call -setFocusMode: to apply the new point of interest.
+  set focusPointOfInterest(objc.CGPoint value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setFocusPointOfInterest:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    _objc_msgSend_iy8iz6(_$$ref.pointer, _sel_setFocusPointOfInterest_, value);
+  }
+
+  /// The device's current focus rectangle of interest, if it has one.
+  ///
+  /// The value of this property is a ``CGRect`` determining the device's focus rectangle of interest. Use this as an alternative to setting ``focusPointOfInterest``, as it allows you to specify both a location and size. For example, a value of `CGRectMake(0, 0, 1, 1)` tells the device to use the entire field of view when determining the focus, while `CGRectMake(0, 0, 0.25, 0.25)` indicates the top left sixteenth, and `CGRectMake(0.75, 0.75, 0.25, 0.25)` indicates the bottom right sixteenth. Setting ``focusRectOfInterest`` throws an `NSInvalidArgumentException` if ``focusRectOfInterestSupported`` returns `false`. Setting ``focusRectOfInterest`` throws an `NSInvalidArgumentException` if your provided rectangle's size is smaller than the ``minFocusRectOfInterestSize``. Setting ``focusRectOfInterest`` throws an `NSGenericException` if you call it without first obtaining exclusive access to the device using ``AVCaptureDevice/lockForConfiguration:``. Setting ``focusRectOfInterest`` updates the device's ``focusPointOfInterest`` to the center of your provided rectangle of interest. If you later set the device's ``focusPointOfInterest``, the ``focusRectOfInterest`` resets to the default sized rectangle of interest for the new focus point of interest. If you change your ``AVCaptureDevice/activeFormat``, the point of interest and rectangle of interest both revert to their default values. You can observe automatic changes to the device's ``focusRectOfInterest`` by key-value observing this property.
+  ///
+  /// - Note: Setting ``focusRectOfInterest`` alone does not initiate a focus operation. After setting ``focusRectOfInterest``, set ``focusMode`` to apply the new rectangle of interest.
+  set focusRectOfInterest(objc.CGRect value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setFocusRectOfInterest:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    _objc_msgSend_1okkq16(_$$ref.pointer, _sel_setFocusRectOfInterest_, value);
+  }
+
+  /// !
+  /// @property smoothAutoFocusEnabled
+  /// @abstract
+  /// Indicates whether the receiver should use smooth autofocus.
+  ///
+  /// @discussion
+  /// On a receiver where -isSmoothAutoFocusSupported returns YES and smoothAutoFocusEnabled is set to YES, a smooth autofocus will be engaged when the focus mode is set to AVCaptureFocusModeAutoFocus or AVCaptureFocusModeContinuousAutoFocus. Enabling smooth autofocus is appropriate for movie recording. Smooth autofocus is slower and less visually invasive. Disabling smooth autofocus is more appropriate for video processing where a fast autofocus is necessary. The default value is NO. Setting this property throws an NSInvalidArgumentException if -isSmoothAutoFocusSupported returns NO. The receiver must be locked for configuration using lockForConfiguration: before clients can set this method, otherwise an NSGenericException is thrown. Note that setting smoothAutoFocusEnabled alone does not initiate a focus operation. After setting smoothAutoFocusEnabled, call -setFocusMode: to apply the new smooth autofocus mode.
+  set isSmoothAutoFocusEnabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setSmoothAutoFocusEnabled:',
+      iOS: (false, (7, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setSmoothAutoFocusEnabled_,
+      value,
+    );
+  }
+}
+
+/// WARNING: AVCaptureDeviceFormat is a stub. To generate bindings for this class, include
+/// AVCaptureDeviceFormat in your config's objc-interfaces list.
+///
+/// !
+/// @class AVCaptureDeviceFormat
+/// @abstract
+/// An AVCaptureDeviceFormat wraps a CMFormatDescription and other format-related information, such as min and max framerate.
+///
+/// @discussion
+/// An AVCaptureDevice exposes an array of formats, and its current activeFormat may be queried. The payload for the formats property is an array of AVCaptureDeviceFormat objects and the activeFormat property payload is an AVCaptureDeviceFormat. AVCaptureDeviceFormat is a thin wrapper around a CMFormatDescription, and can carry associated device format information that doesn't go in a CMFormatDescription, such as min and max frame rate. An AVCaptureDeviceFormat object is immutable. Its values do not change for the life of the object.
+extension type AVCaptureDeviceFormat._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject {
+  /// Constructs a [AVCaptureDeviceFormat] that points to the same underlying object as [other].
+  AVCaptureDeviceFormat.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal(
+      'AVCaptureDeviceFormat',
+      iOS: (false, (7, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+  }
+
+  /// Constructs a [AVCaptureDeviceFormat] that wraps the given raw object pointer.
+  AVCaptureDeviceFormat.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal(
+      'AVCaptureDeviceFormat',
+      iOS: (false, (7, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+  }
+}
+
+/// AVCaptureDeviceGeometricDistortionCorrection
+extension AVCaptureDeviceGeometricDistortionCorrection on AVCaptureDevice {
+  /// !
+  /// @property geometricDistortionCorrectionEnabled
+  /// @abstract
+  /// Indicates whether geometric distortion correction is enabled by the receiver.
+  ///
+  /// @discussion
+  /// Where supported, the default value is YES. The receiver must be locked for configuration using lockForConfiguration: before clients can set this method, otherwise an NSGenericException is thrown.
+  ///
+  /// In the case of ProRes RAW, when geometricDistortionCorrectionEnabled is YES, GDC is applied to your outputs in different ways:
+  /// - It is always applied to AVCaptureVideoPreviewLayer.
+  /// - It is applied to AVCaptureVideoDataOutput only if deliversPreviewSizedOutputBuffers is set to YES.
+  /// - It is never applied to AVCaptureMovieFileOutput.
+  ///
+  /// When GDC is enabled, AVCaptureVideoDataOutput buffers contain GDC metadata attachments, and AVCaptureMovieFileOutput movies contain GDC metadata which an application supporting ProRes RAW can optionally apply at playback time using the ProRes RAW SDK. To learn more about the ProRes RAW SDK, refer to the Apple ProRes and ProRes RAW Authorized Products article at https://support.apple.com/en-us/118584.
+  bool get isGeometricDistortionCorrectionEnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isGeometricDistortionCorrectionEnabled',
+      iOS: (false, (13, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isGeometricDistortionCorrectionEnabled,
+    );
+  }
+
+  /// !
+  /// @property geometricDistortionCorrectionSupported
+  /// @abstract
+  /// Indicates that geometric distortion correction is supported by the receiver.
+  ///
+  /// @discussion
+  /// Some AVCaptureDevices benefit from geometric distortion correction (GDC), such as devices with a very wide field of view. GDC lessens the fisheye effect at the outer edge of the frame at the cost of losing a small amount of vertical and horizontal field of view. When GDC is enabled on the AVCaptureDevice (see geometricDistortionCorrectionEnabled), the corrected image is upscaled to the original image size when needed.  With respect to the AVCaptureDevice.videoZoomFactor API, the full viewable field of view is always represented with a videoZoomFactor of 1.0. Thus, when GDC is enabled, the AVCaptureDevice.activeFormat's field of view at videoZoomFactor = 1.0 will be different than when GDC is disabled. The smaller field of view is reported through the activeFormat's geometricDistortionCorrectedVideoFieldOfView property. Beware though that RAW photo captures never have GDC applied, regardless of the value of AVCaptureDevice.geometricDistortionCorrectionEnabled.
+  bool get isGeometricDistortionCorrectionSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isGeometricDistortionCorrectionSupported',
+      iOS: (false, (13, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isGeometricDistortionCorrectionSupported,
+    );
+  }
+
+  /// !
+  /// @property geometricDistortionCorrectionEnabled
+  /// @abstract
+  /// Indicates whether geometric distortion correction is enabled by the receiver.
+  ///
+  /// @discussion
+  /// Where supported, the default value is YES. The receiver must be locked for configuration using lockForConfiguration: before clients can set this method, otherwise an NSGenericException is thrown.
+  ///
+  /// In the case of ProRes RAW, when geometricDistortionCorrectionEnabled is YES, GDC is applied to your outputs in different ways:
+  /// - It is always applied to AVCaptureVideoPreviewLayer.
+  /// - It is applied to AVCaptureVideoDataOutput only if deliversPreviewSizedOutputBuffers is set to YES.
+  /// - It is never applied to AVCaptureMovieFileOutput.
+  ///
+  /// When GDC is enabled, AVCaptureVideoDataOutput buffers contain GDC metadata attachments, and AVCaptureMovieFileOutput movies contain GDC metadata which an application supporting ProRes RAW can optionally apply at playback time using the ProRes RAW SDK. To learn more about the ProRes RAW SDK, refer to the Apple ProRes and ProRes RAW Authorized Products article at https://support.apple.com/en-us/118584.
+  set isGeometricDistortionCorrectionEnabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setGeometricDistortionCorrectionEnabled:',
+      iOS: (false, (13, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setGeometricDistortionCorrectionEnabled_,
+      value,
+    );
+  }
+}
+
+/// AVCaptureDeviceHighDynamicRangeSupport
+extension AVCaptureDeviceHighDynamicRangeSupport on AVCaptureDevice {
+  /// !
+  /// @property automaticallyAdjustsVideoHDREnabled
+  /// @abstract
+  /// Indicates whether the receiver is allowed to turn high dynamic range streaming on or off.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver is free to turn high dynamic range streaming on or off. This property defaults to YES. When automaticallyAdjustsVideoHDREnabled, the AVCaptureDevice turns videoHDR on automatically if it's a good fit for the activeFormat. -setAutomaticallyAdjustsVideoHDREnabled: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:. Clients can key-value observe videoHDREnabled to know when the receiver has automatically changed the value.
+  bool get automaticallyAdjustsVideoHDREnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.automaticallyAdjustsVideoHDREnabled',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_automaticallyAdjustsVideoHDREnabled,
+    );
+  }
+
+  /// !
+  /// @property videoHDREnabled
+  /// @abstract
+  /// Indicates whether the receiver's streaming high dynamic range feature is enabled. See AVCaptureDeviceFormat.isVideoHDRSupported.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver is currently streaming high dynamic range video buffers, also known as Extended Dynamic Range (EDR). The value of this property is ignored when device.activeColorSpace is HLG BT2020 color space since HDR is effectively always on and can't be disabled. The property may only be set if you first set automaticallyAdjustsVideoHDREnabled to NO, otherwise an NSGenericException is thrown. videoHDREnabled may only be set to YES if the receiver's activeFormat.isVideoHDRSupported property returns YES, otherwise an NSGenericException is thrown. This property may be key-value observed.
+  ///
+  /// Note that setting this property may cause a lengthy reconfiguration of the receiver, similar to setting a new active format or AVCaptureSession sessionPreset. If you are setting either the active format or the AVCaptureSession's sessionPreset AND this property, you should bracket these operations with [session beginConfiguration] and [session commitConfiguration] to minimize reconfiguration time.
+  bool get isVideoHDREnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isVideoHDREnabled',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isVideoHDREnabled);
+  }
+
+  /// !
+  /// @property automaticallyAdjustsVideoHDREnabled
+  /// @abstract
+  /// Indicates whether the receiver is allowed to turn high dynamic range streaming on or off.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver is free to turn high dynamic range streaming on or off. This property defaults to YES. When automaticallyAdjustsVideoHDREnabled, the AVCaptureDevice turns videoHDR on automatically if it's a good fit for the activeFormat. -setAutomaticallyAdjustsVideoHDREnabled: throws an NSGenericException if called without first obtaining exclusive access to the receiver using -lockForConfiguration:. Clients can key-value observe videoHDREnabled to know when the receiver has automatically changed the value.
+  set automaticallyAdjustsVideoHDREnabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setAutomaticallyAdjustsVideoHDREnabled:',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setAutomaticallyAdjustsVideoHDREnabled_,
+      value,
+    );
+  }
+
+  /// !
+  /// @property videoHDREnabled
+  /// @abstract
+  /// Indicates whether the receiver's streaming high dynamic range feature is enabled. See AVCaptureDeviceFormat.isVideoHDRSupported.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver is currently streaming high dynamic range video buffers, also known as Extended Dynamic Range (EDR). The value of this property is ignored when device.activeColorSpace is HLG BT2020 color space since HDR is effectively always on and can't be disabled. The property may only be set if you first set automaticallyAdjustsVideoHDREnabled to NO, otherwise an NSGenericException is thrown. videoHDREnabled may only be set to YES if the receiver's activeFormat.isVideoHDRSupported property returns YES, otherwise an NSGenericException is thrown. This property may be key-value observed.
+  ///
+  /// Note that setting this property may cause a lengthy reconfiguration of the receiver, similar to setting a new active format or AVCaptureSession sessionPreset. If you are setting either the active format or the AVCaptureSession's sessionPreset AND this property, you should bracket these operations with [session beginConfiguration] and [session commitConfiguration] to minimize reconfiguration time.
+  set isVideoHDREnabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setVideoHDREnabled:',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1s56lr9(_$$ref.pointer, _sel_setVideoHDREnabled_, value);
+  }
+}
+
+/// WARNING: AVCaptureDeviceInputSource is a stub. To generate bindings for this class, include
+/// AVCaptureDeviceInputSource in your config's objc-interfaces list.
+///
+/// !
+/// @class AVCaptureDeviceInputSource
+/// @abstract
+/// An AVCaptureDeviceInputSource represents a distinct input source on an AVCaptureDevice object.
+///
+/// @discussion
+/// An AVCaptureDevice may optionally present an array of inputSources, representing distinct mutually exclusive inputs to the device, for example, an audio AVCaptureDevice might have ADAT optical and analog input sources. A video AVCaptureDevice might have an HDMI input source, or a component input source.
+extension type AVCaptureDeviceInputSource._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject {
+  /// Constructs a [AVCaptureDeviceInputSource] that points to the same underlying object as [other].
+  AVCaptureDeviceInputSource.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal(
+      'AVCaptureDeviceInputSource',
+      iOS: (true, null),
+      macOS: (false, (10, 7, 0)),
+    );
+  }
+
+  /// Constructs a [AVCaptureDeviceInputSource] that wraps the given raw object pointer.
+  AVCaptureDeviceInputSource.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal(
+      'AVCaptureDeviceInputSource',
+      iOS: (true, null),
+      macOS: (false, (10, 7, 0)),
+    );
+  }
+}
+
+/// AVCaptureDeviceLowLightBoost
+extension AVCaptureDeviceLowLightBoost on AVCaptureDevice {
+  /// !
+  /// @property automaticallyEnablesLowLightBoostWhenAvailable
+  /// @abstract
+  /// Indicates whether the receiver should automatically switch to low light boost mode when necessary.
+  ///
+  /// @discussion
+  /// On a receiver where -isLowLightBoostSupported returns YES, a special low light boost mode may be engaged to improve image quality. When the automaticallyEnablesLowLightBoostWhenAvailable property is set to YES, the receiver switches at its discretion to a special boost mode under low light, and back to normal operation when the scene becomes sufficiently lit. An AVCaptureDevice that supports this feature may only engage boost mode for certain source formats or resolutions. Clients may observe changes to the lowLightBoostEnabled property to know when the mode has engaged. The switch between normal operation and low light boost mode may drop one or more video frames. The default value is NO. Setting this property throws an NSInvalidArgumentException if -isLowLightBoostSupported returns NO. The receiver must be locked for configuration using lockForConfiguration: before clients can set this method, otherwise an NSGenericException is thrown.
+  bool get automaticallyEnablesLowLightBoostWhenAvailable {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.automaticallyEnablesLowLightBoostWhenAvailable',
+      iOS: (false, (6, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_automaticallyEnablesLowLightBoostWhenAvailable,
+    );
+  }
+
+  /// !
+  /// @property lowLightBoostEnabled
+  /// @abstract
+  /// Indicates whether the receiver's low light boost feature is enabled.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver is currently enhancing images to improve quality due to low light conditions. When -isLowLightBoostEnabled returns YES, the receiver has switched into a special mode in which more light can be perceived in images. This property is key-value observable.
+  bool get isLowLightBoostEnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isLowLightBoostEnabled',
+      iOS: (false, (6, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isLowLightBoostEnabled);
+  }
+
+  /// !
+  /// @property lowLightBoostSupported
+  /// @abstract
+  /// Indicates whether the receiver supports boosting images in low light conditions.
+  ///
+  /// @discussion
+  /// The receiver's automaticallyEnablesLowLightBoostWhenAvailable property can only be set if this property returns YES.
+  bool get isLowLightBoostSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isLowLightBoostSupported',
+      iOS: (false, (6, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isLowLightBoostSupported);
+  }
+
+  /// !
+  /// @property automaticallyEnablesLowLightBoostWhenAvailable
+  /// @abstract
+  /// Indicates whether the receiver should automatically switch to low light boost mode when necessary.
+  ///
+  /// @discussion
+  /// On a receiver where -isLowLightBoostSupported returns YES, a special low light boost mode may be engaged to improve image quality. When the automaticallyEnablesLowLightBoostWhenAvailable property is set to YES, the receiver switches at its discretion to a special boost mode under low light, and back to normal operation when the scene becomes sufficiently lit. An AVCaptureDevice that supports this feature may only engage boost mode for certain source formats or resolutions. Clients may observe changes to the lowLightBoostEnabled property to know when the mode has engaged. The switch between normal operation and low light boost mode may drop one or more video frames. The default value is NO. Setting this property throws an NSInvalidArgumentException if -isLowLightBoostSupported returns NO. The receiver must be locked for configuration using lockForConfiguration: before clients can set this method, otherwise an NSGenericException is thrown.
+  set automaticallyEnablesLowLightBoostWhenAvailable(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setAutomaticallyEnablesLowLightBoostWhenAvailable:',
+      iOS: (false, (6, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setAutomaticallyEnablesLowLightBoostWhenAvailable_,
+      value,
+    );
+  }
+}
+
+/// AVCaptureDeviceNominalFocalLengthIn35mmFilm
+extension AVCaptureDeviceNominalFocalLengthIn35mmFilm on AVCaptureDevice {
+  /// The nominal 35mm equivalent focal length of the capture device's lens.
+  ///
+  /// This value represents a nominal measurement of the device's field of view, expressed as a 35mm equivalent focal length, measured diagonally. The value is similar to the `FocalLengthIn35mmFormat` EXIF entry (see <doc://com.apple.documentation/documentation/imageio/kcgimagepropertyexiffocallenin35mmfilm>) for a photo captured using the device's format where ``AVCaptureDeviceFormat/highestPhotoQualitySupported`` is `true` or when you've configured the session with the ``AVCaptureSessionPresetPhoto`` preset.
+  ///
+  /// This property value is `0` for virtual devices and external cameras.
+  double get nominalFocalLengthIn35mmFilm {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.nominalFocalLengthIn35mmFilm',
+      iOS: (false, (26, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_2cgrxlFpret(
+            _$$ref.pointer,
+            _sel_nominalFocalLengthIn35mmFilm,
+          )
+        : _objc_msgSend_2cgrxl(
+            _$$ref.pointer,
+            _sel_nominalFocalLengthIn35mmFilm,
+          );
+  }
+}
+
+/// AVCaptureDevicePortraitEffect
+extension AVCaptureDevicePortraitEffect on AVCaptureDevice {
+  /// !
+  /// @property portraitEffectActive
+  /// @abstract
+  /// Indicates whether Portrait Effect is currently active for a particular AVCaptureDevice.
+  ///
+  /// @discussion
+  /// This readonly property returns YES when Portrait Effect is currently active on the receiver. When active, the device blurs the background, simulating a shallow depth of field effect. Certain restrictions come into play when Portrait Effect is active:
+  /// - The device's activeVideoMinFrameDuration and activeVideoMaxFrameDuration are limited (see AVCaptureDeviceFormat's videoFrameRateRangeForPortraitEffect).
+  /// Note that when +AVCaptureDevice.portraitEffectEnabled is YES, a particular AVCaptureDevice instance may return YES for this property, depending whether it supports the feature in its current configuration.
+  /// This property is key-value observable.
+  bool get isPortraitEffectActive {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isPortraitEffectActive',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isPortraitEffectActive);
+  }
+
+  /// !
+  /// @property portraitEffectEnabled
+  /// @abstract
+  /// A class property indicating whether the Portrait Effect feature is currently enabled in Control Center.
+  ///
+  /// @discussion
+  /// This property changes to reflect the Portrait Effect state in Control Center. It is key-value observable. On iOS, Portrait Effect only applies to video conferencing apps by default (apps that use "voip" as one of their UIBackgroundModes). Non video conferencing apps may opt in for the Portrait Effect by adding the following key to their Info.plist:
+  /// <key>NSCameraPortraitEffectEnabled</key>
+  /// <true/>
+  static bool getIsPortraitEffectEnabled() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isPortraitEffectEnabled',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _class_AVCaptureDevice,
+      _sel_isPortraitEffectEnabled,
+    );
+  }
+}
+
+/// !
+/// @enum AVCaptureDevicePosition
+/// @abstract
+/// Constants indicating the physical position of an AVCaptureDevice's hardware on the system.
+///
+/// @constant AVCaptureDevicePositionUnspecified
+/// Indicates that the device's position relative to the system hardware is unspecified.
+/// @constant AVCaptureDevicePositionBack
+/// Indicates that the device is physically located on the back of the system hardware.
+/// @constant AVCaptureDevicePositionFront
+/// Indicates that the device is physically located on the front of the system hardware.
+enum AVCaptureDevicePosition {
+  AVCaptureDevicePositionUnspecified(0),
+  AVCaptureDevicePositionBack(1),
+  AVCaptureDevicePositionFront(2);
+
+  final int value;
+  const AVCaptureDevicePosition(this.value);
+
+  static AVCaptureDevicePosition fromValue(int value) => switch (value) {
+    0 => AVCaptureDevicePositionUnspecified,
+    1 => AVCaptureDevicePositionBack,
+    2 => AVCaptureDevicePositionFront,
+    _ => throw ArgumentError(
+      'Unknown value for AVCaptureDevicePosition: $value',
+    ),
+  };
+}
+
+/// AVCaptureDevicePosition
+extension AVCaptureDevicePosition$1 on AVCaptureDevice {
+  /// !
+  /// @property position
+  /// @abstract
+  /// Indicates the physical position of an AVCaptureDevice's hardware on the system.
+  ///
+  /// @discussion
+  /// The value of this property is an AVCaptureDevicePosition indicating where the receiver's device is physically located on the system hardware.
+  AVCaptureDevicePosition get position {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.position',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $ret = _objc_msgSend_94j3b1(_$$ref.pointer, _sel_position);
+    return AVCaptureDevicePosition.fromValue($ret);
+  }
+}
+
+/// AVCaptureDevicePreferredCamera
+extension AVCaptureDevicePreferredCamera on AVCaptureDevice {
+  /// !
+  /// @property userPreferredCamera
+  /// @abstract
+  /// Settable property that specifies a user preferred camera.
+  ///
+  /// @discussion
+  /// Setting this property allows an application to persist its user’s preferred camera across app launches and reboots. The property internally maintains a short history, so if your user’s most recent preferred camera is not currently connected, it still reports the next best choice. This property always returns a device that is present. If no camera is available nil is returned. Setting the property to nil has no effect.
+  static void setUserPreferredCamera(AVCaptureDevice? value) {
+    final _$$ref = value?.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setUserPreferredCamera:',
+      iOS: (false, (17, 0, 0)),
+      macOS: (false, (13, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _class_AVCaptureDevice,
+      _sel_setUserPreferredCamera_,
+      _$$ref?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// !
+  /// @property systemPreferredCamera
+  /// @abstract
+  /// Specifies the best camera to use as determined by the system.
+  ///
+  /// @discussion
+  /// Apple chooses the default value. This property incorporates userPreferredCamera as well as other factors, such as camera suspension and Apple cameras appearing that should be automatically chosen. The property may change spontaneously, such as when the preferred camera goes away. This property always returns a device that is present. If no camera is available nil is returned.
+  ///
+  /// Applications that adopt this API should always key-value observe this property and update their AVCaptureSession’s input device to reflect changes to the systemPreferredCamera. The application can still offer users the ability to pick a camera by setting userPreferredCamera, which will cause the systemPreferredCamera API to put the user’s choice first until either another Apple-preferred device becomes available or the machine is rebooted (after which it reverts to its original behavior of returning the internally determined best camera to use).
+  ///
+  /// If the application wishes to offer users a fully manual camera selection mode in addition to automatic camera selection, it is recommended to call setUserPreferredCamera: each time the user makes a camera selection, but ignore key-value observer updates to systemPreferredCamera while in manual selection mode.
+  static AVCaptureDevice? getSystemPreferredCamera() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.systemPreferredCamera',
+      iOS: (false, (17, 0, 0)),
+      macOS: (false, (13, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _class_AVCaptureDevice,
+      _sel_systemPreferredCamera,
+    );
+    return $ret.address == 0
+        ? null
+        : AVCaptureDevice.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @property userPreferredCamera
+  /// @abstract
+  /// Settable property that specifies a user preferred camera.
+  ///
+  /// @discussion
+  /// Setting this property allows an application to persist its user’s preferred camera across app launches and reboots. The property internally maintains a short history, so if your user’s most recent preferred camera is not currently connected, it still reports the next best choice. This property always returns a device that is present. If no camera is available nil is returned. Setting the property to nil has no effect.
+  static AVCaptureDevice? getUserPreferredCamera() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.userPreferredCamera',
+      iOS: (false, (17, 0, 0)),
+      macOS: (false, (13, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _class_AVCaptureDevice,
+      _sel_userPreferredCamera,
+    );
+    return $ret.address == 0
+        ? null
+        : AVCaptureDevice.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+/// AVCaptureDeviceReactionEffects
+extension AVCaptureDeviceReactionEffects on AVCaptureDevice {
+  /// !
+  /// @property availableReactionTypes
+  /// @abstract
+  /// Returns a list of reaction types which can be passed to performEffectForReaction.
+  ///
+  /// @discussion
+  /// The list may differ between devices, or be affected by changes to active format, and can be key-value observed.
+  objc.NSSet get availableReactionTypes {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.availableReactionTypes',
+      iOS: (false, (17, 0, 0)),
+      macOS: (false, (14, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_availableReactionTypes,
+    );
+    return objc.NSSet.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @property canPerformReactionEffects
+  /// @abstract
+  /// Indicates whether reactions can be performed on a particular AVCaptureDevice. This requires reactionEffectsEnabled to be YES, as well as using a AVCaptureDeviceFormat with reactionEffectsSupported.
+  ///
+  /// @discussion
+  /// This readonly property returns YES when resources for reactions are available on the device instance. When YES, calls to performEffectForReaction: will render on the video feed, otherwise those calls are ignored. It is key-value observable.
+  bool get canPerformReactionEffects {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.canPerformReactionEffects',
+      iOS: (false, (17, 0, 0)),
+      macOS: (false, (14, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_canPerformReactionEffects);
+  }
+
+  /// !
+  /// @method performEffectForReaction:
+  /// @abstract
+  /// Triggers a specified reaction on the video stream.
+  ///
+  /// @param reactionType
+  /// Indicates which reaction to perform.
+  ///
+  /// @discussion
+  /// The entries in reactionEffectsInProgress may not reflect one-to-one against calls to this method. Depending on reaction style or resource limits, triggering multiple overlapping reactions of the same type may be coalesced into extending an existing reaction rather than overlaying a new one.
+  ///
+  /// The reactionType requested must be one of those listed in availableReactionTypes or an exception will be thrown. Performing a reaction when canPerformReactionEffects is NO is ignored, and VoIP applications are encouraged to transmit and display such reactions outside of the video feed.
+  void performEffectForReaction(objc.NSString reactionType) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = reactionType.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.performEffectForReaction:',
+      iOS: (false, (17, 0, 0)),
+      macOS: (false, (14, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_performEffectForReaction_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// !
+  /// @property reactionEffectsInProgress
+  /// @abstract
+  /// Contains an array of reaction effects that are currently being performed by the device, sorted by timestamp. If observing old and new values in the KVO callback, the reaction effects which are still running in the new array will have kCMTimeInvalid as their endTime property. Reaction effects which have ended will only be in the old array, and will have their endTime property set to the presentation time of the first frame where the reaction effect was no longer present.
+  ///
+  /// @discussion
+  /// Reaction effects which are triggered by either a call to performEffectForReaction: or by the automatic gesture detection will be reflected in this array. It is key-value observable to be notified when reaction effects begin or end.
+  objc.NSArray get reactionEffectsInProgress {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.reactionEffectsInProgress',
+      iOS: (false, (17, 0, 0)),
+      macOS: (false, (14, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_reactionEffectsInProgress,
+    );
+    return objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @property reactionEffectGesturesEnabled
+  /// @abstract
+  /// A class property indicating whether gesture detection will trigger reaction effects on the video stream. Gesture detection will only run when the device's activeFormat.reactionEffectsSupported is also YES, which will be reflected by canPerformReactionEffects.
+  ///
+  /// @discussion
+  /// This property changes to reflect the Gestures state in Control Center. It is key-value observable. Clients can call performEffectForReaction: independently of whether gesture detection is enabled, reaction effects from either source will be intermixed.
+  /// By default, gesture detection is enabled.  As of iOS 17.4 and macOS 14.4, applications can control the default value of this property by adding the following key to their Info.plist:
+  /// <key>NSCameraReactionEffectGesturesEnabledDefault</key>
+  /// A value of true enables gesture detection and a value of false disables it, until such time that the user makes their own selection in Control Center.
+  static bool getReactionEffectGesturesEnabled() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.reactionEffectGesturesEnabled',
+      iOS: (false, (17, 0, 0)),
+      macOS: (false, (14, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _class_AVCaptureDevice,
+      _sel_reactionEffectGesturesEnabled,
+    );
+  }
+
+  /// !
+  /// @property reactionEffectsEnabled
+  /// @abstract
+  /// A class property indicating whether the application is suitable for reaction effects, either by automatic gesture detection, or by calls to -[AVCaptureDevice performEffectForReaction:]. Reactions are only rendered when the device's activeFormat.reactionEffectsSupported is also YES, which will be reflected by canPerformReactionEffects when the feature is both enabled and supported.
+  ///
+  /// @discussion
+  /// On macOS, Reaction Effects are enabled by default for all applications. On iOS, Reaction Effects are enabled by default for video conferencing applications (apps that use "voip" as one of their UIBackgroundModes). Non video conferencing applications may opt in for Reaction Effects by adding the following key to their Info.plist:
+  /// <key>NSCameraReactionEffectsEnabled</key>
+  /// <true/>
+  static bool getReactionEffectsEnabled() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.reactionEffectsEnabled',
+      iOS: (false, (17, 0, 0)),
+      macOS: (false, (14, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _class_AVCaptureDevice,
+      _sel_reactionEffectsEnabled,
+    );
+  }
+}
+
+/// AVCaptureDeviceSmartFraming
+extension AVCaptureDeviceSmartFraming on AVCaptureDevice {
+  /// A monitor owned by the device that recommends an optimal framing based on the content in the scene.
+  ///
+  /// An ultra wide camera device that supports dynamic aspect ratio configuration may also support "smart framing monitoring". If this property returns non `nil`, you may use it to listen for framing recommendations by configuring its ``AVCaptureSmartFramingMonitor/enabledFramings`` and calling ``AVCaptureSmartFramingMonitor/startMonitoringWithError:``. The smart framing monitor only makes recommendations when the current ``AVCaptureDevice/activeFormat`` supports smart framing (see ``AVCaptureDeviceFormat/smartFramingSupported``).
+  AVCaptureSmartFramingMonitor? get smartFramingMonitor {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.smartFramingMonitor',
+      iOS: (false, (26, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_smartFramingMonitor,
+    );
+    return $ret.address == 0
+        ? null
+        : AVCaptureSmartFramingMonitor.fromPointer(
+            $ret,
+            retain: true,
+            release: true,
+          );
+  }
+}
+
+/// AVCaptureDeviceSpatialCapture
+extension AVCaptureDeviceSpatialCapture on AVCaptureDevice {
+  /// !
+  /// @property spatialCaptureDiscomfortReasons
+  /// @abstract
+  /// Indicates whether or not the current environmental conditions are amenable to a spatial capture that is comfortable to view.
+  ///
+  /// @discussion
+  /// This property can be monitored in order to determine the presentation of UI elements to inform the user that they should reframe their scene for a more pleasing spatial capture ("subject is too close", "scene is too dark").
+  objc.NSSet get spatialCaptureDiscomfortReasons {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.spatialCaptureDiscomfortReasons',
+      iOS: (false, (18, 0, 0)),
+      macOS: (false, (15, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_spatialCaptureDiscomfortReasons,
+    );
+    return objc.NSSet.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+/// AVCaptureDeviceStudioLight
+extension AVCaptureDeviceStudioLight on AVCaptureDevice {
+  /// !
+  /// @property studioLightActive
+  /// @abstract
+  /// Indicates whether Studio Light is currently active on a particular AVCaptureDevice.
+  ///
+  /// @discussion
+  /// This readonly property returns YES when Studio Light is currently active on the receiver. When active, the subject's face is artificially lit to simulate the presence of a studio light near the camera.
+  bool get isStudioLightActive {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isStudioLightActive',
+      iOS: (false, (16, 0, 0)),
+      macOS: (false, (13, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isStudioLightActive);
+  }
+
+  /// !
+  /// @property studioLightEnabled
+  /// @abstract
+  /// A class property indicating whether the Studio Light feature is currently enabled in Control Center.
+  ///
+  /// @discussion
+  /// This property changes to reflect the Studio Light state in Control Center. It is key-value observable.  On iOS, Studio Light only applies to video conferencing apps by default (apps that use "voip" as one of their UIBackgroundModes). Non video conferencing apps may opt in for Studio Light by adding the following key to their Info.plist:
+  /// <key>NSCameraStudioLightEnabled</key>
+  /// <true/>
+  static bool getIsStudioLightEnabled() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isStudioLightEnabled',
+      iOS: (false, (16, 0, 0)),
+      macOS: (false, (13, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _class_AVCaptureDevice,
+      _sel_isStudioLightEnabled,
+    );
+  }
+}
+
+/// AVCaptureDeviceSubjectAreaChangeMonitoring
+extension AVCaptureDeviceSubjectAreaChangeMonitoring on AVCaptureDevice {
+  /// !
+  /// @property subjectAreaChangeMonitoringEnabled
+  /// @abstract
+  /// Indicates whether the receiver should monitor the subject area for changes.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver should monitor the video subject area for changes, such as lighting changes, substantial movement, etc. If subject area change monitoring is enabled, the receiver sends an AVCaptureDeviceSubjectAreaDidChangeNotification whenever it detects a change to the subject area, at which time an interested client may wish to re-focus, adjust exposure, white balance, etc. The receiver must be locked for configuration using lockForConfiguration: before clients can set the value of this property.
+  bool get isSubjectAreaChangeMonitoringEnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isSubjectAreaChangeMonitoringEnabled',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isSubjectAreaChangeMonitoringEnabled,
+    );
+  }
+
+  /// !
+  /// @property subjectAreaChangeMonitoringEnabled
+  /// @abstract
+  /// Indicates whether the receiver should monitor the subject area for changes.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver should monitor the video subject area for changes, such as lighting changes, substantial movement, etc. If subject area change monitoring is enabled, the receiver sends an AVCaptureDeviceSubjectAreaDidChangeNotification whenever it detects a change to the subject area, at which time an interested client may wish to re-focus, adjust exposure, white balance, etc. The receiver must be locked for configuration using lockForConfiguration: before clients can set the value of this property.
+  set isSubjectAreaChangeMonitoringEnabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setSubjectAreaChangeMonitoringEnabled:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setSubjectAreaChangeMonitoringEnabled_,
+      value,
+    );
+  }
+}
+
+/// AVCaptureDeviceSystemPressure
+extension AVCaptureDeviceSystemPressure on AVCaptureDevice {
+  /// !
+  /// @property systemPressureState
+  /// @abstract
+  /// A key-value observable property indicating the capture device's current system pressure state.
+  ///
+  /// @discussion
+  /// This property indicates whether the capture device is currently subject to an elevated system pressure condition. When system pressure reaches AVCaptureSystemPressureLevelShutdown, the capture device cannot continue to provide input, so the AVCaptureSession becomes interrupted until the pressured state abates. System pressure can be effectively mitigated by lowering the device's activeVideoMinFrameDuration in response to changes in the systemPressureState. Clients are encouraged to implement frame rate throttling to bring system pressure down if their capture use case can tolerate a reduced frame rate.
+  AVCaptureSystemPressureState get systemPressureState {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.systemPressureState',
+      iOS: (false, (11, 1, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_systemPressureState,
+    );
+    return AVCaptureSystemPressureState.fromPointer(
+      $ret,
+      retain: true,
+      release: true,
+    );
+  }
+}
+
+/// AVCaptureDeviceToneMapping
+extension AVCaptureDeviceToneMapping on AVCaptureDevice {
+  /// !
+  /// @property globalToneMappingEnabled
+  /// @abstract
+  /// Indicates whether the receiver should use global tone mapping.
+  ///
+  /// @discussion
+  /// Tone mapping is a technique used by the device to map the pixel levels in high dynamic range images to a more limited dynamic range (such as 16 bit to 8 bit), while still retaining as close an appearance as possible. Normally the device employs adaptive, local tone curves to preserve highest image quality and adapt quickly to changing lighting conditions.
+  ///
+  /// This property indicates to the receiver to use a global tone map. If set to YES, the tone map is adjusted dynamically depending on the current scene and the same tone map is applied to all pixels in an image. If set to its default value of NO, different tone maps may be applied to different pixels in an image.
+  ///
+  /// globalToneMappingEnabled may only be set to YES if the receiver's activeFormat.isGlobalToneMappingSupported property returns YES, otherwise an NSGenericException is thrown. Setting globalToneMappingEnabled throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  ///
+  /// When global tone mapping is enabled, an AVCapturePhotoOutput connected to the AVCaptureDeviceInput’s session disables all forms of still image fusion, resulting in still images with no automatic stabilization applied.
+  ///
+  /// The receiver’s globalToneMappingEnabled resets to its default value of NO under the following conditions:
+  /// - The receiver’s activeFormat changes
+  /// - The receiver’s AVCaptureDeviceInput’s session’s sessionPreset changes
+  /// - The receiver’s AVCaptureDeviceInput is added to a session
+  ///
+  /// Clients can observe automatic changes to the receiver's globalToneMappingEnabled by key value observing this property.
+  bool get isGlobalToneMappingEnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isGlobalToneMappingEnabled',
+      iOS: (false, (13, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isGlobalToneMappingEnabled,
+    );
+  }
+
+  /// !
+  /// @property globalToneMappingEnabled
+  /// @abstract
+  /// Indicates whether the receiver should use global tone mapping.
+  ///
+  /// @discussion
+  /// Tone mapping is a technique used by the device to map the pixel levels in high dynamic range images to a more limited dynamic range (such as 16 bit to 8 bit), while still retaining as close an appearance as possible. Normally the device employs adaptive, local tone curves to preserve highest image quality and adapt quickly to changing lighting conditions.
+  ///
+  /// This property indicates to the receiver to use a global tone map. If set to YES, the tone map is adjusted dynamically depending on the current scene and the same tone map is applied to all pixels in an image. If set to its default value of NO, different tone maps may be applied to different pixels in an image.
+  ///
+  /// globalToneMappingEnabled may only be set to YES if the receiver's activeFormat.isGlobalToneMappingSupported property returns YES, otherwise an NSGenericException is thrown. Setting globalToneMappingEnabled throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  ///
+  /// When global tone mapping is enabled, an AVCapturePhotoOutput connected to the AVCaptureDeviceInput’s session disables all forms of still image fusion, resulting in still images with no automatic stabilization applied.
+  ///
+  /// The receiver’s globalToneMappingEnabled resets to its default value of NO under the following conditions:
+  /// - The receiver’s activeFormat changes
+  /// - The receiver’s AVCaptureDeviceInput’s session’s sessionPreset changes
+  /// - The receiver’s AVCaptureDeviceInput is added to a session
+  ///
+  /// Clients can observe automatic changes to the receiver's globalToneMappingEnabled by key value observing this property.
+  set isGlobalToneMappingEnabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setGlobalToneMappingEnabled:',
+      iOS: (false, (13, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setGlobalToneMappingEnabled_,
+      value,
+    );
+  }
+}
+
+/// AVCaptureDeviceTorch
+extension AVCaptureDeviceTorch on AVCaptureDevice {
+  /// !
+  /// @property hasTorch
+  /// @abstract
+  /// Indicates whether the receiver has a torch.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver has a torch. The receiver's torchMode property can only be set when this property returns YES.
+  bool get hasTorch {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.hasTorch',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_hasTorch);
+  }
+
+  /// !
+  /// @property torchActive
+  /// @abstract
+  /// Indicates whether the receiver's torch is currently active.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver's torch is currently active. If the current torchMode is AVCaptureTorchModeAuto and isTorchActive is YES, the torch will illuminate once a recording starts (see AVCaptureOutput.h -startRecordingToOutputFileURL:recordingDelegate:). This property is key-value observable.
+  bool get isTorchActive {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isTorchActive',
+      iOS: (false, (6, 0, 0)),
+      macOS: (false, (10, 15, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isTorchActive);
+  }
+
+  /// !
+  /// @property torchAvailable
+  /// @abstract
+  /// Indicates whether the receiver's torch is currently available for use.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver's torch is currently available. The torch may become unavailable if, for example, the device overheats and needs to cool off. This property is key-value observable.
+  bool get isTorchAvailable {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isTorchAvailable',
+      iOS: (false, (5, 0, 0)),
+      macOS: (false, (10, 15, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isTorchAvailable);
+  }
+
+  /// !
+  /// @method isTorchModeSupported:
+  /// @abstract
+  /// Returns whether the receiver supports the given torch mode.
+  ///
+  /// @param torchMode
+  /// An AVCaptureTorchMode to be checked.
+  /// @result
+  /// YES if the receiver supports the given torch mode, NO otherwise.
+  ///
+  /// @discussion
+  /// The receiver's torchMode property can only be set to a certain mode if this method returns YES for that mode.
+  bool isTorchModeSupported(AVCaptureTorchMode torchMode) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isTorchModeSupported:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_1nxlyjn(
+      _$$ref.pointer,
+      _sel_isTorchModeSupported_,
+      torchMode.value,
+    );
+  }
+
+  /// !
+  /// @property torchMode
+  /// @abstract
+  /// Indicates current mode of the receiver's torch, if it has one.
+  ///
+  /// @discussion
+  /// The value of this property is an AVCaptureTorchMode that determines the mode of the receiver's torch, if it has one. -setTorchMode: throws an NSInvalidArgumentException if set to an unsupported value (see -isTorchModeSupported:). -setTorchMode: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's torchMode by key value observing this property.
+  set torchMode(AVCaptureTorchMode value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setTorchMode:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    _objc_msgSend_1tq0mr9(_$$ref.pointer, _sel_setTorchMode_, value.value);
+  }
+
+  /// !
+  /// @method setTorchModeOnWithLevel:error:
+  /// @abstract
+  /// Sets the current mode of the receiver's torch to AVCaptureTorchModeOn at the specified level.
+  ///
+  /// @discussion
+  /// This method sets the torch mode to AVCaptureTorchModeOn at a specified level. torchLevel must be a value between 0 and 1, or the special value AVCaptureMaxAvailableTorchLevel. The specified value may not be available if the iOS device is too hot. This method throws an NSInvalidArgumentException if set to an unsupported level. If the specified level is valid, but unavailable, the method returns NO with AVErrorTorchLevelUnavailable. -setTorchModeOnWithLevel:error: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's torchMode by key value observing the torchMode property.
+  bool setTorchModeOnWithLevel(double torchLevel) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setTorchModeOnWithLevel:error:',
+      iOS: (false, (6, 0, 0)),
+      macOS: (false, (10, 15, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_1c1ssyi(
+        _$$ref.pointer,
+        _sel_setTorchModeOnWithLevel_error_,
+        torchLevel,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// !
+  /// @property torchLevel
+  /// @abstract
+  /// Indicates the receiver's current torch brightness level as a floating point value.
+  ///
+  /// @discussion
+  /// The value of this property is a float indicating the receiver's torch level from 0.0 (off) -> 1.0 (full). This property is key-value observable.
+  double get torchLevel {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.torchLevel',
+      iOS: (false, (5, 0, 0)),
+      macOS: (false, (10, 15, 0)),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_2cgrxlFpret(_$$ref.pointer, _sel_torchLevel)
+        : _objc_msgSend_2cgrxl(_$$ref.pointer, _sel_torchLevel);
+  }
+
+  /// !
+  /// @property torchMode
+  /// @abstract
+  /// Indicates current mode of the receiver's torch, if it has one.
+  ///
+  /// @discussion
+  /// The value of this property is an AVCaptureTorchMode that determines the mode of the receiver's torch, if it has one. -setTorchMode: throws an NSInvalidArgumentException if set to an unsupported value (see -isTorchModeSupported:). -setTorchMode: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's torchMode by key value observing this property.
+  AVCaptureTorchMode get torchMode {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.torchMode',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $ret = _objc_msgSend_19v92qx(_$$ref.pointer, _sel_torchMode);
+    return AVCaptureTorchMode.fromValue($ret);
+  }
+}
+
+/// AVCaptureDeviceTransportControls
+extension AVCaptureDeviceTransportControls on AVCaptureDevice {
+  /// !
+  /// @method setTransportControlsPlaybackMode:speed:
+  /// @abstract
+  /// Sets both the transport controls playback mode and speed in a single method.
+  ///
+  /// @param mode
+  /// A AVCaptureDeviceTransportControlsPlaybackMode indicating whether the deck should be put into play mode.
+  /// @param speed
+  /// A AVCaptureDeviceTransportControlsSpeed indicating the speed at which to wind or play the tape.
+  ///
+  /// @discussion
+  /// A method for setting the receiver's transport controls playback mode and speed. The receiver must be locked for configuration using lockForConfiguration: before clients can set this method, otherwise an NSGenericException is thrown.
+  void setTransportControlsPlaybackMode(
+    AVCaptureDeviceTransportControlsPlaybackMode mode, {
+    required double speed,
+  }) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setTransportControlsPlaybackMode:speed:',
+      iOS: (true, null),
+    );
+    _objc_msgSend_1rc0uhf(
+      _$$ref.pointer,
+      _sel_setTransportControlsPlaybackMode_speed_,
+      mode.value,
+      speed,
+    );
+  }
+
+  /// !
+  /// @property transportControlsPlaybackMode
+  /// @abstract
+  /// Returns the receiver's current playback mode.
+  ///
+  /// @discussion
+  /// For devices that support transport control, this property may be queried to discover the current playback mode.
+  AVCaptureDeviceTransportControlsPlaybackMode
+  get transportControlsPlaybackMode {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.transportControlsPlaybackMode',
+      iOS: (true, null),
+    );
+    final $ret = _objc_msgSend_9euoc3(
+      _$$ref.pointer,
+      _sel_transportControlsPlaybackMode,
+    );
+    return AVCaptureDeviceTransportControlsPlaybackMode.fromValue($ret);
+  }
+
+  /// !
+  /// @property transportControlsSpeed
+  /// @abstract
+  /// Returns the receiver's current playback speed as a floating point value.
+  ///
+  /// @discussion
+  /// For devices that support transport control, this property may be queried to discover the current playback speed of the deck.
+  /// 0.0 -> stopped.
+  /// 1.0 -> forward at normal speed.
+  /// -1.0-> reverse at normal speed.
+  /// 2.0 -> forward at 2x normal speed.
+  /// etc.
+  double get transportControlsSpeed {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.transportControlsSpeed',
+      iOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_2cgrxlFpret(_$$ref.pointer, _sel_transportControlsSpeed)
+        : _objc_msgSend_2cgrxl(_$$ref.pointer, _sel_transportControlsSpeed);
+  }
+
+  /// !
+  /// @property transportControlsSupported
+  /// @abstract
+  /// Returns whether the receiver supports transport control commands.
+  ///
+  /// @discussion
+  /// For devices with transport controls, such as AVC tape-based camcorders or pro capture devices with RS422 deck control, the value of this property is YES. If transport controls are not supported, none of the associated transport control methods and properties are available on the receiver.
+  bool get transportControlsSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.transportControlsSupported',
+      iOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_transportControlsSupported,
+    );
+  }
+}
+
+/// !
+/// @enum AVCaptureDeviceTransportControlsPlaybackMode
+/// @abstract
+/// Constants indicating the transport controls' current mode of play back, if it has one.
+///
+/// @constant AVCaptureDeviceTransportControlsNotPlayingMode
+/// Indicates that the tape transport is not threaded through the play head.
+/// @constant AVCaptureDeviceTransportControlsPlayingMode
+/// Indicates that the tape transport is threaded through the play head.
+enum AVCaptureDeviceTransportControlsPlaybackMode {
+  AVCaptureDeviceTransportControlsNotPlayingMode(0),
+  AVCaptureDeviceTransportControlsPlayingMode(1);
+
+  final int value;
+  const AVCaptureDeviceTransportControlsPlaybackMode(this.value);
+
+  static AVCaptureDeviceTransportControlsPlaybackMode fromValue(
+    int value,
+  ) => switch (value) {
+    0 => AVCaptureDeviceTransportControlsNotPlayingMode,
+    1 => AVCaptureDeviceTransportControlsPlayingMode,
+    _ => throw ArgumentError(
+      'Unknown value for AVCaptureDeviceTransportControlsPlaybackMode: $value',
+    ),
+  };
+}
+
+/// AVCaptureDeviceType
+extension AVCaptureDeviceType on AVCaptureDevice {
+  /// !
+  /// @property deviceType
+  /// @abstract
+  /// The type of the capture device.
+  ///
+  /// @discussion
+  /// A capture device's type never changes.
+  objc.NSString get deviceType {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.deviceType',
+      iOS: (false, (10, 0, 0)),
+      macOS: (false, (10, 15, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_deviceType);
+    return objc.NSString.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+/// AVCaptureDeviceVideoZoom
+extension AVCaptureDeviceVideoZoom on AVCaptureDevice {
+  /// !
+  /// @method cancelVideoZoomRamp
+  /// @abstract
+  /// Eases out of any video zoom transitions initiated by rampToVideoZoomFactor:withRate:
+  ///
+  /// @discussion
+  /// This method is equivalent to calling rampToVideoZoomFactor:withRate: using the current zoom factor target and a rate of 0. This allows a smooth stop to any changes in zoom which were in progress.
+  ///
+  /// -cancelVideoZoomRamp: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  void cancelVideoZoomRamp() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.cancelVideoZoomRamp',
+      iOS: (false, (7, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_cancelVideoZoomRamp);
+  }
+
+  /// !
+  /// @property displayVideoZoomFactorMultiplier
+  /// @abstract
+  /// A multiplier that can be used with the receiver's videoZoomFactor property for displaying a video zoom factor in a user interface.
+  ///
+  /// @discussion
+  /// In some system user interfaces, like the macOS Video Effects Menu, the video zoom factor value is displayed in a way most appropriate for visual representation and might differ from the videoZoomFactor property value on the receiver by a fixed ratio. For example, if the videoZoomFactor property value is 1.0 and the displayVideoZoomFactorMultiplier property value is 0.5, then multiplying 1.0 and 0.5 produces 0.5 which can be displayed in the UI. Client applications can key value observe this property to update the display video zoom factor values in their UI to stay consistent with Apple's system UIs.
+  double get displayVideoZoomFactorMultiplier {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.displayVideoZoomFactorMultiplier',
+      iOS: (false, (18, 0, 0)),
+      macOS: (false, (14, 0, 0)),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_1ukqyt8Fpret(
+            _$$ref.pointer,
+            _sel_displayVideoZoomFactorMultiplier,
+          )
+        : _objc_msgSend_1ukqyt8(
+            _$$ref.pointer,
+            _sel_displayVideoZoomFactorMultiplier,
+          );
+  }
+
+  /// !
+  /// @property dualCameraSwitchOverVideoZoomFactor
+  /// @abstract
+  /// The video zoom factor at or above which a DualCamera can select between its wide angle camera and its telephoto camera.
+  ///
+  /// @discussion
+  /// This is the zoom factor at which the wide angle camera's field of view matches telephoto camera's full field of view. On non-DualCamera devices this will return 1.0. As of iOS 13.0, this API has been deprecated in favor of virtualDeviceSwitchOverVideoZoomFactors.
+  @Deprecated('Deprecated')
+  double get dualCameraSwitchOverVideoZoomFactor {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.dualCameraSwitchOverVideoZoomFactor',
+      iOS: (false, (11, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_1ukqyt8Fpret(
+            _$$ref.pointer,
+            _sel_dualCameraSwitchOverVideoZoomFactor,
+          )
+        : _objc_msgSend_1ukqyt8(
+            _$$ref.pointer,
+            _sel_dualCameraSwitchOverVideoZoomFactor,
+          );
+  }
+
+  /// !
+  /// @property rampingVideoZoom
+  /// @abstract
+  /// Indicates if the zoom factor is transitioning to a value set by rampToVideoZoomFactor:withRate:
+  ///
+  /// @discussion
+  /// Clients can observe this value to determine when a ramp begins or completes.
+  bool get isRampingVideoZoom {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isRampingVideoZoom',
+      iOS: (false, (7, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isRampingVideoZoom);
+  }
+
+  /// !
+  /// @method rampToVideoZoomFactor:withRate:
+  /// @abstract
+  /// Provides smooth changes in zoom factor.
+  ///
+  /// @discussion
+  /// This method provides a change in zoom by compounding magnification at the specified rate over time. Although the zoom factor will grow exponentially, this yields a visually linear zoom in the image over time.
+  ///
+  /// The zoom transition will stop at the specified factor, which must be in the valid range for videoZoomFactor. Assignments to videoZoomFactor while a ramp is in progress will cancel the ramp and snap to the assigned value.
+  ///
+  /// The zoom factor is continuously scaled by pow(2,rate * time). A rate of 0 causes no change in zoom factor, equivalent to calling cancelVideoZoomRamp. A rate of 1 will cause the magnification to double every second (or halve every second if zooming out), and similarly larger or smaller values will zoom faster or slower respectively. Only the absolute value of the rate is significant--sign is corrected for the direction of the target. Changes in rate will be smoothed by an internal acceleration limit.
+  ///
+  /// When depth data delivery is enabled, -rampToVideoZoomFactor:withRate: sets the videoZoomFactor to the nearest supportedVideoZoomFactor from -[AVCaptureDeviceFormat supportedVideoZoomFactorsForDepthDataDelivery] with a disruptive reconfiguration of the capture render pipeline.
+  ///
+  /// -rampToVideoZoomFactor:withRate: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  void rampToVideoZoomFactor(double factor, {required double withRate}) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.rampToVideoZoomFactor:withRate:',
+      iOS: (false, (7, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1516134(
+      _$$ref.pointer,
+      _sel_rampToVideoZoomFactor_withRate_,
+      factor,
+      withRate,
+    );
+  }
+
+  /// !
+  /// @property videoZoomFactor
+  /// @abstract
+  /// Controls zoom level of image outputs
+  ///
+  /// @discussion
+  /// Applies a centered crop for all image outputs, scaling as necessary to maintain output dimensions. Minimum value of 1.0 yields full field of view, increasing values will increase magnification, up to a maximum value specified in the activeFormat's videoMaxZoomFactor property. Modifying the zoom factor will cancel any active rampToVideoZoomFactor:withRate:, and snap directly to the assigned value. Assigning values outside the acceptable range will generate an NSRangeException. Clients can key value observe the value of this property. When depth data delivery is enabled, changing the zoom factor sets the videoZoomFactor to the nearest supportedVideoZoomFactor from -[AVCaptureDeviceFormat supportedVideoZoomFactorsForDepthDataDelivery] with a disruptive reconfiguration of the capture render pipeline.
+  ///
+  /// -setVideoZoomFactor: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  ///
+  /// @seealso -[AVCaptureDeviceFormat videoMaxZoomFactor], -[AVCaptureDeviceFormat videoZoomFactorUpscaleThreshold], -[AVCaptureDevice minAvailableVideoZoomFactor], -[AVCaptureDevice maxAvailableVideoZoomFactor],  -[AVCaptureDeviceFormat supportedVideoZoomFactorsForDepthDataDelivery], -[AVCaptureDeviceFormat videoMinZoomFactorForCenterStage] and -[AVCaptureDeviceFormat videoMaxZoomFactorForCenterStage]
+  set videoZoomFactor(double value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setVideoZoomFactor:',
+      iOS: (false, (7, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_hwm8nu(_$$ref.pointer, _sel_setVideoZoomFactor_, value);
+  }
+
+  /// !
+  /// @property videoZoomFactor
+  /// @abstract
+  /// Controls zoom level of image outputs
+  ///
+  /// @discussion
+  /// Applies a centered crop for all image outputs, scaling as necessary to maintain output dimensions. Minimum value of 1.0 yields full field of view, increasing values will increase magnification, up to a maximum value specified in the activeFormat's videoMaxZoomFactor property. Modifying the zoom factor will cancel any active rampToVideoZoomFactor:withRate:, and snap directly to the assigned value. Assigning values outside the acceptable range will generate an NSRangeException. Clients can key value observe the value of this property. When depth data delivery is enabled, changing the zoom factor sets the videoZoomFactor to the nearest supportedVideoZoomFactor from -[AVCaptureDeviceFormat supportedVideoZoomFactorsForDepthDataDelivery] with a disruptive reconfiguration of the capture render pipeline.
+  ///
+  /// -setVideoZoomFactor: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  ///
+  /// @seealso -[AVCaptureDeviceFormat videoMaxZoomFactor], -[AVCaptureDeviceFormat videoZoomFactorUpscaleThreshold], -[AVCaptureDevice minAvailableVideoZoomFactor], -[AVCaptureDevice maxAvailableVideoZoomFactor],  -[AVCaptureDeviceFormat supportedVideoZoomFactorsForDepthDataDelivery], -[AVCaptureDeviceFormat videoMinZoomFactorForCenterStage] and -[AVCaptureDeviceFormat videoMaxZoomFactorForCenterStage]
+  double get videoZoomFactor {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.videoZoomFactor',
+      iOS: (false, (7, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_1ukqyt8Fpret(_$$ref.pointer, _sel_videoZoomFactor)
+        : _objc_msgSend_1ukqyt8(_$$ref.pointer, _sel_videoZoomFactor);
+  }
+}
+
+/// AVCaptureDeviceVirtual
+extension AVCaptureDeviceVirtual on AVCaptureDevice {
+  /// !
+  /// @property activePrimaryConstituentDevice
+  /// @abstract
+  /// For virtual devices, this property indicates which constituent device is currently the primary constituent device. The primary constituent device may change when zoom, exposure, or focus changes.
+  ///
+  /// @discussion
+  /// This property returns nil for non-virtual devices. On virtual devices this property returns nil until the device is used in a running AVCaptureSession. This property is key-value observable.
+  AVCaptureDevice? get activePrimaryConstituentDevice {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.activePrimaryConstituentDevice',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_activePrimaryConstituentDevice,
+    );
+    return $ret.address == 0
+        ? null
+        : AVCaptureDevice.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @property activePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditions
+  /// @abstract
+  /// The active constituent device restricted  switching behavior.
+  ///
+  /// @discussion
+  /// For virtual devices with multiple constituent devices, this property returns the active restricted switching behavior conditions. This is equal to primaryConstituentDeviceRestrictedSwitchingBehaviorConditions except while recording using an AVCaptureMovieFileOutput configured with different restricted switching behavior conditions (see -[AVCaptureMovieFileOutput setPrimaryConstituentDeviceSwitchingBehaviorForRecording:restrictedSwitchingBehaviorConditions]). Devices that do not support constituent device switching return AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionNone. This property is key-value observable.
+  int get activePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditions {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.activePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditions',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    return _objc_msgSend_1iwjkhx(
+      _$$ref.pointer,
+      _sel_activePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditions,
+    );
+  }
+
+  /// !
+  /// @property activePrimaryConstituentDeviceSwitchingBehavior
+  /// @abstract
+  /// The active constituent device switching behavior.
+  ///
+  /// @discussion
+  /// For virtual devices with multiple constituent devices, this property returns the active switching behavior. This is equal to primaryConstituentDeviceSwitchingBehavior except while recording using an AVCaptureMovieFileOutput configured with a different switching behavior (see -[AVCaptureMovieFileOutput setPrimaryConstituentDeviceSwitchingBehavior:restrictedSwitchingBehaviorConditions]). Devices that do not support constituent device switching return AVCapturePrimaryConstituentDeviceSwitchingBehaviorUnsupported. This property is key-value observable.
+  AVCapturePrimaryConstituentDeviceSwitchingBehavior
+  get activePrimaryConstituentDeviceSwitchingBehavior {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.activePrimaryConstituentDeviceSwitchingBehavior',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    final $ret = _objc_msgSend_upnt70(
+      _$$ref.pointer,
+      _sel_activePrimaryConstituentDeviceSwitchingBehavior,
+    );
+    return AVCapturePrimaryConstituentDeviceSwitchingBehavior.fromValue($ret);
+  }
+
+  /// !
+  /// @property constituentDevices
+  /// @abstract
+  /// An array of constituent physical devices comprising a virtual device.
+  ///
+  /// @discussion
+  /// When called on a device for which virtualDevice == NO, an empty array is returned.
+  objc.NSArray get constituentDevices {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.constituentDevices',
+      iOS: (false, (13, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_constituentDevices);
+    return objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @property fallbackPrimaryConstituentDevices
+  /// @abstract
+  /// The constituent devices that may be used as a fallback device when a constituent device with a longer focal length becomes limited by its light sensitivity or minimum focus distance.
+  ///
+  /// @discussion
+  /// This may only be set to the supportedFallbackPrimaryConstituentDevices or a subset thereof. By default this is set to all supportedFallbackPrimaryConstituentDevices. This property will throw an NSInvalidArgumentException if the array includes any device not reported in supportedFallbackPrimaryConstituentDevices. This property is key-value observable.
+  objc.NSArray get fallbackPrimaryConstituentDevices {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.fallbackPrimaryConstituentDevices',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_fallbackPrimaryConstituentDevices,
+    );
+    return objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @property virtualDevice
+  /// @abstract
+  /// A property indicating whether the receiver is a virtual device consisting of constituent physical devices.
+  ///
+  /// @discussion
+  /// Two examples of virtual devices are:
+  /// The Dual Camera, which supports seamlessly switching between a wide and telephoto camera while zooming and generating depth data from the disparities between the different points of view of the physical cameras.
+  /// The TrueDepth Camera, which generates depth data from disparities between a YUV camera and an Infrared camera pointed in the same direction.
+  bool get isVirtualDevice {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isVirtualDevice',
+      iOS: (false, (13, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isVirtualDevice);
+  }
+
+  /// !
+  /// @property primaryConstituentDeviceRestrictedSwitchingBehaviorConditions
+  /// @abstract
+  /// The primaryConstituentDeviceRestrictedSwitchingBehaviorConditions as set by -[AVCaptureDevice setPrimaryConstituentDeviceSwitchingBehavior:restrictedSwitchingBehaviorConditions:].
+  ///
+  /// @discussion
+  /// By default, this propety is set to AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionNone. This property is key-value observable.
+  int get primaryConstituentDeviceRestrictedSwitchingBehaviorConditions {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.primaryConstituentDeviceRestrictedSwitchingBehaviorConditions',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    return _objc_msgSend_1iwjkhx(
+      _$$ref.pointer,
+      _sel_primaryConstituentDeviceRestrictedSwitchingBehaviorConditions,
+    );
+  }
+
+  /// !
+  /// @property primaryConstituentDeviceSwitchingBehavior
+  /// @abstract
+  /// The primaryConstituentDeviceSwitchingBehavior as set by -[AVCaptureDevice setPrimaryConstituentDeviceSwitchingBehavior:restrictedSwitchingBehaviorConditions:].
+  ///
+  /// @discussion
+  /// By default, this property is set to AVCapturePrimaryConstituentDeviceSwitchingBehaviorAuto for AVCaptureDevices that support it.  This property is key-value observable.
+  AVCapturePrimaryConstituentDeviceSwitchingBehavior
+  get primaryConstituentDeviceSwitchingBehavior {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.primaryConstituentDeviceSwitchingBehavior',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    final $ret = _objc_msgSend_upnt70(
+      _$$ref.pointer,
+      _sel_primaryConstituentDeviceSwitchingBehavior,
+    );
+    return AVCapturePrimaryConstituentDeviceSwitchingBehavior.fromValue($ret);
+  }
+
+  /// !
+  /// @property fallbackPrimaryConstituentDevices
+  /// @abstract
+  /// The constituent devices that may be used as a fallback device when a constituent device with a longer focal length becomes limited by its light sensitivity or minimum focus distance.
+  ///
+  /// @discussion
+  /// This may only be set to the supportedFallbackPrimaryConstituentDevices or a subset thereof. By default this is set to all supportedFallbackPrimaryConstituentDevices. This property will throw an NSInvalidArgumentException if the array includes any device not reported in supportedFallbackPrimaryConstituentDevices. This property is key-value observable.
+  set fallbackPrimaryConstituentDevices(objc.NSArray value) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = value.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setFallbackPrimaryConstituentDevices:',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setFallbackPrimaryConstituentDevices_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// !
+  /// @method setPrimaryConstituentDeviceSwitchingBehavior:restrictedSwitchingBehaviorConditions:
+  /// @abstract
+  /// The switching behavior and conditions, unless overwritten via -[AVCaptureMovieFileOutput setPrimaryConstituentDeviceSwitchingBehavior:restrictedSwitchingBehaviorConditions].
+  /// @param switchingBehavior
+  /// The desired switching behavior.
+  /// @param restrictedSwitchingBehaviorConditions
+  /// The desired conditions for restricting camera switching. This must be set to AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionNone whenever switchingBehavior is not equal to AVCapturePrimaryConstituentDeviceSwitchingBehaviorRestricted.
+  ///
+  /// @discussion
+  /// The switching behavior may be overridden on the AVCaptureMovieFileOutput while recording (see -[AVCaptureMovieFileOutput setPrimaryConstituentDeviceSwitchingBehavior:restrictedSwitchingBehaviorConditions]). This method throws an NSInvalidArgumentException if constituent device switching is not supported by the receiver or if restrictedSwitchingBehaviorConditions is not equal to AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionNone and switchingBehavior is not equal to AVCapturePrimaryConstituentDeviceSwitchingBehaviorRestricted.
+  void setPrimaryConstituentDeviceSwitchingBehavior(
+    AVCapturePrimaryConstituentDeviceSwitchingBehavior switchingBehavior, {
+    required int restrictedSwitchingBehaviorConditions,
+  }) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setPrimaryConstituentDeviceSwitchingBehavior:restrictedSwitchingBehaviorConditions:',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    _objc_msgSend_lq2eku(
+      _$$ref.pointer,
+      _sel_setPrimaryConstituentDeviceSwitchingBehavior_restrictedSwitchingBehaviorConditions_,
+      switchingBehavior.value,
+      restrictedSwitchingBehaviorConditions,
+    );
+  }
+
+  /// !
+  /// @property supportedFallbackPrimaryConstituentDevices
+  /// @abstract
+  /// The constituent devices that may be selected as a fallback for a longer focal length primary constituent device.
+  ///
+  /// @discussion
+  /// This property returns an empty array for non-virtual devices. This property never changes for a given virtual device.
+  objc.NSArray get supportedFallbackPrimaryConstituentDevices {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.supportedFallbackPrimaryConstituentDevices',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_supportedFallbackPrimaryConstituentDevices,
+    );
+    return objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// !
+  /// @property virtualDeviceSwitchOverVideoZoomFactors
+  /// @abstract
+  /// An array of video zoom factors at or above which a virtual device (such as the Dual Camera) may switch to its next constituent device.
+  ///
+  /// @discussion
+  /// This array contains zoom factors at which one of the constituent device's field of view matches the next constituent device's full field of view. The number of switch over video zoom factors is always one less than the count of the constituentDevices property, and the factors progress in the same order as the devices listed in that property. On non-virtual devices this property returns an empty array.
+  objc.NSArray get virtualDeviceSwitchOverVideoZoomFactors {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.virtualDeviceSwitchOverVideoZoomFactors',
+      iOS: (false, (13, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_virtualDeviceSwitchOverVideoZoomFactors,
+    );
+    return objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+/// AVCaptureDeviceWhiteBalance
+extension AVCaptureDeviceWhiteBalance on AVCaptureDevice {
+  /// !
+  /// @method chromaticityValuesForDeviceWhiteBalanceGains:
+  /// @abstract
+  /// Converts device-specific white balance RGB gain values to device-independent chromaticity values.
+  ///
+  /// @param whiteBalanceGains
+  /// White balance gain values, as described in the documentation for the deviceWhiteBalanceGains property. A value of AVCaptureWhiteBalanceGainsCurrent may not be used in this function.
+  /// @result
+  /// A fully populated AVCaptureWhiteBalanceChromaticityValues structure containing device-independent values.
+  ///
+  /// @discussion
+  /// This method may be called on the receiver to convert device-specific white balance RGB gain values to device-independent chromaticity (little x, little y) values. For each channel in the whiteBalanceGains struct, only values between 1.0 and -maxWhiteBalanceGain are supported. This method throws an NSRangeException if any of the whiteBalanceGains are set to unsupported values.
+  AVCaptureWhiteBalanceChromaticityValues
+  chromaticityValuesForDeviceWhiteBalanceGains(
+    AVCaptureWhiteBalanceGains whiteBalanceGains,
+  ) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.chromaticityValuesForDeviceWhiteBalanceGains:',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_1w1q6xh(
+      _$$ref.pointer,
+      _sel_chromaticityValuesForDeviceWhiteBalanceGains_,
+      whiteBalanceGains,
+    );
+  }
+
+  /// !
+  /// @property deviceWhiteBalanceGains
+  /// @abstract
+  /// Indicates the current device-specific RGB white balance gain values in use.
+  ///
+  /// @discussion
+  /// This property specifies the current red, green, and blue gain values used for white balance. The values can be used to adjust color casts for a given scene. For each channel, only values between 1.0 and -maxWhiteBalanceGain are supported. This property is key-value observable. It can be read at any time, regardless of white balance mode, but can only be set via setWhiteBalanceModeLockedWithDeviceWhiteBalanceGains:completionHandler:.
+  AVCaptureWhiteBalanceGains get deviceWhiteBalanceGains {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.deviceWhiteBalanceGains',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_cdz571(_$$ref.pointer, _sel_deviceWhiteBalanceGains);
+  }
+
+  /// !
+  /// @method deviceWhiteBalanceGainsForChromaticityValues:
+  /// @abstract
+  /// Converts device-independent chromaticity values to device-specific white balance RGB gain values.
+  ///
+  /// @param chromaticityValues
+  /// Little x, little y chromaticity values as described in the documentation for AVCaptureWhiteBalanceChromaticityValues.
+  /// @result
+  /// A fully populated AVCaptureWhiteBalanceGains structure containing device-specific RGB gain values.
+  ///
+  /// @discussion
+  /// This method may be called on the receiver to convert device-independent chromaticity values to device-specific RGB white balance gain values. This method throws an NSRangeException if any of the chromaticityValues are set outside the range [0,1]. Note that some x,y combinations yield out-of-range device RGB values that will cause an exception to be thrown if passed directly to -setWhiteBalanceModeLockedWithDeviceWhiteBalanceGains:completionHandler:. Be sure to check that red, green, and blue gain values are within the range of [1.0 - maxWhiteBalanceGain].
+  AVCaptureWhiteBalanceGains deviceWhiteBalanceGainsForChromaticityValues(
+    AVCaptureWhiteBalanceChromaticityValues chromaticityValues,
+  ) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.deviceWhiteBalanceGainsForChromaticityValues:',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_g1erml(
+      _$$ref.pointer,
+      _sel_deviceWhiteBalanceGainsForChromaticityValues_,
+      chromaticityValues,
+    );
+  }
+
+  /// !
+  /// @method deviceWhiteBalanceGainsForTemperatureAndTintValues:
+  /// @abstract
+  /// Converts device-independent temperature and tint values to device-specific white balance RGB gain values.
+  ///
+  /// @param tempAndTintValues
+  /// Temperature and tint values as described in the documentation for AVCaptureWhiteBalanceTemperatureAndTintValues.
+  /// @result
+  /// A fully populated AVCaptureWhiteBalanceGains structure containing device-specific RGB gain values.
+  ///
+  /// @discussion
+  /// This method may be called on the receiver to convert device-independent temperature and tint values to device-specific RGB white balance gain values. You may pass any temperature and tint values and corresponding white balance gains will be produced. Note though that some temperature and tint combinations yield out-of-range device RGB values that will cause an exception to be thrown if passed directly to -setWhiteBalanceModeLockedWithDeviceWhiteBalanceGains:completionHandler:. Be sure to check that red, green, and blue gain values are within the range of [1.0 - maxWhiteBalanceGain].
+  AVCaptureWhiteBalanceGains deviceWhiteBalanceGainsForTemperatureAndTintValues(
+    AVCaptureWhiteBalanceTemperatureAndTintValues tempAndTintValues,
+  ) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.deviceWhiteBalanceGainsForTemperatureAndTintValues:',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_ybhqs5(
+      _$$ref.pointer,
+      _sel_deviceWhiteBalanceGainsForTemperatureAndTintValues_,
+      tempAndTintValues,
+    );
+  }
+
+  /// !
+  /// @property grayWorldDeviceWhiteBalanceGains
+  /// @abstract
+  /// Indicates the current device-specific Gray World RGB white balance gain values in use.
+  ///
+  /// @discussion
+  /// This property specifies the current red, green, and blue gain values derived from the current scene to deliver a neutral (or "Gray World") white point for white balance. Gray World values assume a neutral subject (e.g. a gray card) has been placed in the middle of the subject area and fills the center 50% of the frame. Clients can read these values and apply them to the device using setWhiteBalanceModeLockedWithDeviceWhiteBalanceGains:completionHandler:. For each channel, only values between 1.0 and -maxWhiteBalanceGain are supported. This property is key-value observable. It can be read at any time, regardless of white balance mode.
+  AVCaptureWhiteBalanceGains get grayWorldDeviceWhiteBalanceGains {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.grayWorldDeviceWhiteBalanceGains',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_cdz571(
+      _$$ref.pointer,
+      _sel_grayWorldDeviceWhiteBalanceGains,
+    );
+  }
+
+  /// !
+  /// @property adjustingWhiteBalance
+  /// @abstract
+  /// Indicates whether the receiver is currently adjusting camera white balance.
+  ///
+  /// @discussion
+  /// The value of this property is a BOOL indicating whether the receiver's camera white balance is being automatically adjusted because its white balance mode is AVCaptureWhiteBalanceModeAutoWhiteBalance or AVCaptureWhiteBalanceModeContinuousAutoWhiteBalance. Clients can observe the value of this property to determine whether the camera white balance is stable or is being automatically adjusted.
+  bool get isAdjustingWhiteBalance {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isAdjustingWhiteBalance',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isAdjustingWhiteBalance);
+  }
+
+  /// !
+  /// @property lockingWhiteBalanceWithCustomDeviceGainsSupported
+  /// @abstract
+  /// Indicates whether the receiver supports white balance gains other than AVCaptureWhiteBalanceGainsCurrent.
+  ///
+  /// @discussion
+  /// If lockingWhiteBalanceWithCustomDeviceGainsSupported returns NO, setWhiteBalanceModeLockedWithDeviceWhiteBalanceGains: may only be called with AVCaptureWhiteBalanceGainsCurrent. Passing any other white balance gains will result in an exception.
+  bool get isLockingWhiteBalanceWithCustomDeviceGainsSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isLockingWhiteBalanceWithCustomDeviceGainsSupported',
+      iOS: (false, (10, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isLockingWhiteBalanceWithCustomDeviceGainsSupported,
+    );
+  }
+
+  /// !
+  /// @method isWhiteBalanceModeSupported:
+  /// @abstract
+  /// Returns whether the receiver supports the given white balance mode.
+  ///
+  /// @param whiteBalanceMode
+  /// An AVCaptureWhiteBalanceMode to be checked.
+  /// @result
+  /// YES if the receiver supports the given white balance mode, NO otherwise.
+  ///
+  /// @discussion
+  /// The receiver's whiteBalanceMode property can only be set to a certain mode if this method returns YES for that mode.
+  bool isWhiteBalanceModeSupported(AVCaptureWhiteBalanceMode whiteBalanceMode) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isWhiteBalanceModeSupported:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_7sd6p0(
+      _$$ref.pointer,
+      _sel_isWhiteBalanceModeSupported_,
+      whiteBalanceMode.value,
+    );
+  }
+
+  /// !
+  /// @property maxWhiteBalanceGain
+  /// @abstract
+  /// Indicates the maximum supported value to which a channel in the AVCaptureWhiteBalanceGains may be set.
+  ///
+  /// @discussion
+  /// This property does not change for the life of the receiver.
+  double get maxWhiteBalanceGain {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.maxWhiteBalanceGain',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_2cgrxlFpret(_$$ref.pointer, _sel_maxWhiteBalanceGain)
+        : _objc_msgSend_2cgrxl(_$$ref.pointer, _sel_maxWhiteBalanceGain);
+  }
+
+  /// !
+  /// @property whiteBalanceMode
+  /// @abstract
+  /// Indicates current white balance mode of the receiver, if it has adjustable white balance.
+  ///
+  /// @discussion
+  /// The value of this property is an AVCaptureWhiteBalanceMode that determines the receiver's white balance mode, if it has adjustable white balance. -setWhiteBalanceMode: throws an NSInvalidArgumentException if set to an unsupported value (see -isWhiteBalanceModeSupported:). -setWhiteBalanceMode: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's whiteBalanceMode by key value observing this property.
+  set whiteBalanceMode(AVCaptureWhiteBalanceMode value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setWhiteBalanceMode:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    _objc_msgSend_1nrp266(
+      _$$ref.pointer,
+      _sel_setWhiteBalanceMode_,
+      value.value,
+    );
+  }
+
+  /// !
+  /// @method setWhiteBalanceModeLockedWithDeviceWhiteBalanceGains:completionHandler:
+  /// @abstract
+  /// Sets white balance to locked mode with explicit deviceWhiteBalanceGains values.
+  ///
+  /// @param whiteBalanceGains
+  /// The white balance gain values, as described in the documentation for the deviceWhiteBalanceGains property. A value of AVCaptureWhiteBalanceGainsCurrent can be used to indicate that the caller does not wish to specify a value for deviceWhiteBalanceGains.
+  /// @param handler
+  /// A block to be called when white balance gains have been set to the values specified and whiteBalanceMode is set to AVCaptureWhiteBalanceModeLocked. If setWhiteBalanceModeLockedWithDeviceWhiteBalanceGains:completionHandler: is called multiple times, the completion handlers will be called in FIFO order. The block receives a timestamp which matches that of the first buffer to which all settings have been applied. Note that the timestamp is synchronized to the device clock, and thus must be converted to the `AVCaptureSession/synchronizationClock` prior to comparison with the timestamps of buffers delivered via an AVCaptureVideoDataOutput. This parameter may be nil if synchronization is not required.
+  ///
+  /// @discussion
+  /// Gain values are normalized to the minimum channel value to avoid brightness changes (e.g. R:2 G:2 B:4 will be normalized to R:1 G:1 B:2). For each channel in the whiteBalanceGains struct, only values between 1.0 and maxWhiteBalanceGain after nomalization are supported.  This method throws an NSRangeException if any of the whiteBalanceGains are set to an unsupported level. This method throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  void setWhiteBalanceModeLockedWithDeviceWhiteBalanceGains(
+    AVCaptureWhiteBalanceGains whiteBalanceGains, {
+    objc.ObjCBlock<ffi.Void Function(CMTime)>? completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = completionHandler?.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setWhiteBalanceModeLockedWithDeviceWhiteBalanceGains:completionHandler:',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_17uur7y(
+      _$$ref.pointer,
+      _sel_setWhiteBalanceModeLockedWithDeviceWhiteBalanceGains_completionHandler_,
+      whiteBalanceGains,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// Sets white balance to locked mode with explicit temperature and tint values.
+  ///
+  /// - Parameter whiteBalanceTemperatureAndTintValues: The white balance temperature and tint values, as computed from ``temperatureAndTintValuesForDeviceWhiteBalanceGains:`` method, ``AVCaptureWhiteBalanceTemperatureAndTintValues`` presets or manual input.
+  ///
+  /// - Parameter handler: A block to be called when white balance values have been set to the values specified and ``whiteBalanceMode`` is set to ``AVCaptureWhiteBalanceModeLocked``. If ``setWhiteBalanceModeLockedWithDeviceWhiteBalanceTemperatureAndTintValues:completionHandler:`` is called multiple times, the completion handlers are called in FIFO order. The block receives a timestamp which matches that of the first buffer to which all settings have been applied. Note that the timestamp is synchronized to the device clock, and thus must be converted to the ``AVCaptureSession/synchronizationClock`` prior to comparison with the timestamps of buffers delivered via an ``AVCaptureVideoDataOutput``. This parameter may be `nil` if synchronization is not required.
+  ///
+  /// This method takes a ``AVCaptureWhiteBalanceTemperatureAndTintValues`` struct and applies the appropriate ``AVCaptureWhiteBalanceGains``. This method throws an `NSRangeException` if any of the values are set to an unsupported level. This method throws an `NSGenericException` if called without first obtaining exclusive access to the device using ``AVCaptureDevice/lockForConfiguration:``.
+  void setWhiteBalanceModeLockedWithDeviceWhiteBalanceTemperatureAndTintValues(
+    AVCaptureWhiteBalanceTemperatureAndTintValues
+    whiteBalanceTemperatureAndTintValues, {
+    objc.ObjCBlock<ffi.Void Function(CMTime)>? completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = completionHandler?.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setWhiteBalanceModeLockedWithDeviceWhiteBalanceTemperatureAndTintValues:completionHandler:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1093c04(
+      _$$ref.pointer,
+      _sel_setWhiteBalanceModeLockedWithDeviceWhiteBalanceTemperatureAndTintValues_completionHandler_,
+      whiteBalanceTemperatureAndTintValues,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// !
+  /// @method temperatureAndTintValuesForDeviceWhiteBalanceGains:
+  /// @abstract
+  /// Converts device-specific white balance RGB gain values to device-independent temperature and tint values.
+  ///
+  /// @param whiteBalanceGains
+  /// White balance gain values, as described in the documentation for the deviceWhiteBalanceGains property. A value of AVCaptureWhiteBalanceGainsCurrent may not be used in this function.
+  /// @result
+  /// A fully populated AVCaptureWhiteBalanceTemperatureAndTintValues structure containing device-independent values.
+  ///
+  /// @discussion
+  /// This method may be called on the receiver to convert device-specific white balance RGB gain values to device-independent temperature (in kelvin) and tint values. For each channel in the whiteBalanceGains struct, only values between 1.0 and -maxWhiteBalanceGain are supported. This method throws an NSRangeException if any of the whiteBalanceGains are set to unsupported values.
+  AVCaptureWhiteBalanceTemperatureAndTintValues
+  temperatureAndTintValuesForDeviceWhiteBalanceGains(
+    AVCaptureWhiteBalanceGains whiteBalanceGains,
+  ) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.temperatureAndTintValuesForDeviceWhiteBalanceGains:',
+      iOS: (false, (8, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_a0hhtp(
+      _$$ref.pointer,
+      _sel_temperatureAndTintValuesForDeviceWhiteBalanceGains_,
+      whiteBalanceGains,
+    );
+  }
+
+  /// !
+  /// @property whiteBalanceMode
+  /// @abstract
+  /// Indicates current white balance mode of the receiver, if it has adjustable white balance.
+  ///
+  /// @discussion
+  /// The value of this property is an AVCaptureWhiteBalanceMode that determines the receiver's white balance mode, if it has adjustable white balance. -setWhiteBalanceMode: throws an NSInvalidArgumentException if set to an unsupported value (see -isWhiteBalanceModeSupported:). -setWhiteBalanceMode: throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. Clients can observe automatic changes to the receiver's whiteBalanceMode by key value observing this property.
+  AVCaptureWhiteBalanceMode get whiteBalanceMode {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.whiteBalanceMode',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $ret = _objc_msgSend_5irqsc(_$$ref.pointer, _sel_whiteBalanceMode);
+    return AVCaptureWhiteBalanceMode.fromValue($ret);
+  }
+}
+
+/// !
+/// @enum AVCaptureExposureMode
+/// @abstract
+/// Constants indicating the mode of the exposure on the receiver's device, if it has adjustable exposure.
+///
+/// @constant AVCaptureExposureModeLocked
+/// Indicates that the exposure should be locked at its current value.
+/// @constant AVCaptureExposureModeAutoExpose
+/// Indicates that the device should automatically adjust exposure once and then change the exposure mode to AVCaptureExposureModeLocked.
+/// @constant AVCaptureExposureModeContinuousAutoExposure
+/// Indicates that the device should automatically adjust exposure when needed.
+/// @constant AVCaptureExposureModeCustom
+/// Indicates that the device should only adjust exposure according to user provided ISO, exposureDuration values.
+enum AVCaptureExposureMode {
+  AVCaptureExposureModeLocked(0),
+  AVCaptureExposureModeAutoExpose(1),
+  AVCaptureExposureModeContinuousAutoExposure(2),
+  AVCaptureExposureModeCustom(3);
+
+  final int value;
+  const AVCaptureExposureMode(this.value);
+
+  static AVCaptureExposureMode fromValue(int value) => switch (value) {
+    0 => AVCaptureExposureModeLocked,
+    1 => AVCaptureExposureModeAutoExpose,
+    2 => AVCaptureExposureModeContinuousAutoExposure,
+    3 => AVCaptureExposureModeCustom,
+    _ => throw ArgumentError('Unknown value for AVCaptureExposureMode: $value'),
+  };
+}
+
+/// !
+/// @enum AVCaptureFlashMode
+/// @abstract
+/// Constants indicating the mode of the flash on the receiver's device, if it has one.
+///
+/// @constant AVCaptureFlashModeOff
+/// Indicates that the flash should always be off.
+/// @constant AVCaptureFlashModeOn
+/// Indicates that the flash should always be on.
+/// @constant AVCaptureFlashModeAuto
+/// Indicates that the flash should be used automatically depending on ambient light conditions.
+enum AVCaptureFlashMode {
+  AVCaptureFlashModeOff(0),
+  AVCaptureFlashModeOn(1),
+  AVCaptureFlashModeAuto(2);
+
+  final int value;
+  const AVCaptureFlashMode(this.value);
+
+  static AVCaptureFlashMode fromValue(int value) => switch (value) {
+    0 => AVCaptureFlashModeOff,
+    1 => AVCaptureFlashModeOn,
+    2 => AVCaptureFlashModeAuto,
+    _ => throw ArgumentError('Unknown value for AVCaptureFlashMode: $value'),
+  };
+}
+
+/// !
+/// @enum AVCaptureFocusMode
+/// @abstract
+/// Constants indicating the mode of the focus on the receiver's device, if it has one.
+///
+/// @constant AVCaptureFocusModeLocked
+/// Indicates that the focus should be locked at the lens' current position.
+/// @constant AVCaptureFocusModeAutoFocus
+/// Indicates that the device should autofocus once and then change the focus mode to AVCaptureFocusModeLocked.
+/// @constant AVCaptureFocusModeContinuousAutoFocus
+/// Indicates that the device should automatically focus when needed.
+enum AVCaptureFocusMode {
+  AVCaptureFocusModeLocked(0),
+  AVCaptureFocusModeAutoFocus(1),
+  AVCaptureFocusModeContinuousAutoFocus(2);
+
+  final int value;
+  const AVCaptureFocusMode(this.value);
+
+  static AVCaptureFocusMode fromValue(int value) => switch (value) {
+    0 => AVCaptureFocusModeLocked,
+    1 => AVCaptureFocusModeAutoFocus,
+    2 => AVCaptureFocusModeContinuousAutoFocus,
+    _ => throw ArgumentError('Unknown value for AVCaptureFocusMode: $value'),
+  };
+}
+
+/// !
+/// @enum AVCaptureMicrophoneMode
+/// @abstract
+/// Constants describing microphone filtering modes.
+///
+/// @constant AVCaptureMicrophoneModeStandard
+/// Indicates that microphone audio is being processed with standard voice DSP.
+/// @constant AVCaptureMicrophoneModeWideSpectrum
+/// Indicates that microphone audio processing is minimized to capture all sounds in the room.
+/// @constant AVCaptureMicrophoneModeVoiceIsolation
+/// Indicates that microphone audio is being processed to isolate the voice and attenuate other signals.
+enum AVCaptureMicrophoneMode {
+  AVCaptureMicrophoneModeStandard(0),
+  AVCaptureMicrophoneModeWideSpectrum(1),
+  AVCaptureMicrophoneModeVoiceIsolation(2);
+
+  final int value;
+  const AVCaptureMicrophoneMode(this.value);
+
+  static AVCaptureMicrophoneMode fromValue(int value) => switch (value) {
+    0 => AVCaptureMicrophoneModeStandard,
+    1 => AVCaptureMicrophoneModeWideSpectrum,
+    2 => AVCaptureMicrophoneModeVoiceIsolation,
+    _ => throw ArgumentError(
+      'Unknown value for AVCaptureMicrophoneMode: $value',
+    ),
+  };
+}
+
+/// AVCaptureMicrophoneMode
+extension AVCaptureMicrophoneMode$1 on AVCaptureDevice {
+  /// !
+  /// @property activeMicrophoneMode
+  /// @abstract
+  /// Indicates the currently active microphone mode.
+  ///
+  /// @discussion
+  /// This readonly property returns the currently active microphone mode, which may differ from the preferredMicrophoneMode if the application's active audio route does not support the preferred microphone mode. This property is key-value observable.
+  static AVCaptureMicrophoneMode getActiveMicrophoneMode() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.activeMicrophoneMode',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    final $ret = _objc_msgSend_17z94oz(
+      _class_AVCaptureDevice,
+      _sel_activeMicrophoneMode,
+    );
+    return AVCaptureMicrophoneMode.fromValue($ret);
+  }
+
+  /// !
+  /// @property preferredMicrophoneMode
+  /// @abstract
+  /// Indicates the microphone mode that has been selected by the user in Control Center.
+  ///
+  /// @discussion
+  /// This readonly property returns the microphone mode selected by the user in Control Center. It is key-value observable.
+  static AVCaptureMicrophoneMode getPreferredMicrophoneMode() {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.preferredMicrophoneMode',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    final $ret = _objc_msgSend_17z94oz(
+      _class_AVCaptureDevice,
+      _sel_preferredMicrophoneMode,
+    );
+    return AVCaptureMicrophoneMode.fromValue($ret);
+  }
+}
+
+/// !
+/// @enum AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditions
+/// @abstract
+/// These constants can be used and combined to control the conditions that allow fallback camera selection when the primaryConstituentDeviceSelectionBehavior is set to AVCapturePrimaryConstituentDeviceSwitchingBehaviorRestricted. Note that camera switching necessary to satisfy the requested zoom factor is still allowed.
+///
+/// @constant AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionNone
+/// Disallow fallback switching.
+/// @constant AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionVideoZoomChanged
+/// Restrict fallback camera switching to when the video zoom factor changes, either through AVCaptureDevice.videoZoomFactor or -[AVCaptureDevice rampToVideoZoomFactor:withRate:]. Note that any change in video zoom factor will allow a switch to a fallback camera, not just changes across switch-over zoom factors.
+/// @constant AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionFocusModeChanged
+/// Restrict fallback camera switches to when AVCaptureDevice.focusMode is set.
+/// @constant AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionExposureModeChanged
+/// Restrict fallback camera switches to when AVCaptureDevice.exposureMode is set.
+///
+/// @discussion
+/// Whenever triggered by one or more of the enabled conditions, the fallback camera switching waits for exposure and focus to stabilize before deciding which camera to use as the primary constituent device.
+///
+/// Whenever AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionVideoZoomChanged is not included in the restricted switching behavior conditions, AVCapturePrimaryConstituentDeviceSwitchingBehaviorRestricted still allows camera selection when a change in video zoom factor makes a camera eligible or ineligible to be selected as the activePrimaryConstituentDevice. When the video zoom factor decreases to below the switch-over zoom factor of the activePrimaryConstituentDevice, a different camera will be selected to satisfy the requested zoom factor. When the video zoom factor increases and crosses a camera's switch-over zoom factor, this camera becomes eligible to be selected as the activePrimaryConstituentDevice. If exposure and focus allow, this camera then becomes the new activePrimaryConstituentDevice. Similar to the AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionVideoZoomChanged this also waits for exposure and focus to stabilize. Otherwise the activePrimaryConstituentDevice remains unchanged.
+sealed class AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditions {
+  static const AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionNone =
+      0;
+  static const AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionVideoZoomChanged =
+      1;
+  static const AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionFocusModeChanged =
+      2;
+  static const AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditionExposureModeChanged =
+      4;
+}
+
+/// !
+/// @enum AVCapturePrimaryConstituentDeviceSwitchingBehavior
+/// @abstract
+/// These constants can be used to control when the virtual device is allowed to switch the active primary constituent device.
+///
+/// @constant AVCapturePrimaryConstituentDeviceSwitchingBehaviorUnsupported
+/// Indicates that the device does not support constituent device switching. This is reported for cameras that do not have more than one constituent device.
+/// @constant AVCapturePrimaryConstituentDeviceSwitchingBehaviorAuto
+/// Automatically select the best camera for the current scene. In this mode there are no restrictions on when a camera switch can occur.
+/// @constant AVCapturePrimaryConstituentDeviceSwitchingBehaviorRestricted
+/// Restrict fallback camera selection to certain conditions (see AVCapturePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditions). Camera switches necessary to satisfy the requested video zoom factor are still allowed without restriction.
+/// @constant AVCapturePrimaryConstituentDeviceSwitchingBehaviorLocked
+/// Lock camera switching to the active primary constituent device. Note that this restricts the minAvailableVideoZoomFactor to the switch-over zoom factor of the activePrimaryConstituentDevice (as reported in AVCaptureDevice.virtualDeviceSwitchOverVideoZoomFactors).
+///
+/// @discussion
+/// Virtual devices with multiple constituent video devices (such as the Dual Camera, Dual Wide Camera, or Triple Camera), consist of cameras that each have different properties such as focal length, maximum light sensitivity, and minimum focus distance. One of the constituent video devices is selected as the primary constituent device. For an AVCaptureSession, the primary constituent device produces for all outputs. For an AVCaptureMultiCamSession, the primary constituent device produces for all outputs connected to the virtual device's native AVCaptureDeviceInputPort (where its sourceDeviceType is equal to the virtual device's deviceType).
+///
+/// When the requested zoom factor can be achieved by multiple constituent cameras (see -virtualDeviceSwitchOverVideoZoomFactors), the virtual device chooses the best camera for the scene. The primary condition for this is the focal length; the camera with the longest focal length requires the least amount of digital upscaling and therefore normally provides the highest image quality. Secondary conditions are focus and exposure; when the scene requires focus or exposure to go beyond the limits of the active primary constituent device, a camera with a shorter focal length may be able to deliver a better quality image. Such a device is called a fallback primary constituent device. For example, a telephoto camera with a minimum focus distance of 40cm is not able to deliver a sharp image when the subject in the scene is closer than 40cm. For such a scene, the virtual device will switch to the wide-angle camera which typically has a smaller minimum focus distance and is able to achieve accurate focus on the subject. In this case the wide-angle camera is the fallback primary constitute device.
+enum AVCapturePrimaryConstituentDeviceSwitchingBehavior {
+  AVCapturePrimaryConstituentDeviceSwitchingBehaviorUnsupported(0),
+  AVCapturePrimaryConstituentDeviceSwitchingBehaviorAuto(1),
+  AVCapturePrimaryConstituentDeviceSwitchingBehaviorRestricted(2),
+  AVCapturePrimaryConstituentDeviceSwitchingBehaviorLocked(3);
+
+  final int value;
+  const AVCapturePrimaryConstituentDeviceSwitchingBehavior(this.value);
+
+  static AVCapturePrimaryConstituentDeviceSwitchingBehavior fromValue(
+    int value,
+  ) => switch (value) {
+    0 => AVCapturePrimaryConstituentDeviceSwitchingBehaviorUnsupported,
+    1 => AVCapturePrimaryConstituentDeviceSwitchingBehaviorAuto,
+    2 => AVCapturePrimaryConstituentDeviceSwitchingBehaviorRestricted,
+    3 => AVCapturePrimaryConstituentDeviceSwitchingBehaviorLocked,
+    _ => throw ArgumentError(
+      'Unknown value for AVCapturePrimaryConstituentDeviceSwitchingBehavior: $value',
+    ),
+  };
+}
+
+/// WARNING: AVCaptureSmartFramingMonitor is a stub. To generate bindings for this class, include
+/// AVCaptureSmartFramingMonitor in your config's objc-interfaces list.
+///
+/// An object associated with a capture device that monitors the scene and suggests an optimal framing.
+///
+/// A smart framing monitor observes its associated device for objects of interest entering and exiting the camera's field of view and recommends an optimal framing for good photographic composition. This framing recommendation consists of an aspect ratio and zoom factor. You may respond to the device's framing recommendation by calling ``AVCaptureDevice/setDynamicAspectRatio:completionHandler:`` and setting ``AVCaptureDevice/videoZoomFactor`` on the associated device in whatever order best matches your animation between old and new framings.
+extension type AVCaptureSmartFramingMonitor._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject {
+  /// Constructs a [AVCaptureSmartFramingMonitor] that points to the same underlying object as [other].
+  AVCaptureSmartFramingMonitor.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal(
+      'AVCaptureSmartFramingMonitor',
+      iOS: (false, (26, 0, 0)),
+      macOS: (true, null),
+    );
+  }
+
+  /// Constructs a [AVCaptureSmartFramingMonitor] that wraps the given raw object pointer.
+  AVCaptureSmartFramingMonitor.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal(
+      'AVCaptureSmartFramingMonitor',
+      iOS: (false, (26, 0, 0)),
+      macOS: (true, null),
+    );
+  }
+}
+
+/// WARNING: AVCaptureSystemPressureState is a stub. To generate bindings for this class, include
+/// AVCaptureSystemPressureState in your config's objc-interfaces list.
+///
+/// AVCaptureSystemPressureState
+extension type AVCaptureSystemPressureState._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [AVCaptureSystemPressureState] that points to the same underlying object as [other].
+  AVCaptureSystemPressureState.as(objc.ObjCObject other) : object$ = other {}
+
+  /// Constructs a [AVCaptureSystemPressureState] that wraps the given raw object pointer.
+  AVCaptureSystemPressureState.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
+}
+
+/// !
+/// @enum AVCaptureSystemUserInterface
+/// @abstract
+/// Constants describing the system user interfaces available to +showSystemUserInterface:.
+///
+/// @constant AVCaptureSystemUserInterfaceVideoEffects
+/// Indicates the system UI for enabling / disabling video effects.
+/// @constant AVCaptureSystemUserInterfaceMicrophoneModes
+/// Indicates the system UI for selecting microphone modes.
+enum AVCaptureSystemUserInterface {
+  AVCaptureSystemUserInterfaceVideoEffects(1),
+  AVCaptureSystemUserInterfaceMicrophoneModes(2);
+
+  final int value;
+  const AVCaptureSystemUserInterface(this.value);
+
+  static AVCaptureSystemUserInterface fromValue(int value) => switch (value) {
+    1 => AVCaptureSystemUserInterfaceVideoEffects,
+    2 => AVCaptureSystemUserInterfaceMicrophoneModes,
+    _ => throw ArgumentError(
+      'Unknown value for AVCaptureSystemUserInterface: $value',
+    ),
+  };
+}
+
+/// AVCaptureSystemUserInterface
+extension AVCaptureSystemUserInterface$1 on AVCaptureDevice {
+  /// !
+  /// @method showSystemUserInterface:
+  /// @abstract
+  /// Displays the system's user interface for video effects or microphone modes.
+  ///
+  /// @param systemUserInterface
+  /// The system UI to show.
+  ///
+  /// @discussion
+  /// This method allows the calling application to prompt the user to make changes to Video Effects (such as Center Stage or the Portrait Effect) or Microphone Modes. It brings up the system user interface and deep links to the appropriate module. This method is non-blocking. After presenting the desired system user interface, control returns immediately to the application.
+  static void showSystemUserInterface(
+    AVCaptureSystemUserInterface systemUserInterface,
+  ) {
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.showSystemUserInterface:',
+      iOS: (false, (15, 0, 0)),
+      macOS: (false, (12, 0, 0)),
+    );
+    _objc_msgSend_i150g1(
+      _class_AVCaptureDevice,
+      _sel_showSystemUserInterface_,
+      systemUserInterface.value,
+    );
+  }
+}
+
+/// !
+/// @enum AVCaptureTorchMode
+/// @abstract
+/// Constants indicating the mode of the torch on the receiver's device, if it has one.
+///
+/// @constant AVCaptureTorchModeOff
+/// Indicates that the torch should always be off.
+/// @constant AVCaptureTorchModeOn
+/// Indicates that the torch should always be on.
+/// @constant AVCaptureTorchModeAuto
+/// Indicates that the torch should be used automatically depending on ambient light conditions.
+enum AVCaptureTorchMode {
+  AVCaptureTorchModeOff(0),
+  AVCaptureTorchModeOn(1),
+  AVCaptureTorchModeAuto(2);
+
+  final int value;
+  const AVCaptureTorchMode(this.value);
+
+  static AVCaptureTorchMode fromValue(int value) => switch (value) {
+    0 => AVCaptureTorchModeOff,
+    1 => AVCaptureTorchModeOn,
+    2 => AVCaptureTorchModeAuto,
+    _ => throw ArgumentError('Unknown value for AVCaptureTorchMode: $value'),
+  };
+}
+
+/// !
+/// @typedef AVCaptureWhiteBalanceChromaticityValues
+/// @abstract
+/// Structure containing CIE 1931 xy chromaticity values.
+final class AVCaptureWhiteBalanceChromaticityValues extends ffi.Struct {
+  @ffi.Float()
+  external double x;
+
+  @ffi.Float()
+  external double y;
+
+  static ffi.Pointer<AVCaptureWhiteBalanceChromaticityValues> $allocate(
+    ffi.Allocator $allocator, {
+    required double x,
+    required double y,
+  }) => $allocator<AVCaptureWhiteBalanceChromaticityValues>()
+    ..ref.x = x
+    ..ref.y = y;
+}
+
+/// !
+/// @typedef AVCaptureWhiteBalanceGains
+/// @abstract
+/// Structure containing RGB white balance gain values.
+final class AVCaptureWhiteBalanceGains extends ffi.Struct {
+  @ffi.Float()
+  external double redGain;
+
+  @ffi.Float()
+  external double greenGain;
+
+  @ffi.Float()
+  external double blueGain;
+
+  static ffi.Pointer<AVCaptureWhiteBalanceGains> $allocate(
+    ffi.Allocator $allocator, {
+    required double redGain,
+    required double greenGain,
+    required double blueGain,
+  }) => $allocator<AVCaptureWhiteBalanceGains>()
+    ..ref.redGain = redGain
+    ..ref.greenGain = greenGain
+    ..ref.blueGain = blueGain;
+}
+
+/// !
+/// @enum AVCaptureWhiteBalanceMode
+/// @abstract
+/// Constants indicating the mode of the white balance on the receiver's device, if it has adjustable white balance.
+///
+/// @constant AVCaptureWhiteBalanceModeLocked
+/// Indicates that the white balance should be locked at its current value.
+/// @constant AVCaptureWhiteBalanceModeAutoWhiteBalance
+/// Indicates that the device should automatically adjust white balance once and then change the white balance mode to AVCaptureWhiteBalanceModeLocked.
+/// @constant AVCaptureWhiteBalanceModeContinuousAutoWhiteBalance
+/// Indicates that the device should automatically adjust white balance when needed.
+enum AVCaptureWhiteBalanceMode {
+  AVCaptureWhiteBalanceModeLocked(0),
+  AVCaptureWhiteBalanceModeAutoWhiteBalance(1),
+  AVCaptureWhiteBalanceModeContinuousAutoWhiteBalance(2);
+
+  final int value;
+  const AVCaptureWhiteBalanceMode(this.value);
+
+  static AVCaptureWhiteBalanceMode fromValue(int value) => switch (value) {
+    0 => AVCaptureWhiteBalanceModeLocked,
+    1 => AVCaptureWhiteBalanceModeAutoWhiteBalance,
+    2 => AVCaptureWhiteBalanceModeContinuousAutoWhiteBalance,
+    _ => throw ArgumentError(
+      'Unknown value for AVCaptureWhiteBalanceMode: $value',
+    ),
+  };
+}
+
+/// !
+/// @typedef AVCaptureWhiteBalanceTemperatureAndTintValues
+/// @abstract
+/// Structure containing a white balance color correlated temperature in kelvin, plus a tint value in the range of [-150 - +150].
+final class AVCaptureWhiteBalanceTemperatureAndTintValues extends ffi.Struct {
+  @ffi.Float()
+  external double temperature;
+
+  @ffi.Float()
+  external double tint;
+
+  static ffi.Pointer<AVCaptureWhiteBalanceTemperatureAndTintValues> $allocate(
+    ffi.Allocator $allocator, {
+    required double temperature,
+    required double tint,
+  }) => $allocator<AVCaptureWhiteBalanceTemperatureAndTintValues>()
+    ..ref.temperature = temperature
+    ..ref.tint = tint;
+}
 
 /// ActivityContinuation
 extension ActivityContinuation on UIResponder {
@@ -214,6 +5728,148 @@ extension type CALayerDelegate._(objc.ObjCProtocol object$)
   }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
 }
 
+@ffi.Packed(4)
+final class CMTime extends ffi.Struct {
+  @ffi.Int64()
+  external int value;
+
+  @ffi.Int32()
+  external int timescale;
+
+  @ffi.Uint32()
+  external int flags;
+
+  @ffi.Int64()
+  external int epoch;
+
+  static ffi.Pointer<CMTime> $allocate(
+    ffi.Allocator $allocator, {
+    required int value,
+    required int timescale,
+    required int flags,
+    required int epoch,
+  }) => $allocator<CMTime>()
+    ..ref.value = value
+    ..ref.timescale = timescale
+    ..ref.flags = flags
+    ..ref.epoch = epoch;
+}
+
+sealed class CMTimeFlags {
+  static const kCMTimeFlags_Valid = 1;
+  static const kCMTimeFlags_HasBeenRounded = 2;
+  static const kCMTimeFlags_PositiveInfinity = 4;
+  static const kCMTimeFlags_NegativeInfinity = 8;
+  static const kCMTimeFlags_Indefinite = 16;
+  static const kCMTimeFlags_ImpliedValueFlagsMask = 28;
+}
+
+final class CMVideoDimensions extends ffi.Struct {
+  @ffi.Int32()
+  external int width;
+
+  @ffi.Int32()
+  external int height;
+
+  static ffi.Pointer<CMVideoDimensions> $allocate(
+    ffi.Allocator $allocator, {
+    required int width,
+    required int height,
+  }) => $allocator<CMVideoDimensions>()
+    ..ref.width = width
+    ..ref.height = height;
+}
+
+/// CameraLensSmudgeDetection
+extension CameraLensSmudgeDetection on AVCaptureDevice {
+  /// The camera lens smudge detection interval.
+  ///
+  /// ``cameraLensSmudgeDetectionInterval`` is set by calling ``setCameraLensSmudgeDetectionEnabled:detectionInterval:``. By default, this property returns `kCMTimeInvalid`.
+  CMTime get cameraLensSmudgeDetectionInterval {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.cameraLensSmudgeDetectionInterval',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    final $ptr = pkg_ffi.calloc<CMTime>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_1f8hvjsStret(
+            $ptr,
+            _$$ref.pointer,
+            _sel_cameraLensSmudgeDetectionInterval,
+          )
+        : $ptr.ref = _objc_msgSend_1f8hvjs(
+            _$$ref.pointer,
+            _sel_cameraLensSmudgeDetectionInterval,
+          );
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<CMTime>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<CMTime>($finalizable);
+  }
+
+  /// A value specifying the status of camera lens smudge detection.
+  ///
+  /// During initial detection execution, ``cameraLensSmudgeDetectionStatus`` returns ``AVCaptureCameraLensSmudgeDetectionStatusUnknown`` until the detection result settles. Once a detection result is produced, ``cameraLensSmudgeDetectionStatus`` returns the most recent detection result. This property can be key-value observed.
+  AVCaptureCameraLensSmudgeDetectionStatus get cameraLensSmudgeDetectionStatus {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.cameraLensSmudgeDetectionStatus',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    final $ret = _objc_msgSend_idvx2r(
+      _$$ref.pointer,
+      _sel_cameraLensSmudgeDetectionStatus,
+    );
+    return AVCaptureCameraLensSmudgeDetectionStatus.fromValue($ret);
+  }
+
+  /// Whether camera lens smudge detection is enabled.
+  ///
+  /// You enable lens smudge detection by calling ``setCameraLensSmudgeDetectionEnabled:detectionInterval:``. By default, this property is returns `false`.
+  bool get isCameraLensSmudgeDetectionEnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isCameraLensSmudgeDetectionEnabled',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isCameraLensSmudgeDetectionEnabled,
+    );
+  }
+
+  /// Specify whether to enable camera lens smudge detection, and the interval time between each run of detections.
+  ///
+  /// - Parameter cameraLensSmudgeDetectionEnabled: Specify whether camera lens smudge detection should be enabled.
+  /// - Parameter detectionInterval: The detection running interval if detection is enabled.
+  ///
+  /// Each run of detection processes frames over a short period, and produces one detection result. Use `detectionInterval` to specify the interval time between each run of detections. For example, when ``cameraLensSmudgeDetectionEnabled`` is set to `true` and `detectionInterval` is set to 1 minute, detection runs once per minute, and updates ``AVCaptureCameraLensSmudgeDetectionStatus``. If `detectionInterval` is set to ``kCMTimeInvalid``, detection runs only once after the session starts. If `detectionInterval` is set to ``kCMTimeZero``, detection runs continuously.
+  ///
+  /// ``AVCaptureDevice`` throws an `NSInvalidArgumentException` if the ``AVCaptureDeviceFormat/cameraLensSmudgeDetectionSupported`` property on the current active format returns `false`. Enabling detection requires a lengthy reconfiguration of the capture render pipeline, so you should enable detection before calling ``AVCaptureSession/startRunning`` or within ``AVCaptureSession/beginConfiguration`` and ``AVCaptureSession/commitConfiguration`` while running.
+  void setCameraLensSmudgeDetectionEnabled(
+    bool cameraLensSmudgeDetectionEnabled, {
+    required CMTime detectionInterval,
+  }) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setCameraLensSmudgeDetectionEnabled:detectionInterval:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    _objc_msgSend_1dctg6y(
+      _$$ref.pointer,
+      _sel_setCameraLensSmudgeDetectionEnabled_detectionInterval_,
+      cameraLensSmudgeDetectionEnabled,
+      detectionInterval,
+    );
+  }
+}
+
 /// DefaultApplication
 extension DefaultApplication on UIApplication {
   /// Determine whether the application is the current default app for some category of application.
@@ -256,6 +5912,64 @@ extension DefaultApplication on UIApplication {
     } finally {
       pkg_ffi.calloc.free($err);
     }
+  }
+}
+
+/// DynamicAspectRatio
+extension DynamicAspectRatio on AVCaptureDevice {
+  /// A key-value observable property indicating the current aspect ratio for a device.
+  ///
+  /// This property is initialized to the first ``AVCaptureAspectRatio`` listed in the device's activeFormat's ``AVCaptureDeviceFormat/supportedDynamicAspectRatios`` property. If the activeFormat's ``AVCaptureDeviceFormat/supportedDynamicAspectRatios`` is an empty array, this property returns nil.
+  objc.NSString? get dynamicAspectRatio {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.dynamicAspectRatio',
+      iOS: (false, (26, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_dynamicAspectRatio);
+    return $ret.address == 0
+        ? null
+        : objc.NSString.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// A key-value observable property describing the output dimensions of the video buffer based on the device's dynamic aspect ratio.
+  ///
+  /// If the device's activeFormat's ``AVCaptureDeviceFormat/supportedDynamicAspectRatios`` is an empty array, this property returns {0,0}.
+  CMVideoDimensions get dynamicDimensions {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.dynamicDimensions',
+      iOS: (false, (26, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_1vq5d19(_$$ref.pointer, _sel_dynamicDimensions);
+  }
+
+  /// Updates the dynamic aspect ratio of the device.
+  ///
+  /// - Parameter dynamicAspectRatio: The new ``AVCaptureAspectRatio`` the device should output.
+  /// - Parameter handler: A block called by the device when `dynamicAspectRatio` is set to the value specified. If you call ``setDynamicAspectRatio:completionHandler:`` multiple times, the completion handlers are called in FIFO order. The block receives a timestamp which matches that of the first buffer to which all settings have been applied. Note that the timestamp is synchronized to the device clock, and thus must be converted to the ``AVCaptureSession/synchronizationClock`` prior to comparison with the timestamps of buffers delivered via an ``AVCaptureVideoDataOutput``. You may pass `nil` for the `handler` parameter if you do not need to know when the operation completes.
+  ///
+  /// This is the only way of setting ``dynamicAspectRatio``. This method throws an `NSInvalidArgumentException` if `dynamicAspectRatio` is not a supported aspect ratio found in the device's activeFormat's ``AVCaptureDeviceFormat/supportedDynamicAspectRatios``. This method throws an `NSGenericException` if you call it without first obtaining exclusive access to the device using ``AVCaptureDevice/lockForConfiguration:``.
+  void setDynamicAspectRatio(
+    objc.NSString dynamicAspectRatio, {
+    objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)>? completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = dynamicAspectRatio.ref;
+    final _$$ref$2 = completionHandler?.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setDynamicAspectRatio:completionHandler:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_o762yo(
+      _$$ref.pointer,
+      _sel_setDynamicAspectRatio_completionHandler_,
+      _$$ref$1.pointer,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+    );
   }
 }
 
@@ -2528,7 +8242,7 @@ abstract final class ObjCBlock_ffiVoid {
   }) {
     return objc.ObjCBlock<ffi.Void Function()>(
       objc.newBlockPort(
-        _9847ka_wrapListenerBlock_1pl9qdv,
+        _qonpt5_wrapListenerBlock_1pl9qdv,
         (ffi.Pointer<objc.ObjCObjectImpl> rawArgs) => fn(),
         keepIsolateAlive,
       ),
@@ -2553,7 +8267,7 @@ abstract final class ObjCBlock_ffiVoid {
   }) {
     return objc.ObjCBlock<ffi.Void Function()>(
       objc.newBlockingBlockPort(
-        _9847ka_wrapBlockingBlock_1pl9qdv,
+        _qonpt5_wrapBlockingBlock_1pl9qdv,
         (ffi.Pointer<objc.ObjCObjectImpl> rawArgs) => fn(),
         keepIsolateAlive,
       ),
@@ -2594,6 +8308,337 @@ extension ObjCBlock_ffiVoid$CallExtension
         .asFunction<void Function(ffi.Pointer<objc.ObjCBlockImpl>)>()(
       ref.pointer,
     );
+  }
+}
+
+/// Construction methods for `objc.ObjCBlock<ffi.Void Function(CMTime)>`.
+abstract final class ObjCBlock_ffiVoid_CMTime {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<ffi.Void Function(CMTime)> fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<ffi.Void Function(CMTime)>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<ffi.Void Function(CMTime)> fromFunctionPointer(
+    ffi.Pointer<ffi.NativeFunction<ffi.Void Function(CMTime arg0)>> ptr,
+  ) => objc.ObjCBlock<ffi.Void Function(CMTime)>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(CMTime)> fromFunction(
+    void Function(CMTime) fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<ffi.Void Function(CMTime)>(
+    objc.newClosureBlock(_closureCallable, (CMTime arg0) {
+      return fn(arg0);
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a listener block from a Dart function.
+  ///
+  /// This block can be invoked from any thread, but only supports void
+  /// functions, and is not run synchronously. Async functions (ie returning
+  /// Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(CMTime)> listener(
+    void Function(CMTime) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(CMTime)>(
+      objc.newBlockPort(_qonpt5_wrapListenerBlock_1hznzoi, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_1dvcaqz.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  /// Creates a blocking block from a Dart function.
+  ///
+  /// This callback can be invoked from any native thread, and will block the
+  /// caller until the callback is handled by the Dart isolate that created
+  /// the block. Async functions (ie returning Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC. If the owner isolate
+  /// has shut down, and the block is invoked by native code, it may block
+  /// indefinitely, or have other undefined behavior.
+  static objc.ObjCBlock<ffi.Void Function(CMTime)> blocking(
+    void Function(CMTime) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(CMTime)>(
+      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_1hznzoi, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_1dvcaqz.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  static void _fnPtrTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    CMTime arg0,
+  ) => block.ref.target
+      .cast<ffi.NativeFunction<ffi.Void Function(CMTime arg0)>>()
+      .asFunction<void Function(CMTime)>()(arg0);
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(ffi.Pointer<objc.ObjCBlockImpl>, CMTime)
+          >(_fnPtrTrampoline)
+          .cast();
+  static void _closureTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    CMTime arg0,
+  ) => (objc.getBlockClosure(block) as void Function(CMTime))(arg0);
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(ffi.Pointer<objc.ObjCBlockImpl>, CMTime)
+          >(_closureTrampoline)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<ffi.Void Function(CMTime)>`.
+extension ObjCBlock_ffiVoid_CMTime$CallExtension
+    on objc.ObjCBlock<ffi.Void Function(CMTime)> {
+  void call(CMTime arg0) {
+    return ref.pointer.ref.invoke
+        .cast<
+          ffi.NativeFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl> block,
+              CMTime arg0,
+            )
+          >
+        >()
+        .asFunction<void Function(ffi.Pointer<objc.ObjCBlockImpl>, CMTime)>()(
+      ref.pointer,
+      arg0,
+    );
+  }
+}
+
+/// Construction methods for `objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)>`.
+abstract final class ObjCBlock_ffiVoid_CMTime_NSError {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)> fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)>
+  fromFunctionPointer(
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(CMTime arg0, ffi.Pointer<objc.ObjCObjectImpl> arg1)
+      >
+    >
+    ptr,
+  ) => objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)> fromFunction(
+    void Function(CMTime, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)>(
+    objc.newClosureBlock(_closureCallable, (
+      CMTime arg0,
+      ffi.Pointer<objc.ObjCObjectImpl> arg1,
+    ) {
+      return fn(
+        arg0,
+        arg1.address == 0
+            ? null
+            : objc.NSError.fromPointer(arg1, retain: true, release: true),
+      );
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a listener block from a Dart function.
+  ///
+  /// This block can be invoked from any thread, but only supports void
+  /// functions, and is not run synchronously. Async functions (ie returning
+  /// Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)> listener(
+    void Function(CMTime, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)>(
+      objc.newBlockPort(_qonpt5_wrapListenerBlock_fgo1sw, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_z38ldz.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  /// Creates a blocking block from a Dart function.
+  ///
+  /// This callback can be invoked from any native thread, and will block the
+  /// caller until the callback is handled by the Dart isolate that created
+  /// the block. Async functions (ie returning Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC. If the owner isolate
+  /// has shut down, and the block is invoked by native code, it may block
+  /// indefinitely, or have other undefined behavior.
+  static objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)> blocking(
+    void Function(CMTime, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)>(
+      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_fgo1sw, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_z38ldz.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  static void _fnPtrTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    CMTime arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) => block.ref.target
+      .cast<
+        ffi.NativeFunction<
+          ffi.Void Function(CMTime arg0, ffi.Pointer<objc.ObjCObjectImpl> arg1)
+        >
+      >()
+      .asFunction<
+        void Function(CMTime, ffi.Pointer<objc.ObjCObjectImpl>)
+      >()(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              CMTime,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_fnPtrTrampoline)
+          .cast();
+  static void _closureTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    CMTime arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) => (objc.getBlockClosure(
+    block,
+  ) as void Function(CMTime, ffi.Pointer<objc.ObjCObjectImpl>))(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              CMTime,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_closureTrampoline)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)>`.
+extension ObjCBlock_ffiVoid_CMTime_NSError$CallExtension
+    on objc.ObjCBlock<ffi.Void Function(CMTime, objc.NSError?)> {
+  void call(CMTime arg0, objc.NSError? arg1) {
+    final _$$ref = arg1?.ref;
+    return ref.pointer.ref.invoke
+        .cast<
+          ffi.NativeFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl> block,
+              CMTime arg0,
+              ffi.Pointer<objc.ObjCObjectImpl> arg1,
+            )
+          >
+        >()
+        .asFunction<
+          void Function(
+            ffi.Pointer<objc.ObjCBlockImpl>,
+            CMTime,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          )
+        >()(ref.pointer, arg0, _$$ref?.pointer ?? ffi.nullptr);
   }
 }
 
@@ -2677,7 +8722,7 @@ abstract final class ObjCBlock_ffiVoid_NSDictionary_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>(
-      objc.newBlockPort(_9847ka_wrapListenerBlock_pfv6jd, (
+      objc.newBlockPort(_qonpt5_wrapListenerBlock_pfv6jd, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_t18jcw.fromPointer(
@@ -2709,7 +8754,7 @@ abstract final class ObjCBlock_ffiVoid_NSDictionary_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>(
-      objc.newBlockingBlockPort(_9847ka_wrapBlockingBlock_pfv6jd, (
+      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_pfv6jd, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_t18jcw.fromPointer(
@@ -2869,7 +8914,7 @@ abstract final class ObjCBlock_ffiVoid_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSError)>(
-      objc.newBlockPort(_9847ka_wrapListenerBlock_xtuoz7, (
+      objc.newBlockPort(_qonpt5_wrapListenerBlock_xtuoz7, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_b9s2kt.fromPointer(
@@ -2900,7 +8945,7 @@ abstract final class ObjCBlock_ffiVoid_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSError)>(
-      objc.newBlockingBlockPort(_9847ka_wrapBlockingBlock_xtuoz7, (
+      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_xtuoz7, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_b9s2kt.fromPointer(
@@ -3042,7 +9087,7 @@ abstract final class ObjCBlock_ffiVoid_NSError$1 {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSError?)>(
-      objc.newBlockPort(_9847ka_wrapListenerBlock_xtuoz7, (
+      objc.newBlockPort(_qonpt5_wrapListenerBlock_xtuoz7, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_117e0ww.fromPointer(
@@ -3073,7 +9118,7 @@ abstract final class ObjCBlock_ffiVoid_NSError$1 {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSError?)>(
-      objc.newBlockingBlockPort(_9847ka_wrapBlockingBlock_xtuoz7, (
+      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_xtuoz7, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_117e0ww.fromPointer(
@@ -3226,7 +9271,7 @@ abstract final class ObjCBlock_ffiVoid_NSFileVersion_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>(
-      objc.newBlockPort(_9847ka_wrapListenerBlock_pfv6jd, (
+      objc.newBlockPort(_qonpt5_wrapListenerBlock_pfv6jd, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_iyog2s.fromPointer(
@@ -3258,7 +9303,7 @@ abstract final class ObjCBlock_ffiVoid_NSFileVersion_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>(
-      objc.newBlockingBlockPort(_9847ka_wrapBlockingBlock_pfv6jd, (
+      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_pfv6jd, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_iyog2s.fromPointer(
@@ -3411,7 +9456,7 @@ abstract final class ObjCBlock_ffiVoid_bool {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(ffi.Bool)>(
-      objc.newBlockPort(_9847ka_wrapListenerBlock_1s56lr9, (
+      objc.newBlockPort(_qonpt5_wrapListenerBlock_1s56lr9, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_k4je64.fromPointer(
@@ -3442,7 +9487,7 @@ abstract final class ObjCBlock_ffiVoid_bool {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(ffi.Bool)>(
-      objc.newBlockingBlockPort(_9847ka_wrapBlockingBlock_1s56lr9, (
+      objc.newBlockingBlockPort(_qonpt5_wrapBlockingBlock_1s56lr9, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_k4je64.fromPointer(
@@ -7534,6 +13579,47 @@ extension _BlockArgs_117e0ww$Methods on _BlockArgs_117e0ww {
   }
 }
 
+extension type _BlockArgs_1dvcaqz._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [_BlockArgs_1dvcaqz] that points to the same underlying object as [other].
+  _BlockArgs_1dvcaqz.as(objc.ObjCObject other) : object$ = other {
+    assert(isA(object$));
+  }
+
+  /// Constructs a [_BlockArgs_1dvcaqz] that wraps the given raw object pointer.
+  _BlockArgs_1dvcaqz.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [_BlockArgs_1dvcaqz].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class__BlockArgs_1dvcaqz,
+        );
+}
+
+extension _BlockArgs_1dvcaqz$Methods on _BlockArgs_1dvcaqz {
+  CMTime get arg0 {
+    final _$$ref = object$.ref;
+    final $ptr = pkg_ffi.calloc<CMTime>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_1f8hvjsStret($ptr, _$$ref.pointer, _sel_arg0)
+        : $ptr.ref = _objc_msgSend_1f8hvjs(_$$ref.pointer, _sel_arg0);
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<CMTime>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<CMTime>($finalizable);
+  }
+}
+
 extension type _BlockArgs_b9s2kt._(objc.ObjCObject object$)
     implements objc.ObjCObject {
   /// Constructs a [_BlockArgs_b9s2kt] that points to the same underlying object as [other].
@@ -7717,6 +13803,65 @@ extension _BlockArgs_t18jcw$Methods on _BlockArgs_t18jcw {
   }
 }
 
+extension type _BlockArgs_z38ldz._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [_BlockArgs_z38ldz] that points to the same underlying object as [other].
+  _BlockArgs_z38ldz.as(objc.ObjCObject other) : object$ = other {
+    assert(isA(object$));
+  }
+
+  /// Constructs a [_BlockArgs_z38ldz] that wraps the given raw object pointer.
+  _BlockArgs_z38ldz.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [_BlockArgs_z38ldz].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class__BlockArgs_z38ldz,
+        );
+}
+
+extension _BlockArgs_z38ldz$Methods on _BlockArgs_z38ldz {
+  CMTime get arg0 {
+    final _$$ref = object$.ref;
+    final $ptr = pkg_ffi.calloc<CMTime>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_1f8hvjsStret($ptr, _$$ref.pointer, _sel_arg0)
+        : $ptr.ref = _objc_msgSend_1f8hvjs(_$$ref.pointer, _sel_arg0);
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<CMTime>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<CMTime>($finalizable);
+  }
+
+  objc.NSError? get arg1 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg1);
+    return $ret.address == 0
+        ? null
+        : objc.NSError.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$_AVCaptureDevice',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class_AVCaptureDevice_raw;
+final _class_AVCaptureDevice = objc.getClass(
+  "AVCaptureDevice",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class_AVCaptureDevice_raw,
+  ).cast(),
+);
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(symbol: 'OBJC_CLASS_\$_NSBundle')
 external ffi.Pointer<objc.ObjCObjectImpl> _class_NSBundle_raw;
 final _class_NSBundle = objc.getClass(
@@ -7764,65 +13909,138 @@ final _class_UIResponder = objc.getClass(
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__9847ka_BlockArgs_xtuoz7',
+  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_xtuoz7',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_117e0ww_raw;
 final _class__BlockArgs_117e0ww = objc.getClass(
-  "_9847ka_BlockArgs_xtuoz7",
+  "_qonpt5_BlockArgs_xtuoz7",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_117e0ww_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__9847ka_BlockArgs_xtuoz7',
+  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_1hznzoi',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_1dvcaqz_raw;
+final _class__BlockArgs_1dvcaqz = objc.getClass(
+  "_qonpt5_BlockArgs_1hznzoi",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class__BlockArgs_1dvcaqz_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_xtuoz7',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_b9s2kt_raw;
 final _class__BlockArgs_b9s2kt = objc.getClass(
-  "_9847ka_BlockArgs_xtuoz7",
+  "_qonpt5_BlockArgs_xtuoz7",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_b9s2kt_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__9847ka_BlockArgs_1pl9qdv',
+  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_1pl9qdv',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_ii17hk_raw;
 final _class__BlockArgs_ii17hk = objc.getClass(
-  "_9847ka_BlockArgs_1pl9qdv",
+  "_qonpt5_BlockArgs_1pl9qdv",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_ii17hk_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__9847ka_BlockArgs_pfv6jd',
+  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_pfv6jd',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_iyog2s_raw;
 final _class__BlockArgs_iyog2s = objc.getClass(
-  "_9847ka_BlockArgs_pfv6jd",
+  "_qonpt5_BlockArgs_pfv6jd",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_iyog2s_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__9847ka_BlockArgs_1s56lr9',
+  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_1s56lr9',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_k4je64_raw;
 final _class__BlockArgs_k4je64 = objc.getClass(
-  "_9847ka_BlockArgs_1s56lr9",
+  "_qonpt5_BlockArgs_1s56lr9",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_k4je64_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__9847ka_BlockArgs_pfv6jd',
+  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_pfv6jd',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_t18jcw_raw;
 final _class__BlockArgs_t18jcw = objc.getClass(
-  "_9847ka_BlockArgs_pfv6jd",
+  "_qonpt5_BlockArgs_pfv6jd",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_t18jcw_raw,
   ).cast(),
 );
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$__qonpt5_BlockArgs_fgo1sw',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_z38ldz_raw;
+final _class__BlockArgs_z38ldz = objc.getClass(
+  "_qonpt5_BlockArgs_fgo1sw",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class__BlockArgs_z38ldz_raw,
+  ).cast(),
+);
+final _objc_msgSend_101fq29 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+      )
+    >();
+final _objc_msgSend_1093c04 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          AVCaptureWhiteBalanceTemperatureAndTintValues,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        AVCaptureWhiteBalanceTemperatureAndTintValues,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
+final _objc_msgSend_10e1zgz = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+      )
+    >();
 final _objc_msgSend_10g89zc = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -7874,6 +14092,23 @@ final _objc_msgSend_10z0g14 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
         int,
         ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
+final _objc_msgSend_11mrr1j = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
       )
     >();
 final _objc_msgSend_12kqj12 = objc.msgSendPointer
@@ -7948,6 +14183,23 @@ final _objc_msgSend_13bsfjm = objc.msgSendPointer
         int,
       )
     >();
+final _objc_msgSend_13xzx52 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+      )
+    >();
 final _objc_msgSend_1499xyo = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -7997,6 +14249,25 @@ final _objc_msgSend_14s25dk = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
       )
     >();
+final _objc_msgSend_1516134 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Double,
+          ffi.Float,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        double,
+        double,
+      )
+    >();
 final _objc_msgSend_151sglz = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -8025,6 +14296,40 @@ final _objc_msgSend_15pfzxv = objc.msgSendPointer
       int Function(
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_15ppezf = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_15qeuct = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<objc.ObjCObjectImpl> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
       )
     >();
 final _objc_msgSend_170zngv = objc.msgSendPointer
@@ -8088,6 +14393,40 @@ final _objc_msgSend_17amj0z = objc.msgSendPointer
         bool,
       )
     >();
+final _objc_msgSend_17uur7y = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          AVCaptureWhiteBalanceGains,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        AVCaptureWhiteBalanceGains,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
+final _objc_msgSend_17z94oz = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
 final _objc_msgSend_18qun1e = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -8109,6 +14448,23 @@ final _objc_msgSend_18qun1e = objc.msgSendPointer
         ffi.Pointer<objc.ObjCBlockImpl>,
       )
     >();
+final _objc_msgSend_1966nw1 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
 final _objc_msgSend_19nvye5 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -8124,6 +14480,21 @@ final _objc_msgSend_19nvye5 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
         ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
+final _objc_msgSend_19v92qx = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
       )
     >();
 final _objc_msgSend_1axzbp9 = objc.msgSendPointer
@@ -8146,6 +14517,65 @@ final _objc_msgSend_1axzbp9 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCObjectImpl>,
         int,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_1bdgr = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          CMTime,
+          ffi.Float,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        CMTime,
+        double,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
+final _objc_msgSend_1blh1va = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Float,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        double,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
+final _objc_msgSend_1c1ssyi = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Float,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        double,
         ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
       )
     >();
@@ -8191,6 +14621,57 @@ final _objc_msgSend_1cwp428 = objc.msgSendPointer
         ffi.Pointer<objc.NSZone>,
       )
     >();
+final _objc_msgSend_1dctg6y = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Bool,
+          CMTime,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        bool,
+        CMTime,
+      )
+    >();
+final _objc_msgSend_1dom33q = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_1dz40vt = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
 final _objc_msgSend_1er12ey = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -8231,6 +14712,59 @@ final _objc_msgSend_1f04296 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
       )
     >();
+final _objc_msgSend_1f8hvjs = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        CMTime Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      CMTime Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_1f8hvjsStret = objc.msgSendStretPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<CMTime>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<CMTime>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_1fta60l = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<objc.ObjCObjectImpl> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        int,
+      )
+    >();
 final _objc_msgSend_1fuj22f = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -8248,6 +14782,21 @@ final _objc_msgSend_1fuj22f = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<ffi.Bool>,
+      )
+    >();
+final _objc_msgSend_1gcq84o = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Int32 Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
       )
     >();
 final _objc_msgSend_1huazme = objc.msgSendPointer
@@ -8284,6 +14833,23 @@ final _objc_msgSend_1hz7y9r = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
       )
     >();
+final _objc_msgSend_1hznzoi = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          CMTime,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        CMTime,
+      )
+    >();
 final _objc_msgSend_1i9r4xy = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -8299,6 +14865,21 @@ final _objc_msgSend_1i9r4xy = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
         int,
+      )
+    >();
+final _objc_msgSend_1iwjkhx = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.UnsignedLong Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
       )
     >();
 final _objc_msgSend_1lhpu4m = objc.msgSendPointer
@@ -8339,6 +14920,76 @@ final _objc_msgSend_1lsax7n = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
       )
     >();
+final _objc_msgSend_1mhbfhs = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          objc.CGPoint,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        objc.CGPoint,
+        int,
+      )
+    >();
+final _objc_msgSend_1n6xeq7 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+      )
+    >();
+final _objc_msgSend_1nrp266 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+      )
+    >();
+final _objc_msgSend_1nxlyjn = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+      )
+    >();
 final _objc_msgSend_1ogkvr5 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -8354,6 +15005,23 @@ final _objc_msgSend_1ogkvr5 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
       )
     >();
+final _objc_msgSend_1okkq16 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          objc.CGRect,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        objc.CGRect,
+      )
+    >();
 final _objc_msgSend_1pl9qdv = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -8367,6 +15035,25 @@ final _objc_msgSend_1pl9qdv = objc.msgSendPointer
       void Function(
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_1rc0uhf = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+          ffi.Float,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+        double,
       )
     >();
 final _objc_msgSend_1s56lr9 = objc.msgSendPointer
@@ -8401,6 +15088,23 @@ final _objc_msgSend_1sotr3r = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
         ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
+final _objc_msgSend_1tq0mr9 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
       )
     >();
 final _objc_msgSend_1ug6jk3 = objc.msgSendPointer
@@ -8446,6 +15150,102 @@ final _objc_msgSend_1ukqyt8Fpret = objc.msgSendFpretPointer
       double Function(
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_1uwdhlk = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        objc.CGPoint Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      objc.CGPoint Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_1vdfken = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        objc.CGSize Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      objc.CGSize Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_1vq5d19 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        CMVideoDimensions Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      CMVideoDimensions Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_1w1q6xh = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        AVCaptureWhiteBalanceChromaticityValues Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          AVCaptureWhiteBalanceGains,
+        )
+      >
+    >()
+    .asFunction<
+      AVCaptureWhiteBalanceChromaticityValues Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        AVCaptureWhiteBalanceGains,
+      )
+    >();
+final _objc_msgSend_1wy8485 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+      )
+    >();
+final _objc_msgSend_1y4m2nl = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
       )
     >();
 final _objc_msgSend_1yelsrr = objc.msgSendPointer
@@ -8495,6 +15295,23 @@ final _objc_msgSend_2cgrxlFpret = objc.msgSendFpretPointer
       double Function(
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_2i1opo = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
       )
     >();
 final _objc_msgSend_46qpcw = objc.msgSendPointer
@@ -8556,6 +15373,21 @@ final _objc_msgSend_4w6uxs = objc.msgSendPointer
         int,
         ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
         ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_5irqsc = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
       )
     >();
 final _objc_msgSend_5yys50 = objc.msgSendPointer
@@ -8642,6 +15474,23 @@ final _objc_msgSend_74a1at = objc.msgSendPointer
         int,
       )
     >();
+final _objc_msgSend_7sd6p0 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+      )
+    >();
 final _objc_msgSend_91o635 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -8655,6 +15504,53 @@ final _objc_msgSend_91o635 = objc.msgSendPointer
       bool Function(
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_94j3b1 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_9euoc3 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_a0hhtp = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        AVCaptureWhiteBalanceTemperatureAndTintValues Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          AVCaptureWhiteBalanceGains,
+        )
+      >
+    >()
+    .asFunction<
+      AVCaptureWhiteBalanceTemperatureAndTintValues Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        AVCaptureWhiteBalanceGains,
       )
     >();
 final _objc_msgSend_anbnk2 = objc.msgSendPointer
@@ -8729,7 +15625,37 @@ final _objc_msgSend_bu1hbwStret = objc.msgSendStretPointer
         ffi.Pointer<objc.ObjCSelector>,
       )
     >();
+final _objc_msgSend_cdz571 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        AVCaptureWhiteBalanceGains Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      AVCaptureWhiteBalanceGains Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
 final _objc_msgSend_czyja3 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_e1qj8x = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
         ffi.Long Function(
@@ -8803,6 +15729,23 @@ final _objc_msgSend_fx4ekv = objc.msgSendPointer
         ffi.Pointer<objc.ObjCBlockImpl>,
       )
     >();
+final _objc_msgSend_g1erml = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        AVCaptureWhiteBalanceGains Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          AVCaptureWhiteBalanceChromaticityValues,
+        )
+      >
+    >()
+    .asFunction<
+      AVCaptureWhiteBalanceGains Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        AVCaptureWhiteBalanceChromaticityValues,
+      )
+    >();
 final _objc_msgSend_gtxojt = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -8866,6 +15809,25 @@ final _objc_msgSend_gx50so = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
       )
     >();
+final _objc_msgSend_hnp91h = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+        int,
+      )
+    >();
 final _objc_msgSend_hwm8nu = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -8881,6 +15843,55 @@ final _objc_msgSend_hwm8nu = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
         double,
+      )
+    >();
+final _objc_msgSend_i150g1 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+      )
+    >();
+final _objc_msgSend_idvx2r = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_iy8iz6 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          objc.CGPoint,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        objc.CGPoint,
       )
     >();
 final _objc_msgSend_jkkt9d = objc.msgSendPointer
@@ -8925,6 +15936,23 @@ final _objc_msgSend_k3avh6 = objc.msgSendPointer
         ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
       )
     >();
+final _objc_msgSend_k6xbei = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+      )
+    >();
 final _objc_msgSend_k8qzn7 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -8959,6 +15987,25 @@ final _objc_msgSend_l9p60w = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_lq2eku = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+          ffi.UnsignedLong,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+        int,
       )
     >();
 final _objc_msgSend_m7tls4 = objc.msgSendPointer
@@ -9018,6 +16065,21 @@ final _objc_msgSend_mabicuFpret = objc.msgSendFpretPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
       )
     >();
+final _objc_msgSend_mzpwv6 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
 final _objc_msgSend_n2wx31 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -9041,6 +16103,57 @@ final _objc_msgSend_n2wx31 = objc.msgSendPointer
         int,
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_net9ko = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_o5dvpj = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        objc.CGRect Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          objc.CGPoint,
+        )
+      >
+    >()
+    .asFunction<
+      objc.CGRect Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        objc.CGPoint,
+      )
+    >();
+final _objc_msgSend_o5dvpjStret = objc.msgSendStretPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.CGRect>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          objc.CGPoint,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.CGRect>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        objc.CGPoint,
       )
     >();
 final _objc_msgSend_o762yo = objc.msgSendPointer
@@ -9187,6 +16300,21 @@ final _objc_msgSend_uffm97 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
       )
     >();
+final _objc_msgSend_upnt70 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
 final _objc_msgSend_xtuoz7 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -9204,6 +16332,38 @@ final _objc_msgSend_xtuoz7 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
       )
     >();
+final _objc_msgSend_yaeek3 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_ybhqs5 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        AVCaptureWhiteBalanceGains Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          AVCaptureWhiteBalanceTemperatureAndTintValues,
+        )
+      >
+    >()
+    .asFunction<
+      AVCaptureWhiteBalanceGains Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        AVCaptureWhiteBalanceTemperatureAndTintValues,
+      )
+    >();
 final _objc_msgSend_z1zqgm = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -9219,6 +16379,7 @@ final _objc_msgSend_z1zqgm = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
       )
     >();
+late final _sel_ISO = objc.registerName("ISO");
 late final _sel_URLForDirectory_inDomain_appropriateForURL_create_error_ = objc
     .registerName("URLForDirectory:inDomain:appropriateForURL:create:error:");
 late final _sel_URLForPublishingUbiquitousItemAtURL_expirationDate_error_ = objc
@@ -9231,6 +16392,36 @@ late final _sel_URLsForDirectory_inDomains_ = objc.registerName(
 );
 late final _sel_activateSceneSessionForRequest_errorHandler_ = objc
     .registerName("activateSceneSessionForRequest:errorHandler:");
+late final _sel_activeColorSpace = objc.registerName("activeColorSpace");
+late final _sel_activeDepthDataFormat = objc.registerName(
+  "activeDepthDataFormat",
+);
+late final _sel_activeDepthDataMinFrameDuration = objc.registerName(
+  "activeDepthDataMinFrameDuration",
+);
+late final _sel_activeFormat = objc.registerName("activeFormat");
+late final _sel_activeInputSource = objc.registerName("activeInputSource");
+late final _sel_activeMaxExposureDuration = objc.registerName(
+  "activeMaxExposureDuration",
+);
+late final _sel_activeMicrophoneMode = objc.registerName(
+  "activeMicrophoneMode",
+);
+late final _sel_activePrimaryConstituentDevice = objc.registerName(
+  "activePrimaryConstituentDevice",
+);
+late final _sel_activePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditions =
+    objc.registerName(
+      "activePrimaryConstituentDeviceRestrictedSwitchingBehaviorConditions",
+    );
+late final _sel_activePrimaryConstituentDeviceSwitchingBehavior = objc
+    .registerName("activePrimaryConstituentDeviceSwitchingBehavior");
+late final _sel_activeVideoMaxFrameDuration = objc.registerName(
+  "activeVideoMaxFrameDuration",
+);
+late final _sel_activeVideoMinFrameDuration = objc.registerName(
+  "activeVideoMinFrameDuration",
+);
 late final _sel_alignCenter_ = objc.registerName("alignCenter:");
 late final _sel_alignJustified_ = objc.registerName("alignJustified:");
 late final _sel_alignLeft_ = objc.registerName("alignLeft:");
@@ -9252,6 +16443,24 @@ late final _sel_attributesOfFileSystemForPath_error_ = objc.registerName(
 );
 late final _sel_attributesOfItemAtPath_error_ = objc.registerName(
   "attributesOfItemAtPath:error:",
+);
+late final _sel_authorizationStatusForMediaType_ = objc.registerName(
+  "authorizationStatusForMediaType:",
+);
+late final _sel_autoFocusRangeRestriction = objc.registerName(
+  "autoFocusRangeRestriction",
+);
+late final _sel_automaticallyAdjustsFaceDrivenAutoExposureEnabled = objc
+    .registerName("automaticallyAdjustsFaceDrivenAutoExposureEnabled");
+late final _sel_automaticallyAdjustsFaceDrivenAutoFocusEnabled = objc
+    .registerName("automaticallyAdjustsFaceDrivenAutoFocusEnabled");
+late final _sel_automaticallyAdjustsVideoHDREnabled = objc.registerName(
+  "automaticallyAdjustsVideoHDREnabled",
+);
+late final _sel_automaticallyEnablesLowLightBoostWhenAvailable = objc
+    .registerName("automaticallyEnablesLowLightBoostWhenAvailable");
+late final _sel_availableReactionTypes = objc.registerName(
+  "availableReactionTypes",
 );
 late final _sel_backgroundRefreshStatus = objc.registerName(
   "backgroundRefreshStatus",
@@ -9280,6 +16489,12 @@ late final _sel_beginReceivingRemoteControlEvents = objc.registerName(
 late final _sel_buildMenuWithBuilder_ = objc.registerName(
   "buildMenuWithBuilder:",
 );
+late final _sel_cameraLensSmudgeDetectionInterval = objc.registerName(
+  "cameraLensSmudgeDetectionInterval",
+);
+late final _sel_cameraLensSmudgeDetectionStatus = objc.registerName(
+  "cameraLensSmudgeDetectionStatus",
+);
 late final _sel_canBecomeFirstResponder = objc.registerName(
   "canBecomeFirstResponder",
 );
@@ -9290,6 +16505,9 @@ late final _sel_canPasteItemProviders_ = objc.registerName(
 late final _sel_canPerformAction_withSender_ = objc.registerName(
   "canPerformAction:withSender:",
 );
+late final _sel_canPerformReactionEffects = objc.registerName(
+  "canPerformReactionEffects",
+);
 late final _sel_canResignFirstResponder = objc.registerName(
   "canResignFirstResponder",
 );
@@ -9299,8 +16517,15 @@ late final _sel_cancelAllLocalNotifications = objc.registerName(
 late final _sel_cancelLocalNotification_ = objc.registerName(
   "cancelLocalNotification:",
 );
+late final _sel_cancelVideoZoomRamp = objc.registerName("cancelVideoZoomRamp");
 late final _sel_captureTextFromCamera_ = objc.registerName(
   "captureTextFromCamera:",
+);
+late final _sel_centerStageControlMode = objc.registerName(
+  "centerStageControlMode",
+);
+late final _sel_centerStageRectOfInterest = objc.registerName(
+  "centerStageRectOfInterest",
 );
 late final _sel_changeCurrentDirectoryPath_ = objc.registerName(
   "changeCurrentDirectoryPath:",
@@ -9308,11 +16533,18 @@ late final _sel_changeCurrentDirectoryPath_ = objc.registerName(
 late final _sel_changeFileAttributes_atPath_ = objc.registerName(
   "changeFileAttributes:atPath:",
 );
+late final _sel_chromaticityValuesForDeviceWhiteBalanceGains_ = objc
+    .registerName("chromaticityValuesForDeviceWhiteBalanceGains:");
+late final _sel_cinematicVideoCaptureSceneMonitoringStatuses = objc
+    .registerName("cinematicVideoCaptureSceneMonitoringStatuses");
 late final _sel_clearKeepAliveTimeout = objc.registerName(
   "clearKeepAliveTimeout",
 );
 late final _sel_clearTextInputContextIdentifier_ = objc.registerName(
   "clearTextInputContextIdentifier:",
+);
+late final _sel_companionDeskViewCamera = objc.registerName(
+  "companionDeskViewCamera",
 );
 late final _sel_completeStateRestoration = objc.registerName(
   "completeStateRestoration",
@@ -9321,6 +16553,7 @@ late final _sel_componentsToDisplayForPath_ = objc.registerName(
   "componentsToDisplayForPath:",
 );
 late final _sel_connectedScenes = objc.registerName("connectedScenes");
+late final _sel_constituentDevices = objc.registerName("constituentDevices");
 late final _sel_containerURLForSecurityApplicationGroupIdentifier_ = objc
     .registerName("containerURLForSecurityApplicationGroupIdentifier:");
 late final _sel_contentsAtPath_ = objc.registerName("contentsAtPath:");
@@ -9371,7 +16604,18 @@ late final _sel_currentUserNotificationSettings = objc.registerName(
 );
 late final _sel_cut_ = objc.registerName("cut:");
 late final _sel_decreaseSize_ = objc.registerName("decreaseSize:");
+late final _sel_defaultDeviceWithDeviceType_mediaType_position_ = objc
+    .registerName("defaultDeviceWithDeviceType:mediaType:position:");
+late final _sel_defaultDeviceWithMediaType_ = objc.registerName(
+  "defaultDeviceWithMediaType:",
+);
 late final _sel_defaultManager = objc.registerName("defaultManager");
+late final _sel_defaultRectForExposurePointOfInterest_ = objc.registerName(
+  "defaultRectForExposurePointOfInterest:",
+);
+late final _sel_defaultRectForFocusPointOfInterest_ = objc.registerName(
+  "defaultRectForFocusPointOfInterest:",
+);
 late final _sel_defaultStatusForCategory_error_ = objc.registerName(
   "defaultStatusForCategory:error:",
 );
@@ -9380,11 +16624,32 @@ late final _sel_delete_ = objc.registerName("delete:");
 late final _sel_destinationOfSymbolicLinkAtPath_error_ = objc.registerName(
   "destinationOfSymbolicLinkAtPath:error:",
 );
+late final _sel_deviceType = objc.registerName("deviceType");
+late final _sel_deviceWhiteBalanceGains = objc.registerName(
+  "deviceWhiteBalanceGains",
+);
+late final _sel_deviceWhiteBalanceGainsForChromaticityValues_ = objc
+    .registerName("deviceWhiteBalanceGainsForChromaticityValues:");
+late final _sel_deviceWhiteBalanceGainsForTemperatureAndTintValues_ = objc
+    .registerName("deviceWhiteBalanceGainsForTemperatureAndTintValues:");
+late final _sel_deviceWithUniqueID_ = objc.registerName("deviceWithUniqueID:");
+late final _sel_devices = objc.registerName("devices");
+late final _sel_devicesWithMediaType_ = objc.registerName(
+  "devicesWithMediaType:",
+);
 late final _sel_directoryContentsAtPath_ = objc.registerName(
   "directoryContentsAtPath:",
 );
 late final _sel_displayNameAtPath_ = objc.registerName("displayNameAtPath:");
+late final _sel_displayVideoZoomFactorMultiplier = objc.registerName(
+  "displayVideoZoomFactorMultiplier",
+);
+late final _sel_dualCameraSwitchOverVideoZoomFactor = objc.registerName(
+  "dualCameraSwitchOverVideoZoomFactor",
+);
 late final _sel_duplicate_ = objc.registerName("duplicate:");
+late final _sel_dynamicAspectRatio = objc.registerName("dynamicAspectRatio");
+late final _sel_dynamicDimensions = objc.registerName("dynamicDimensions");
 late final _sel_editingInteractionConfiguration = objc.registerName(
   "editingInteractionConfiguration",
 );
@@ -9410,8 +16675,26 @@ late final _sel_evictUbiquitousItemAtURL_error_ = objc.registerName(
   "evictUbiquitousItemAtURL:error:",
 );
 late final _sel_export_ = objc.registerName("export:");
+late final _sel_exposureDuration = objc.registerName("exposureDuration");
+late final _sel_exposureMode = objc.registerName("exposureMode");
+late final _sel_exposurePointOfInterest = objc.registerName(
+  "exposurePointOfInterest",
+);
+late final _sel_exposureRectOfInterest = objc.registerName(
+  "exposureRectOfInterest",
+);
+late final _sel_exposureTargetBias = objc.registerName("exposureTargetBias");
+late final _sel_exposureTargetOffset = objc.registerName(
+  "exposureTargetOffset",
+);
 late final _sel_extendStateRestoration = objc.registerName(
   "extendStateRestoration",
+);
+late final _sel_extrinsicMatrixFromDevice_toDevice_ = objc.registerName(
+  "extrinsicMatrixFromDevice:toDevice:",
+);
+late final _sel_fallbackPrimaryConstituentDevices = objc.registerName(
+  "fallbackPrimaryConstituentDevices",
 );
 late final _sel_fetchLatestRemoteVersionOfItemAtURL_completionHandler_ = objc
     .registerName("fetchLatestRemoteVersionOfItemAtURL:completionHandler:");
@@ -9432,12 +16715,25 @@ late final _sel_findAndReplace_ = objc.registerName("findAndReplace:");
 late final _sel_findNext_ = objc.registerName("findNext:");
 late final _sel_findPrevious_ = objc.registerName("findPrevious:");
 late final _sel_find_ = objc.registerName("find:");
+late final _sel_flashMode = objc.registerName("flashMode");
+late final _sel_focusMode = objc.registerName("focusMode");
+late final _sel_focusPointOfInterest = objc.registerName(
+  "focusPointOfInterest",
+);
+late final _sel_focusRectOfInterest = objc.registerName("focusRectOfInterest");
+late final _sel_formats = objc.registerName("formats");
 late final _sel_getFileProviderServicesForItemAtURL_completionHandler_ = objc
     .registerName("getFileProviderServicesForItemAtURL:completionHandler:");
 late final _sel_getRelationship_ofDirectoryAtURL_toItemAtURL_error_ = objc
     .registerName("getRelationship:ofDirectoryAtURL:toItemAtURL:error:");
 late final _sel_getRelationship_ofDirectory_inDomain_toItemAtURL_error_ = objc
     .registerName("getRelationship:ofDirectory:inDomain:toItemAtURL:error:");
+late final _sel_grayWorldDeviceWhiteBalanceGains = objc.registerName(
+  "grayWorldDeviceWhiteBalanceGains",
+);
+late final _sel_hasFlash = objc.registerName("hasFlash");
+late final _sel_hasMediaType_ = objc.registerName("hasMediaType:");
+late final _sel_hasTorch = objc.registerName("hasTorch");
 late final _sel_homeDirectoryForCurrentUser = objc.registerName(
   "homeDirectoryForCurrentUser",
 );
@@ -9455,31 +16751,123 @@ late final _sel_inputAccessoryViewController = objc.registerName(
   "inputAccessoryViewController",
 );
 late final _sel_inputAssistantItem = objc.registerName("inputAssistantItem");
+late final _sel_inputSources = objc.registerName("inputSources");
 late final _sel_inputView = objc.registerName("inputView");
 late final _sel_inputViewController = objc.registerName("inputViewController");
+late final _sel_isAdjustingExposure = objc.registerName("isAdjustingExposure");
+late final _sel_isAdjustingFocus = objc.registerName("isAdjustingFocus");
+late final _sel_isAdjustingWhiteBalance = objc.registerName(
+  "isAdjustingWhiteBalance",
+);
+late final _sel_isAutoFocusRangeRestrictionSupported = objc.registerName(
+  "isAutoFocusRangeRestrictionSupported",
+);
+late final _sel_isAutoVideoFrameRateEnabled = objc.registerName(
+  "isAutoVideoFrameRateEnabled",
+);
+late final _sel_isBackgroundReplacementActive = objc.registerName(
+  "isBackgroundReplacementActive",
+);
+late final _sel_isBackgroundReplacementEnabled = objc.registerName(
+  "isBackgroundReplacementEnabled",
+);
 late final _sel_isBatteryMonitoringEnabled = objc.registerName(
   "isBatteryMonitoringEnabled",
 );
+late final _sel_isCameraLensSmudgeDetectionEnabled = objc.registerName(
+  "isCameraLensSmudgeDetectionEnabled",
+);
+late final _sel_isCenterStageActive = objc.registerName("isCenterStageActive");
+late final _sel_isCenterStageEnabled = objc.registerName(
+  "isCenterStageEnabled",
+);
+late final _sel_isCenterStageRectOfInterestSupported = objc.registerName(
+  "isCenterStageRectOfInterestSupported",
+);
+late final _sel_isConnected = objc.registerName("isConnected");
+late final _sel_isContinuityCamera = objc.registerName("isContinuityCamera");
 late final _sel_isDeletableFileAtPath_ = objc.registerName(
   "isDeletableFileAtPath:",
 );
+late final _sel_isEdgeLightActive = objc.registerName("isEdgeLightActive");
+late final _sel_isEdgeLightEnabled = objc.registerName("isEdgeLightEnabled");
 late final _sel_isExecutableFileAtPath_ = objc.registerName(
   "isExecutableFileAtPath:",
 );
+late final _sel_isExposureModeSupported_ = objc.registerName(
+  "isExposureModeSupported:",
+);
+late final _sel_isExposurePointOfInterestSupported = objc.registerName(
+  "isExposurePointOfInterestSupported",
+);
+late final _sel_isExposureRectOfInterestSupported = objc.registerName(
+  "isExposureRectOfInterestSupported",
+);
+late final _sel_isFaceDrivenAutoExposureEnabled = objc.registerName(
+  "isFaceDrivenAutoExposureEnabled",
+);
+late final _sel_isFaceDrivenAutoFocusEnabled = objc.registerName(
+  "isFaceDrivenAutoFocusEnabled",
+);
 late final _sel_isFirstResponder = objc.registerName("isFirstResponder");
+late final _sel_isFlashActive = objc.registerName("isFlashActive");
+late final _sel_isFlashAvailable = objc.registerName("isFlashAvailable");
+late final _sel_isFlashModeSupported_ = objc.registerName(
+  "isFlashModeSupported:",
+);
+late final _sel_isFocusModeSupported_ = objc.registerName(
+  "isFocusModeSupported:",
+);
+late final _sel_isFocusPointOfInterestSupported = objc.registerName(
+  "isFocusPointOfInterestSupported",
+);
+late final _sel_isFocusRectOfInterestSupported = objc.registerName(
+  "isFocusRectOfInterestSupported",
+);
+late final _sel_isFollowingExternalSyncDevice = objc.registerName(
+  "isFollowingExternalSyncDevice",
+);
 late final _sel_isGeneratingDeviceOrientationNotifications = objc.registerName(
   "isGeneratingDeviceOrientationNotifications",
+);
+late final _sel_isGeometricDistortionCorrectionEnabled = objc.registerName(
+  "isGeometricDistortionCorrectionEnabled",
+);
+late final _sel_isGeometricDistortionCorrectionSupported = objc.registerName(
+  "isGeometricDistortionCorrectionSupported",
+);
+late final _sel_isGlobalToneMappingEnabled = objc.registerName(
+  "isGlobalToneMappingEnabled",
 );
 late final _sel_isIdleTimerDisabled = objc.registerName("isIdleTimerDisabled");
 late final _sel_isIgnoringInteractionEvents = objc.registerName(
   "isIgnoringInteractionEvents",
 );
+late final _sel_isInUseByAnotherApplication = objc.registerName(
+  "isInUseByAnotherApplication",
+);
 late final _sel_isKindOfClass_ = objc.registerName("isKindOfClass:");
+late final _sel_isLockingFocusWithCustomLensPositionSupported = objc
+    .registerName("isLockingFocusWithCustomLensPositionSupported");
+late final _sel_isLockingWhiteBalanceWithCustomDeviceGainsSupported = objc
+    .registerName("isLockingWhiteBalanceWithCustomDeviceGainsSupported");
+late final _sel_isLowLightBoostEnabled = objc.registerName(
+  "isLowLightBoostEnabled",
+);
+late final _sel_isLowLightBoostSupported = objc.registerName(
+  "isLowLightBoostSupported",
+);
 late final _sel_isMultitaskingSupported = objc.registerName(
   "isMultitaskingSupported",
 );
 late final _sel_isNetworkActivityIndicatorVisible = objc.registerName(
   "isNetworkActivityIndicatorVisible",
+);
+late final _sel_isPortraitEffectActive = objc.registerName(
+  "isPortraitEffectActive",
+);
+late final _sel_isPortraitEffectEnabled = objc.registerName(
+  "isPortraitEffectEnabled",
 );
 late final _sel_isProtectedDataAvailable = objc.registerName(
   "isProtectedDataAvailable",
@@ -9490,35 +16878,100 @@ late final _sel_isProximityMonitoringEnabled = objc.registerName(
 late final _sel_isProximitySensingEnabled = objc.registerName(
   "isProximitySensingEnabled",
 );
+late final _sel_isRampingVideoZoom = objc.registerName("isRampingVideoZoom");
 late final _sel_isReadableFileAtPath_ = objc.registerName(
   "isReadableFileAtPath:",
 );
 late final _sel_isRegisteredForRemoteNotifications = objc.registerName(
   "isRegisteredForRemoteNotifications",
 );
+late final _sel_isSmoothAutoFocusEnabled = objc.registerName(
+  "isSmoothAutoFocusEnabled",
+);
+late final _sel_isSmoothAutoFocusSupported = objc.registerName(
+  "isSmoothAutoFocusSupported",
+);
 late final _sel_isStatusBarHidden = objc.registerName("isStatusBarHidden");
+late final _sel_isStudioLightActive = objc.registerName("isStudioLightActive");
+late final _sel_isStudioLightEnabled = objc.registerName(
+  "isStudioLightEnabled",
+);
+late final _sel_isSubjectAreaChangeMonitoringEnabled = objc.registerName(
+  "isSubjectAreaChangeMonitoringEnabled",
+);
+late final _sel_isSuspended = objc.registerName("isSuspended");
+late final _sel_isTorchActive = objc.registerName("isTorchActive");
+late final _sel_isTorchAvailable = objc.registerName("isTorchAvailable");
+late final _sel_isTorchModeSupported_ = objc.registerName(
+  "isTorchModeSupported:",
+);
 late final _sel_isUbiquitousItemAtURL_ = objc.registerName(
   "isUbiquitousItemAtURL:",
+);
+late final _sel_isVideoFrameDurationLocked = objc.registerName(
+  "isVideoFrameDurationLocked",
+);
+late final _sel_isVideoHDREnabled = objc.registerName("isVideoHDREnabled");
+late final _sel_isVirtualDevice = objc.registerName("isVirtualDevice");
+late final _sel_isWhiteBalanceModeSupported_ = objc.registerName(
+  "isWhiteBalanceModeSupported:",
 );
 late final _sel_isWritableFileAtPath_ = objc.registerName(
   "isWritableFileAtPath:",
 );
 late final _sel_keyCommands = objc.registerName("keyCommands");
 late final _sel_keyWindow = objc.registerName("keyWindow");
+late final _sel_lensAperture = objc.registerName("lensAperture");
+late final _sel_lensPosition = objc.registerName("lensPosition");
 late final _sel_linkItemAtPath_toPath_error_ = objc.registerName(
   "linkItemAtPath:toPath:error:",
 );
 late final _sel_linkItemAtURL_toURL_error_ = objc.registerName(
   "linkItemAtURL:toURL:error:",
 );
+late final _sel_linkedDevices = objc.registerName("linkedDevices");
 late final _sel_localizedModel = objc.registerName("localizedModel");
+late final _sel_localizedName = objc.registerName("localizedName");
+late final _sel_lockForConfiguration_ = objc.registerName(
+  "lockForConfiguration:",
+);
 late final _sel_makeTextWritingDirectionLeftToRight_ = objc.registerName(
   "makeTextWritingDirectionLeftToRight:",
 );
 late final _sel_makeTextWritingDirectionRightToLeft_ = objc.registerName(
   "makeTextWritingDirectionRightToLeft:",
 );
+late final _sel_manufacturer = objc.registerName("manufacturer");
+late final _sel_maxAvailableVideoZoomFactor = objc.registerName(
+  "maxAvailableVideoZoomFactor",
+);
+late final _sel_maxExposureTargetBias = objc.registerName(
+  "maxExposureTargetBias",
+);
+late final _sel_maxWhiteBalanceGain = objc.registerName("maxWhiteBalanceGain");
+late final _sel_minAvailableVideoZoomFactor = objc.registerName(
+  "minAvailableVideoZoomFactor",
+);
+late final _sel_minExposureRectOfInterestSize = objc.registerName(
+  "minExposureRectOfInterestSize",
+);
+late final _sel_minExposureTargetBias = objc.registerName(
+  "minExposureTargetBias",
+);
+late final _sel_minFocusRectOfInterestSize = objc.registerName(
+  "minFocusRectOfInterestSize",
+);
+late final _sel_minSupportedExternalSyncFrameDuration = objc.registerName(
+  "minSupportedExternalSyncFrameDuration",
+);
+late final _sel_minSupportedLockedVideoFrameDuration = objc.registerName(
+  "minSupportedLockedVideoFrameDuration",
+);
+late final _sel_minimumFocusDistance = objc.registerName(
+  "minimumFocusDistance",
+);
 late final _sel_model = objc.registerName("model");
+late final _sel_modelID = objc.registerName("modelID");
 late final _sel_motionBegan_withEvent_ = objc.registerName(
   "motionBegan:withEvent:",
 );
@@ -9541,6 +16994,9 @@ late final _sel_name = objc.registerName("name");
 late final _sel_new = objc.registerName("new");
 late final _sel_newFromPasteboard_ = objc.registerName("newFromPasteboard:");
 late final _sel_nextResponder = objc.registerName("nextResponder");
+late final _sel_nominalFocalLengthIn35mmFilm = objc.registerName(
+  "nominalFocalLengthIn35mmFilm",
+);
 late final _sel_openSessions = objc.registerName("openSessions");
 late final _sel_openURL_ = objc.registerName("openURL:");
 late final _sel_openURL_options_completionHandler_ = objc.registerName(
@@ -9559,9 +17015,16 @@ late final _sel_pathContentOfSymbolicLinkAtPath_ = objc.registerName(
 late final _sel_pauseSyncForUbiquitousItemAtURL_completionHandler_ = objc
     .registerName("pauseSyncForUbiquitousItemAtURL:completionHandler:");
 late final _sel_performClose_ = objc.registerName("performClose:");
+late final _sel_performEffectForReaction_ = objc.registerName(
+  "performEffectForReaction:",
+);
 late final _sel_playInputClick = objc.registerName("playInputClick");
+late final _sel_position = objc.registerName("position");
 late final _sel_preferredContentSizeCategory = objc.registerName(
   "preferredContentSizeCategory",
+);
+late final _sel_preferredMicrophoneMode = objc.registerName(
+  "preferredMicrophoneMode",
 );
 late final _sel_presentLocalNotificationNow_ = objc.registerName(
   "presentLocalNotificationNow:",
@@ -9581,11 +17044,30 @@ late final _sel_pressesChanged_withEvent_ = objc.registerName(
 late final _sel_pressesEnded_withEvent_ = objc.registerName(
   "pressesEnded:withEvent:",
 );
+late final _sel_primaryConstituentDeviceRestrictedSwitchingBehaviorConditions =
+    objc.registerName(
+      "primaryConstituentDeviceRestrictedSwitchingBehaviorConditions",
+    );
+late final _sel_primaryConstituentDeviceSwitchingBehavior = objc.registerName(
+  "primaryConstituentDeviceSwitchingBehavior",
+);
 late final _sel_print_ = objc.registerName("print:");
 late final _sel_providerForDeferredMenuElement_ = objc.registerName(
   "providerForDeferredMenuElement:",
 );
 late final _sel_proximityState = objc.registerName("proximityState");
+late final _sel_rampToVideoZoomFactor_withRate_ = objc.registerName(
+  "rampToVideoZoomFactor:withRate:",
+);
+late final _sel_reactionEffectGesturesEnabled = objc.registerName(
+  "reactionEffectGesturesEnabled",
+);
+late final _sel_reactionEffectsEnabled = objc.registerName(
+  "reactionEffectsEnabled",
+);
+late final _sel_reactionEffectsInProgress = objc.registerName(
+  "reactionEffectsInProgress",
+);
 late final _sel_registerForRemoteNotificationTypes_ = objc.registerName(
   "registerForRemoteNotificationTypes:",
 );
@@ -9612,6 +17094,8 @@ late final _sel_replaceItemAtURL_withItemAtURL_backupItemName_options_resultingI
     objc.registerName(
       "replaceItemAtURL:withItemAtURL:backupItemName:options:resultingItemURL:error:",
     );
+late final _sel_requestAccessForMediaType_completionHandler_ = objc
+    .registerName("requestAccessForMediaType:completionHandler:");
 late final _sel_requestSceneSessionActivation_userActivity_options_errorHandler_ =
     objc.registerName(
       "requestSceneSessionActivation:userActivity:options:errorHandler:",
@@ -9643,6 +17127,28 @@ late final _sel_sendAction_to_from_forEvent_ = objc.registerName(
   "sendAction:to:from:forEvent:",
 );
 late final _sel_sendEvent_ = objc.registerName("sendEvent:");
+late final _sel_setActiveColorSpace_ = objc.registerName(
+  "setActiveColorSpace:",
+);
+late final _sel_setActiveDepthDataFormat_ = objc.registerName(
+  "setActiveDepthDataFormat:",
+);
+late final _sel_setActiveDepthDataMinFrameDuration_ = objc.registerName(
+  "setActiveDepthDataMinFrameDuration:",
+);
+late final _sel_setActiveFormat_ = objc.registerName("setActiveFormat:");
+late final _sel_setActiveInputSource_ = objc.registerName(
+  "setActiveInputSource:",
+);
+late final _sel_setActiveMaxExposureDuration_ = objc.registerName(
+  "setActiveMaxExposureDuration:",
+);
+late final _sel_setActiveVideoMaxFrameDuration_ = objc.registerName(
+  "setActiveVideoMaxFrameDuration:",
+);
+late final _sel_setActiveVideoMinFrameDuration_ = objc.registerName(
+  "setActiveVideoMinFrameDuration:",
+);
 late final _sel_setAlternateIconName_completionHandler_ = objc.registerName(
   "setAlternateIconName:completionHandler:",
 );
@@ -9655,10 +17161,84 @@ late final _sel_setApplicationSupportsShakeToEdit_ = objc.registerName(
 late final _sel_setAttributes_ofItemAtPath_error_ = objc.registerName(
   "setAttributes:ofItemAtPath:error:",
 );
+late final _sel_setAutoFocusRangeRestriction_ = objc.registerName(
+  "setAutoFocusRangeRestriction:",
+);
+late final _sel_setAutoVideoFrameRateEnabled_ = objc.registerName(
+  "setAutoVideoFrameRateEnabled:",
+);
+late final _sel_setAutomaticallyAdjustsFaceDrivenAutoExposureEnabled_ = objc
+    .registerName("setAutomaticallyAdjustsFaceDrivenAutoExposureEnabled:");
+late final _sel_setAutomaticallyAdjustsFaceDrivenAutoFocusEnabled_ = objc
+    .registerName("setAutomaticallyAdjustsFaceDrivenAutoFocusEnabled:");
+late final _sel_setAutomaticallyAdjustsVideoHDREnabled_ = objc.registerName(
+  "setAutomaticallyAdjustsVideoHDREnabled:",
+);
+late final _sel_setAutomaticallyEnablesLowLightBoostWhenAvailable_ = objc
+    .registerName("setAutomaticallyEnablesLowLightBoostWhenAvailable:");
 late final _sel_setBatteryMonitoringEnabled_ = objc.registerName(
   "setBatteryMonitoringEnabled:",
 );
+late final _sel_setCameraLensSmudgeDetectionEnabled_detectionInterval_ = objc
+    .registerName("setCameraLensSmudgeDetectionEnabled:detectionInterval:");
+late final _sel_setCenterStageControlMode_ = objc.registerName(
+  "setCenterStageControlMode:",
+);
+late final _sel_setCenterStageEnabled_ = objc.registerName(
+  "setCenterStageEnabled:",
+);
+late final _sel_setCenterStageRectOfInterest_ = objc.registerName(
+  "setCenterStageRectOfInterest:",
+);
+late final _sel_setCinematicVideoFixedFocusAtPoint_focusMode_ = objc
+    .registerName("setCinematicVideoFixedFocusAtPoint:focusMode:");
+late final _sel_setCinematicVideoTrackingFocusAtPoint_focusMode_ = objc
+    .registerName("setCinematicVideoTrackingFocusAtPoint:focusMode:");
+late final _sel_setCinematicVideoTrackingFocusWithDetectedObjectID_focusMode_ =
+    objc.registerName(
+      "setCinematicVideoTrackingFocusWithDetectedObjectID:focusMode:",
+    );
 late final _sel_setDelegate_ = objc.registerName("setDelegate:");
+late final _sel_setDynamicAspectRatio_completionHandler_ = objc.registerName(
+  "setDynamicAspectRatio:completionHandler:",
+);
+late final _sel_setExposureModeCustomWithDuration_ISO_completionHandler_ = objc
+    .registerName("setExposureModeCustomWithDuration:ISO:completionHandler:");
+late final _sel_setExposureMode_ = objc.registerName("setExposureMode:");
+late final _sel_setExposurePointOfInterest_ = objc.registerName(
+  "setExposurePointOfInterest:",
+);
+late final _sel_setExposureRectOfInterest_ = objc.registerName(
+  "setExposureRectOfInterest:",
+);
+late final _sel_setExposureTargetBias_completionHandler_ = objc.registerName(
+  "setExposureTargetBias:completionHandler:",
+);
+late final _sel_setFaceDrivenAutoExposureEnabled_ = objc.registerName(
+  "setFaceDrivenAutoExposureEnabled:",
+);
+late final _sel_setFaceDrivenAutoFocusEnabled_ = objc.registerName(
+  "setFaceDrivenAutoFocusEnabled:",
+);
+late final _sel_setFallbackPrimaryConstituentDevices_ = objc.registerName(
+  "setFallbackPrimaryConstituentDevices:",
+);
+late final _sel_setFlashMode_ = objc.registerName("setFlashMode:");
+late final _sel_setFocusModeLockedWithLensPosition_completionHandler_ = objc
+    .registerName("setFocusModeLockedWithLensPosition:completionHandler:");
+late final _sel_setFocusMode_ = objc.registerName("setFocusMode:");
+late final _sel_setFocusPointOfInterest_ = objc.registerName(
+  "setFocusPointOfInterest:",
+);
+late final _sel_setFocusRectOfInterest_ = objc.registerName(
+  "setFocusRectOfInterest:",
+);
+late final _sel_setGeometricDistortionCorrectionEnabled_ = objc.registerName(
+  "setGeometricDistortionCorrectionEnabled:",
+);
+late final _sel_setGlobalToneMappingEnabled_ = objc.registerName(
+  "setGlobalToneMappingEnabled:",
+);
 late final _sel_setIdleTimerDisabled_ = objc.registerName(
   "setIdleTimerDisabled:",
 );
@@ -9680,6 +17260,10 @@ late final _sel_setPasteConfiguration_ = objc.registerName(
 late final _sel_setPreservationPriority_forTags_ = objc.registerName(
   "setPreservationPriority:forTags:",
 );
+late final _sel_setPrimaryConstituentDeviceSwitchingBehavior_restrictedSwitchingBehaviorConditions_ =
+    objc.registerName(
+      "setPrimaryConstituentDeviceSwitchingBehavior:restrictedSwitchingBehaviorConditions:",
+    );
 late final _sel_setProximityMonitoringEnabled_ = objc.registerName(
   "setProximityMonitoringEnabled:",
 );
@@ -9690,6 +17274,9 @@ late final _sel_setScheduledLocalNotifications_ = objc.registerName(
   "setScheduledLocalNotifications:",
 );
 late final _sel_setShortcutItems_ = objc.registerName("setShortcutItems:");
+late final _sel_setSmoothAutoFocusEnabled_ = objc.registerName(
+  "setSmoothAutoFocusEnabled:",
+);
 late final _sel_setStatusBarHidden_ = objc.registerName("setStatusBarHidden:");
 late final _sel_setStatusBarHidden_animated_ = objc.registerName(
   "setStatusBarHidden:animated:",
@@ -9707,12 +17294,45 @@ late final _sel_setStatusBarStyle_ = objc.registerName("setStatusBarStyle:");
 late final _sel_setStatusBarStyle_animated_ = objc.registerName(
   "setStatusBarStyle:animated:",
 );
+late final _sel_setSubjectAreaChangeMonitoringEnabled_ = objc.registerName(
+  "setSubjectAreaChangeMonitoringEnabled:",
+);
+late final _sel_setTorchModeOnWithLevel_error_ = objc.registerName(
+  "setTorchModeOnWithLevel:error:",
+);
+late final _sel_setTorchMode_ = objc.registerName("setTorchMode:");
+late final _sel_setTransportControlsPlaybackMode_speed_ = objc.registerName(
+  "setTransportControlsPlaybackMode:speed:",
+);
 late final _sel_setUbiquitous_itemAtURL_destinationURL_error_ = objc
     .registerName("setUbiquitous:itemAtURL:destinationURL:error:");
 late final _sel_setUserActivity_ = objc.registerName("setUserActivity:");
+late final _sel_setUserPreferredCamera_ = objc.registerName(
+  "setUserPreferredCamera:",
+);
+late final _sel_setVideoHDREnabled_ = objc.registerName("setVideoHDREnabled:");
+late final _sel_setVideoZoomFactor_ = objc.registerName("setVideoZoomFactor:");
+late final _sel_setWhiteBalanceModeLockedWithDeviceWhiteBalanceGains_completionHandler_ =
+    objc.registerName(
+      "setWhiteBalanceModeLockedWithDeviceWhiteBalanceGains:completionHandler:",
+    );
+late final _sel_setWhiteBalanceModeLockedWithDeviceWhiteBalanceTemperatureAndTintValues_completionHandler_ =
+    objc.registerName(
+      "setWhiteBalanceModeLockedWithDeviceWhiteBalanceTemperatureAndTintValues:completionHandler:",
+    );
+late final _sel_setWhiteBalanceMode_ = objc.registerName(
+  "setWhiteBalanceMode:",
+);
 late final _sel_sharedApplication = objc.registerName("sharedApplication");
 late final _sel_shortcutItems = objc.registerName("shortcutItems");
+late final _sel_showSystemUserInterface_ = objc.registerName(
+  "showSystemUserInterface:",
+);
 late final _sel_showWritingTools_ = objc.registerName("showWritingTools:");
+late final _sel_smartFramingMonitor = objc.registerName("smartFramingMonitor");
+late final _sel_spatialCaptureDiscomfortReasons = objc.registerName(
+  "spatialCaptureDiscomfortReasons",
+);
 late final _sel_startDownloadingUbiquitousItemAtURL_error_ = objc.registerName(
   "startDownloadingUbiquitousItemAtURL:error:",
 );
@@ -9731,8 +17351,14 @@ late final _sel_subpathsAtPath_ = objc.registerName("subpathsAtPath:");
 late final _sel_subpathsOfDirectoryAtPath_error_ = objc.registerName(
   "subpathsOfDirectoryAtPath:error:",
 );
+late final _sel_supportedFallbackPrimaryConstituentDevices = objc.registerName(
+  "supportedFallbackPrimaryConstituentDevices",
+);
 late final _sel_supportedInterfaceOrientationsForWindow_ = objc.registerName(
   "supportedInterfaceOrientationsForWindow:",
+);
+late final _sel_supportsAVCaptureSessionPreset_ = objc.registerName(
+  "supportsAVCaptureSessionPreset:",
 );
 late final _sel_supportsAlternateIcons = objc.registerName(
   "supportsAlternateIcons",
@@ -9741,10 +17367,16 @@ late final _sel_supportsMultipleScenes = objc.registerName(
   "supportsMultipleScenes",
 );
 late final _sel_systemName = objc.registerName("systemName");
+late final _sel_systemPreferredCamera = objc.registerName(
+  "systemPreferredCamera",
+);
+late final _sel_systemPressureState = objc.registerName("systemPressureState");
 late final _sel_systemVersion = objc.registerName("systemVersion");
 late final _sel_targetForAction_withSender_ = objc.registerName(
   "targetForAction:withSender:",
 );
+late final _sel_temperatureAndTintValuesForDeviceWhiteBalanceGains_ = objc
+    .registerName("temperatureAndTintValuesForDeviceWhiteBalanceGains:");
 late final _sel_temporaryDirectory = objc.registerName("temporaryDirectory");
 late final _sel_textInputContextIdentifier = objc.registerName(
   "textInputContextIdentifier",
@@ -9755,6 +17387,8 @@ late final _sel_toggleInspector_ = objc.registerName("toggleInspector:");
 late final _sel_toggleItalics_ = objc.registerName("toggleItalics:");
 late final _sel_toggleSidebar_ = objc.registerName("toggleSidebar:");
 late final _sel_toggleUnderline_ = objc.registerName("toggleUnderline:");
+late final _sel_torchLevel = objc.registerName("torchLevel");
+late final _sel_torchMode = objc.registerName("torchMode");
 late final _sel_touchesBegan_withEvent_ = objc.registerName(
   "touchesBegan:withEvent:",
 );
@@ -9770,6 +17404,16 @@ late final _sel_touchesEstimatedPropertiesUpdated_ = objc.registerName(
 late final _sel_touchesMoved_withEvent_ = objc.registerName(
   "touchesMoved:withEvent:",
 );
+late final _sel_transportControlsPlaybackMode = objc.registerName(
+  "transportControlsPlaybackMode",
+);
+late final _sel_transportControlsSpeed = objc.registerName(
+  "transportControlsSpeed",
+);
+late final _sel_transportControlsSupported = objc.registerName(
+  "transportControlsSupported",
+);
+late final _sel_transportType = objc.registerName("transportType");
 late final _sel_trashItemAtURL_resultingItemURL_error_ = objc.registerName(
   "trashItemAtURL:resultingItemURL:error:",
 );
@@ -9777,6 +17421,10 @@ late final _sel_ubiquityIdentityToken = objc.registerName(
   "ubiquityIdentityToken",
 );
 late final _sel_undoManager = objc.registerName("undoManager");
+late final _sel_uniqueID = objc.registerName("uniqueID");
+late final _sel_unlockForConfiguration = objc.registerName(
+  "unlockForConfiguration",
+);
 late final _sel_unmountVolumeAtURL_options_completionHandler_ = objc
     .registerName("unmountVolumeAtURL:options:completionHandler:");
 late final _sel_unregisterForRemoteNotifications = objc.registerName(
@@ -9800,7 +17448,13 @@ late final _sel_userInterfaceIdiom = objc.registerName("userInterfaceIdiom");
 late final _sel_userInterfaceLayoutDirection = objc.registerName(
   "userInterfaceLayoutDirection",
 );
+late final _sel_userPreferredCamera = objc.registerName("userPreferredCamera");
 late final _sel_validateCommand_ = objc.registerName("validateCommand:");
+late final _sel_videoZoomFactor = objc.registerName("videoZoomFactor");
+late final _sel_virtualDeviceSwitchOverVideoZoomFactors = objc.registerName(
+  "virtualDeviceSwitchOverVideoZoomFactors",
+);
+late final _sel_whiteBalanceMode = objc.registerName("whiteBalanceMode");
 late final _sel_windows = objc.registerName("windows");
 typedef instancetype = ffi.Pointer<objc.ObjCObjectImpl>;
 typedef Dartinstancetype = objc.ObjCObject;

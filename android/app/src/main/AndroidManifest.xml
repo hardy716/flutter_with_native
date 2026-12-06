@@ -1,4 +1,13 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 기능 #7 권한 요청.
+
+         매니페스트에 선언하지 않은 권한은 checkSelfPermission 이 항상
+         DENIED 를 돌려주고 requestPermissions 는 다이얼로그조차 띄우지
+         않는다. MethodChannel 이냐 Direct Native Interop 이냐와 무관한
+         매니페스트 차원의 요구사항이다 — 기능 #4 의 <queries> 와 같은
+         성격이다. permission_handler 도 같은 선언을 요구한다. -->
+    <uses-permission android:name="android.permission.CAMERA"/>
+
     <application
         android:label="flutter_with_native"
         android:name="${applicationName}"

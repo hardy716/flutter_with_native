@@ -6,6 +6,7 @@ import 'features/f03_app_paths/app_paths_page.dart';
 import 'features/f04_url_launcher/url_launcher_page.dart';
 import 'features/f05_key_value_store/key_value_store_page.dart';
 import 'features/f06_secure_storage/secure_storage_page.dart';
+import 'features/f07_permissions/permissions_page.dart';
 
 void main() {
   runApp(const FlutterWithNativeApp());
@@ -62,6 +63,11 @@ class FeatureListPage extends StatelessWidget {
         title: SecureStoragePage.routeTitle,
         subtitle: 'Top-down · Keystore / Keychain (@async)',
         build: (_) => const SecureStoragePage(),
+      ),
+      (
+        title: PermissionsPage.routeTitle,
+        subtitle: 'Bottom-up 한계 · Activity 콜백을 잡을 수 없다',
+        build: (_) => const PermissionsPage(),
       ),
     ];
 

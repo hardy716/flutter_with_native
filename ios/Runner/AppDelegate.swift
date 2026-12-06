@@ -29,5 +29,10 @@ import UIKit
     if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "KeyValueStoreApi") {
       KeyValueStoreApiSetup.register(api: KeyValueStoreImpl(), registrar: registrar)
     }
+
+    // 기능 #6 — Pigeon Native Interop, @async (async throws) 구현
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "SecureStorageApi") {
+      SecureStorageApiSetup.register(api: SecureStorageImpl(), registrar: registrar)
+    }
   }
 }

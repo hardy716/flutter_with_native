@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""ios/Runner/ 에 추가한 소스 파일을 Xcode 프로젝트에 등록한다.
+"""Xcode 프로젝트(ios/Runner.xcodeproj)에 소스 파일을 등록한다.
+
+경로는 ios/Runner/ 기준 상대 경로다. 상위로 올라가는 경로도 된다
+(예: ../Runner_objc_gen/SecureStorage.g.m).
 
 Flutter 의 iOS 템플릿은 아직 PBXFileSystemSynchronizedRootGroup 을 쓰지 않아서,
 디렉터리에 파일을 넣어도 자동으로 빌드에 포함되지 않는다. project.pbxproj 의
@@ -49,7 +52,8 @@ def add(source: str, text: str) -> str:
             rf"^\t\t[0-9A-F]{{24}} /\* {ANCHOR} \*/ = \{{isa = PBXFileReference.*$",
             f'\n\t\t{file_ref} /* {source} */ = {{isa = PBXFileReference; '
             f"fileEncoding = 4; lastKnownFileType = {file_type}; "
-            f'path = {source}; sourceTree = "<group>"; }};',
+            f'name = {pathlib.Path(source).name}; path = {source}; '
+            f'sourceTree = "<group>"; }};',
         ),
         # 2) PBXBuildFile
         (

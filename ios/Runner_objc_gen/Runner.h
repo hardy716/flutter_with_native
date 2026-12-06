@@ -304,34 +304,31 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 #if defined(__OBJC__)
 
 @class NSString;
-@class PigeonError;
+@class SecureStoragePigeonError;
 @class NSNumber;
-@class NSData;
-/// Generated setup class from Pigeon to register implemented KeyValueStoreApi classes.
-SWIFT_CLASS("_TtC6Runner21KeyValueStoreApiSetup")
-@interface KeyValueStoreApiSetup : NSObject
+/// Generated setup class from Pigeon to register implemented SecureStorageApi classes.
+SWIFT_CLASS("_TtC6Runner21SecureStorageApiSetup")
+@interface SecureStorageApiSetup : NSObject
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 /// Returns the instance generated Dart code should use for <code>name</code> (or the default
 /// instance).
 /// Prefers the most recent registration whose engine key is <code>engineId</code>, then
 /// <code>affinityKey</code>, then the most recent registration. <code>Int64.min</code> means unknown.
-+ (KeyValueStoreApiSetup * _Nullable)pigeonResolveInstanceWithEngineId:(int64_t)engineId affinityKey:(int64_t)affinityKey name:(NSString * _Nonnull)name SWIFT_WARN_UNUSED_RESULT;
++ (SecureStorageApiSetup * _Nullable)pigeonResolveInstanceWithEngineId:(int64_t)engineId affinityKey:(int64_t)affinityKey name:(NSString * _Nonnull)name SWIFT_WARN_UNUSED_RESULT;
 /// Returns the engine key <code>instance</code> was registered with, or <code>Int64.min</code> if unknown.
-+ (int64_t)pigeonEngineKeyOf:(KeyValueStoreApiSetup * _Nonnull)instance SWIFT_WARN_UNUSED_RESULT;
-/// 값을 저장한다.
-- (void)setStringWithKey:(NSString * _Nonnull)keyArg value:(NSString * _Nonnull)valueArg wrappedError:(PigeonError * _Nonnull)wrappedError;
-/// 값을 읽는다. 없으면 null.
-- (NSString * _Nullable)getStringWithKey:(NSString * _Nonnull)keyArg wrappedError:(PigeonError * _Nonnull)wrappedError SWIFT_WARN_UNUSED_RESULT;
++ (int64_t)pigeonEngineKeyOf:(SecureStorageApiSetup * _Nonnull)instance SWIFT_WARN_UNUSED_RESULT;
+/// 값을 암호화해 저장한다.
+- (void)writeWithKey:(NSString * _Nonnull)keyArg value:(NSString * _Nonnull)valueArg wrappedError:(SecureStoragePigeonError * _Nonnull)wrappedError completionHandler:(void (^ _Nonnull)(void))completionHandler;
+/// 값을 복호화해 읽는다. 없으면 null.
+- (void)readWithKey:(NSString * _Nonnull)keyArg wrappedError:(SecureStoragePigeonError * _Nonnull)wrappedError completionHandler:(void (^ _Nonnull)(NSString * _Nullable))completionHandler;
 /// 키를 지운다. 없던 키면 false.
-- (NSNumber * _Nullable)removeWithKey:(NSString * _Nonnull)keyArg wrappedError:(PigeonError * _Nonnull)wrappedError SWIFT_WARN_UNUSED_RESULT;
-/// 저장된 키 전체.
-- (NSData * _Nullable)keysWithWrappedError:(PigeonError * _Nonnull)wrappedError SWIFT_WARN_UNUSED_RESULT;
-/// 전부 지운다. 지운 개수를 돌려준다.
-- (NSNumber * _Nullable)clearWithWrappedError:(PigeonError * _Nonnull)wrappedError SWIFT_WARN_UNUSED_RESULT;
+- (void)deleteWithKey:(NSString * _Nonnull)keyArg wrappedError:(SecureStoragePigeonError * _Nonnull)wrappedError completionHandler:(void (^ _Nonnull)(NSNumber * _Nullable))completionHandler;
+/// 이 앱이 저장한 항목을 전부 지운다. 지운 개수를 돌려준다.
+- (void)deleteAllWithWrappedError:(SecureStoragePigeonError * _Nonnull)wrappedError completionHandler:(void (^ _Nonnull)(NSNumber * _Nullable))completionHandler;
 @end
 
-SWIFT_CLASS("_TtC6Runner26KeyValueStoreNumberWrapper")
-@interface KeyValueStoreNumberWrapper : NSObject <NSCopying>
+SWIFT_CLASS("_TtC6Runner26SecureStorageNumberWrapper")
+@interface SecureStorageNumberWrapper : NSObject <NSCopying>
 - (nonnull instancetype)initWithNumber:(NSNumber * _Nonnull)number type:(NSInteger)type OBJC_DESIGNATED_INITIALIZER;
 - (id _Nonnull)copyWithZone:(struct _NSZone * _Nullable)zone SWIFT_WARN_UNUSED_RESULT;
 @property (nonatomic, strong) NSNumber * _Nonnull number;
@@ -342,28 +339,29 @@ SWIFT_CLASS("_TtC6Runner26KeyValueStoreNumberWrapper")
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
 
-SWIFT_CLASS("_TtC6Runner31KeyValueStorePigeonInternalNull")
-@interface KeyValueStorePigeonInternalNull : NSObject
-- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
-@end
-
-SWIFT_CLASS("_TtC6Runner28KeyValueStorePigeonTypedData")
-@interface KeyValueStorePigeonTypedData : NSObject
-@property (nonatomic, readonly, strong) NSData * _Nonnull data;
-@property (nonatomic, readonly) NSInteger type;
-- (nonnull instancetype)initWithData:(NSData * _Nonnull)data type:(NSInteger)type OBJC_DESIGNATED_INITIALIZER;
-- (nonnull instancetype)init SWIFT_UNAVAILABLE;
-+ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
-@end
-
 /// Error class for passing custom error details to Dart side.
-SWIFT_CLASS("_TtC6Runner11PigeonError")
-@interface PigeonError : NSObject
+SWIFT_CLASS("_TtC6Runner24SecureStoragePigeonError")
+@interface SecureStoragePigeonError : NSObject
 @property (nonatomic, copy) NSString * _Nullable code;
 @property (nonatomic, copy) NSString * _Nullable message;
 @property (nonatomic, copy) NSString * _Nullable details;
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 - (nonnull instancetype)initWithCode:(NSString * _Nullable)code message:(NSString * _Nullable)message details:(NSString * _Nullable)details OBJC_DESIGNATED_INITIALIZER;
+@end
+
+SWIFT_CLASS("_TtC6Runner31SecureStoragePigeonInternalNull")
+@interface SecureStoragePigeonInternalNull : NSObject
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@end
+
+@class NSData;
+SWIFT_CLASS("_TtC6Runner28SecureStoragePigeonTypedData")
+@interface SecureStoragePigeonTypedData : NSObject
+@property (nonatomic, readonly, strong) NSData * _Nonnull data;
+@property (nonatomic, readonly) NSInteger type;
+- (nonnull instancetype)initWithData:(NSData * _Nonnull)data type:(NSInteger)type OBJC_DESIGNATED_INITIALIZER;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
 
 #endif

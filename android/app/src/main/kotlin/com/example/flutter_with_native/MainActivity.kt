@@ -23,5 +23,11 @@ class MainActivity : FlutterActivity() {
       KeyValueStoreImpl(applicationContext),
       flutterEngine,
     )
+
+    // 기능 #6 — Pigeon Native Interop, @async (suspend) 구현
+    SecureStorageApiRegistrar().register(
+      SecureStorageImpl(applicationContext),
+      flutterEngine,
+    )
   }
 }

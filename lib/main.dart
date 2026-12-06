@@ -1,16 +1,57 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'features/f01_device_info/device_info_page.dart';
+
 void main() {
-  runApp(const MainApp());
+  runApp(const FlutterWithNativeApp());
 }
 
-class MainApp extends StatelessWidget {
-  const MainApp({super.key});
+class FlutterWithNativeApp extends StatelessWidget {
+  const FlutterWithNativeApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
-      home: Scaffold(body: Center(child: Text('Hello World!'))),
+    return MaterialApp(
+      title: 'Flutter ↔ Native',
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
+      ),
+      home: const FeatureListPage(),
+    );
+  }
+}
+
+/// 구현한 기능 목록. 각 항목이 두 방식을 나란히 비교하는 페이지로 이어진다.
+class FeatureListPage extends StatelessWidget {
+  const FeatureListPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final features = <({String title, String subtitle, WidgetBuilder build})>[
+      (
+        title: DeviceInfoPage.routeTitle,
+        subtitle: 'Bottom-up · android.os.Build / UIDevice',
+        build: (_) => const DeviceInfoPage(),
+      ),
+    ];
+
+    return Scaffold(
+      appBar: AppBar(title: const Text('Flutter ↔ Native')),
+      body: ListView.separated(
+        itemCount: features.length,
+        separatorBuilder: (_, _) => const Divider(height: 1),
+        itemBuilder: (context, index) {
+          final feature = features[index];
+          return ListTile(
+            title: Text(feature.title),
+            subtitle: Text(feature.subtitle),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: feature.build),
+            ),
+          );
+        },
+      ),
     );
   }
 }

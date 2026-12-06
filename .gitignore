@@ -46,3 +46,6 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# ffigen/swiftgen 가 생성 중 남기는 임시 오브젝트 파일 (커밋 금지)
+*_objc_gen/*.o

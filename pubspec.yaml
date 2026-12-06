@@ -7,14 +7,22 @@ environment:
   sdk: ^3.14.0
 
 dependencies:
+  ffi: ^2.2.0
   flutter:
     sdk: flutter
+  jni: ^1.2.1
+  jni_flutter: ^1.1.0
   material_ui: ^1.1.0
+  objective_c: ^9.6.4
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
+  jnigen: ^1.1.1
+  ffigen: ^23.0.0
+  integration_test:
+    sdk: flutter
 
 flutter:
   uses-material-design: true

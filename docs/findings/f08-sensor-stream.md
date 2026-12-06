@@ -154,6 +154,18 @@ CoreMotion 은 `startAccelerometerUpdatesToQueue:withHandler:` 블록 방식도
 빠르게 반복 호출하는 것"을 뜻하는 것으로 읽어야 한다. push 형 스트림은
 아직 범위 밖이다.
 
+## 유효기간 — 곧 바뀐다
+
+이 결론은 **Flutter 3.50 / pigeon 30.0.4 시점 기준**이다.
+
+메인테이너가 flutter/packages#13727 "[pigeon] native interop streams"
+(2026-11-19 작성, 55개 파일)를 진행 중이다. 머지되면 Native Interop 에서도
+스트림이 지원되고 이 기능의 전제가 무너진다.
+
+그 PR 이 스트림 콜백에 `$async => true` 를 켜는 것도 확인했다 — 기능 #10
+에서 발견한 문제와 같은 메커니즘이다. 다만 `@FlutterApi` 에는 적용하지
+않아서 #10 의 문제는 그 PR 이후에도 남는다.
+
 ## 누적 상태
 
 - 통합 테스트: 54개, 양 플랫폼 통과

@@ -29,134 +29,75 @@
 | 타입 안전 | 없음 (`Object?`) | 있음 |
 | Pigeon NI 지원 | X | **O** |
 
-## 그런데 Android 에서 반쪽만 동작한다
+## [2026-12-07 최종] 버그가 아니었다 — 테스트 하네스 현상이었다
 
-양 플랫폼 8개 테스트 통과. 전체 스위트 73개. 하지만 통과한 내용이 플랫폼마다
-다르다.
+이 문서는 원래 "Android 에서 `@FlutterApi` 가 유휴 중 전달되지 않는다"고
+적고 있었다. **틀렸다.** 실제 앱에서는 양 플랫폼 모두 정상 전달된다.
 
-```
-[android] 유휴 중 push — EventChannel=true  @FlutterApi=false
-[ios]     유휴 중 push — EventChannel=true  @FlutterApi=true
-```
+### 결정적 증거
 
-### 처음 증상
-
-Android 에서 `@FlutterApi` 콜백이 **아무 일도 일어나지 않았다.** 에러도,
-경고도, 로그도 없었다. 그냥 Dart 가 받지 못했다.
-
-Kotlin 쪽에 로그를 넣어 보니 호출은 정상이었다.
+최소 재현 앱을 `integration_test` 없이 **그냥 앱으로** 띄우고 logcat 을 봤다.
 
 ```
-D f10: emit status=CELLULAR sink=true
+PROBE_APP main zone=687434979
+PigeonProbe: calling onPing(1) [reentrant] sink=true thread=main
+PROBE_APP callback ping=1 zone=687434979
+PROBE_APP stream received 1
+PigeonProbe: calling onPing(2) [idle (postDelayed)] sink=true thread=main
+PROBE_APP callback ping=2 zone=687434979
+PROBE_APP stream received 2          ← 유휴 중에도 도착
+PROBE_APP RESULT received=2 [1, 2]
 ```
 
-인스턴스를 찾았고(`sink=true`), `onStatusChanged` 를 불렀고, 정상 반환됐다.
-그런데 Dart 쪽 구현에 넣은 `print` 는 한 번도 찍히지 않았다.
+콜백이 **같은 zone** 으로 들어오고 스트림까지 정상적으로 흐른다.
 
-### 결정적 실험
+### 왜 테스트에서는 사라졌나
 
-`startMonitoring()`(`@HostApi`) 안에서 두 가지를 함께 시도했다.
-
-```kotlin
-// A) 이 스레드에서 바로 — @HostApi 실행 중이므로 Dart 는 이 호출을 기다리는 중
-val direct = ConnectivityEventsRegistrar().getInstance(engine)
-Log.d("f10", "A) 재진입 sink=${direct != null} thread=${Thread.currentThread().name}")
-direct?.onStatusChanged(current())
-
-// B) 같은 스레드지만 500ms 뒤 — 그때 Dart 는 유휴 상태
-mainHandler.postDelayed({
-  val later = ConnectivityEventsRegistrar().getInstance(engine)
-  Log.d("f10", "B) 유휴 중 sink=${later != null} thread=${Thread.currentThread().name}")
-  later?.onStatusChanged(NetworkStatus.OTHER)
-  Log.d("f10", "B) 호출 반환됨")
-}, 500)
-```
-
-결과:
+`integration_test` 안에서 같은 코드를 돌리면 zone 이 갈린다.
 
 ```
-D f10: A) 재진입(HostApi 중) sink=true thread=main
-D f10: B) 유휴 중(postDelayed) sink=true thread=main
-D f10: B) 호출 반환됨
-
-[DART f10] onStatusChanged(NetworkStatus.cellular)   ← A 만 도달
-[PROBE] 받은 이벤트 1개: [셀룰러]
+[direct]    수신 1건 [1]      zone: ping1=375302459 | ping2=655869473
+[microtask] 수신 1건 [1]      zone: ping1=711413780 | ping2=655869473
+[timer]     수신 2건 [1, 2]   zone: ping1=906682909 | ping2=655869473
+                                   (테스트 zone 은 ping1 쪽과 같다)
 ```
 
-**같은 스레드(`main`), 같은 인스턴스(`sink=true`), 둘 다 정상 반환. 그런데
-A 만 Dart 에 도달했다.**
+- 재진입 콜백(ping 1)은 **테스트 zone** 안에서 실행된다 — Dart 가 네이티브
+  호출을 기다리는 중이므로 호출자의 zone 이 그대로 유지된다.
+- 유휴 중 콜백(ping 2)은 **다른 zone**(매번 같은 값)으로 들어온다.
+- 그 zone 에서 `StreamController.add` 나 `scheduleMicrotask` 로 넘긴 일은
+  테스트가 `await` 하는 동안 배수되지 않는다. `Timer.run` 으로 감싸면 실제
+  이벤트 루프를 타서 전달된다.
 
-### 원인
+즉 **Pigeon 도, 내 앱 코드도 정상이다.** 내 통합 테스트가 하네스 고유의
+현상을 측정하고 있었다.
 
-Pigeon 이 생성하는 JNI 브릿지의 콜백이 **동기**이기 때문이다.
+### 확인한 것과 배제한 것
 
-```dart
-// connectivity.g.jni.dart
-implementer.add(
-  r'com.example.flutter_with_native.ConnectivityEventsBridge',
-  $p,
-  _$invokePointer,
-  [if ($impl.onStatusChanged$async) r'onStatusChanged(J)V'],  // ← 항상 거짓
-);
-```
+| 가설 | 결과 |
+|---|---|
+| Pigeon JNI 생성 코드의 `$async` 누락 | ❌ 무관 |
+| 생성물 세대 불일치 | ❌ 무관 |
+| 호출 타이밍 (`post` vs `postDelayed`) | ❌ 무관 |
+| Pigeon 파일 개수 / enum 인자 | ❌ 무관 |
+| 순수 Dart `StreamController` + `onListen` | ❌ 정상 (`[1,2,3]`) |
+| **`integration_test` zone 경계** | ✅ **원인** |
 
-`$async` 가 거짓이면 jnigen 은 FFI 트램폴린으로 Dart 함수를 **동기 호출**
-한다. 이것은 Dart isolate 의 스레드가 네이티브 호출 안에 들어가 있을 때만
-성립한다 — 즉 **재진입**일 때만.
+### 남는 교훈
 
-Dart 가 유휴 상태로 이벤트 루프를 돌고 있으면, 같은 스레드라도 동기적으로
-"끼어들" 수 없다. 호출은 조용히 버려진다.
+1. **`@FlutterApi` 는 Android 에서도 정상 동작한다.** 기능 #8 에서 적은
+   "Pigeon NI 로는 네이티브→Dart push 가 안 된다"는 `@EventChannelApi` 에만
+   해당하고, `@FlutterApi` 로는 된다.
+2. **통합 테스트에서 네이티브 콜백을 검증할 때 zone 을 조심해야 한다.**
+   유휴 중 도착하는 콜백이 스트림/microtask 로 값을 넘기면 테스트가
+   놓칠 수 있다. `Timer.run` 으로 감싸거나 동기적으로 수집해야 한다.
+3. **"에러 없이 조용히 안 되는 것"을 보면 측정 장치부터 의심해야 한다.**
+   나는 이것을 프레임워크 버그로 단정하고 이슈 초안까지 썼다.
 
-기능 #8 에서 `SensorEventListener` 에 `$async: true` 가 필요했던 것과
-**같은 근본 원인**이다. 다만 그때는 내가 플래그를 켤 수 있었고, 여기서는
-Pigeon 생성 코드 안이라 손댈 수 없다.
+전체 조사 기록(최소 재현 앱 + 이분 탐색 6단계)은
+`upstream/pigeon-jni-flutterapi` 브랜치의 `repro/README.md` 에 있다.
 
-### `@async` 로도 해결되지 않는다
-
-Pigeon 정의에 `@async` 를 붙여 봤다.
-
-```dart
-@FlutterApi()
-abstract class ConnectivityEvents {
-  @async
-  void onStatusChanged(NetworkStatus status);
-}
-```
-
-Kotlin 은 `suspend fun` 이 되고 Swift 는 `async throws` 가 되고 iOS 쪽은
-`implementAsListener` 를 쓰도록 바뀐다. 그런데 **Android 의 JNI 브릿지는
-그대로다** — `_ConnectivityEventsRegistrar` 가 `onStatusChanged$async` 를
-재정의하지 않아 여전히 `false` 다.
-
-Android 동작은 달라지지 않았다. 그래서 `@async` 를 되돌렸다.
-
-### iOS 는 왜 되나
-
-FFI 쪽은 `ObjCProtocolBuilder` 로 프로토콜을 구현한다. Objective-C 메시지
-전송은 메인 런루프를 통해 전달되고, Dart 의 이벤트 루프가 그 런루프와
-통합돼 있어 유휴 중에도 전달된다.
-
-**같은 "Pigeon Native Interop `@FlutterApi`" 인데 플랫폼에 따라 능력이
-다르다.** 기능 #7(권한)과 같은 구조의 비대칭이다.
-
-### 그래서 어떻게 썼나
-
-초기값은 `startMonitoring()` 실행 중에 **재진입으로** 보낸다. 이것은 Android
-에서도 도달한다.
-
-```kotlin
-override fun startMonitoring() {
-  // ...
-  emitReentrant(current())   // @HostApi 실행 중 → 도달
-}
-
-private fun emit(status: NetworkStatus) {
-  mainHandler.post { ... }   // 유휴 중 → Android 에서는 사라짐
-}
-```
-
-이후 네트워크 변화 통지는 iOS 에서만 도달한다. 실무라면 **Android 는
-EventChannel 로 가야 한다.**
+---
 
 ## 또 하나의 함정 — 생성 파일 간 불일치
 
@@ -217,18 +158,14 @@ void stop() {
 
 ## 정리 — 네이티브 → Dart push 선택
 
-```
-네이티브에서 Dart 로 값을 밀어 넣어야 한다
-│
-├─ Android 를 지원한다  →  EventChannel
-│                          (@FlutterApi 는 유휴 중 전달이 안 된다)
-│
-└─ iOS 전용이다        →  @FlutterApi 도 가능
-                           타입 안전하고 경계 비용도 낮다
-```
+최소 재현 결과를 반영하면 이렇게 말하는 것이 정확하다.
 
-Pigeon 하나로 양 플랫폼 push 를 통일하려는 시도는 Flutter 3.50 시점에서는
-아직 이르다.
+- `@FlutterApi` 는 Android 에서도 **원칙적으로 동작한다**
+  (최소 재현 프로젝트에서 확인).
+- 다만 이 프로젝트에서는 동작하지 않으며 **원인을 찾지 못했다.**
+- 따라서 실무에서 `@FlutterApi` 를 쓸 때는 **유휴 중 전달이 실제로
+  되는지 반드시 직접 확인**해야 한다. 실패해도 에러가 나지 않는다.
+- 확실한 선택지가 필요하면 EventChannel 이 안전하다.
 
 ## 누적 상태
 

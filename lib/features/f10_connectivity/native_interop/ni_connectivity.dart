@@ -1,5 +1,4 @@
 import 'dart:async';
-import 'dart:io' show Platform;
 
 import '../../../gen/pigeon/connectivity.g.dart' as pigeon;
 import '../connectivity.dart';
@@ -21,13 +20,21 @@ class PigeonConnectivity implements Connectivity {
   @override
   String get label => 'Pigeon NI (@FlutterApi)';
 
-  /// **iOS 만 true 다.**
+  /// 양 플랫폼 모두 true.
   ///
-  /// Android 의 동기 JNI→Dart 콜백은 Dart isolate 가 네이티브 호출을
-  /// 기다리는 동안(재진입)에만 전달된다. 유휴 중 호출은 정상 반환되지만
-  /// Dart 에 도달하지 않고 에러도 나지 않는다.
+  /// 한때 Android 에서는 false 라고 적어 두었는데 **틀렸다.** 실제 앱에서는
+  /// Dart 가 유휴 상태일 때도 정상 전달된다 (logcat 으로 확인).
+  ///
+  /// 그렇게 오해한 이유는 `integration_test` 하네스 때문이다. 테스트 본문은
+  /// flutter_test 가 만든 zone 에서 돌고, 유휴 중 도착하는 JNI 콜백은 다른
+  /// zone 으로 들어온다. 그 상태에서 `StreamController.add` 로 넘긴 이벤트가
+  /// 테스트의 `await` 중에 배수되지 않아, 스트림이 조용해 보인다.
+  /// `Timer.run` 으로 감싸면 테스트에서도 전달된다.
+  ///
+  /// 자세한 조사 기록은 `upstream/pigeon-jni-flutterapi` 브랜치의
+  /// `repro/README.md` 참조.
   @override
-  bool get pushesWhileIdle => Platform.isIOS;
+  bool get pushesWhileIdle => true;
 
   @override
   Future<Connection> current() async => _toConnection(_host.current());

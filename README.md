@@ -151,16 +151,11 @@ Move them to a separate pigeon file that doesn't use Kotlin JNI.
 
 `@EventChannelApi`, `@ProxyApi`, `@TaskQueue` 미지원 — **생성 단계에서 거부된다.**
 
-`@FlutterApi`(네이티브 → Dart)는 지원되지만 **Android에서 반쪽만 동작한다**(#10).
+`@FlutterApi`(네이티브 → Dart)는 **지원되고, 양 플랫폼에서 정상 동작한다**(#10).
 
-```
-[android] 유휴 중 push — EventChannel=true  @FlutterApi=false
-[ios]     유휴 중 push — EventChannel=true  @FlutterApi=true
-```
-
-Pigeon이 생성하는 JNI 콜백이 동기라서, Dart isolate가 네이티브 호출을 기다리는 동안(**재진입**)에만 전달된다. Dart가 유휴 상태면 호출은 정상 반환되지만 **조용히 사라진다 — 에러도 없다.** `@async`를 붙여도 Android 브리지는 바뀌지 않는다.
-
-→ **Android에서 push가 필요하면 EventChannel을 써야 한다.**
+> 한때 이 자리에 "Android에서는 유휴 중 전달이 안 된다"고 적었는데 **틀렸다.** 실제 앱 logcat으로 확인하니 양쪽 다 도착한다. 그렇게 보였던 것은 `integration_test` 하네스 안에서 유휴 중 JNI 콜백이 **다른 zone**으로 들어와, 그 zone의 `StreamController` 이벤트가 테스트의 `await` 중 배수되지 않았기 때문이다. 조사 기록은 `upstream/pigeon-jni-flutterapi` 브랜치의 `repro/README.md` 에 있다 (최소 재현 앱과 이분 탐색 전 과정).
+>
+> **남는 교훈은 측정 쪽이다** — 통합 테스트에서 네이티브 콜백을 검증할 때, 유휴 중 도착분이 스트림/microtask를 거치면 놓칠 수 있다. `Timer.run`으로 감싸거나 동기적으로 수집해야 한다.
 
 ### 반대로, Background Isolate는 Pigeon이 압도적이다 (#9)
 

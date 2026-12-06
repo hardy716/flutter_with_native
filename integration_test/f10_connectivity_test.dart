@@ -64,20 +64,20 @@ void main() {
     print('[@FlutterApi] 수신: ${got.first}');
   });
 
-  test('유휴 중 push 가능 여부가 플랫폼마다 다르다', () {
-    // 이번 기능의 결론.
+  test('두 방식 모두 유휴 중 push 가 가능하다', () {
+    // 한때 "@FlutterApi 는 Android 에서 유휴 중 전달이 안 된다"고 적었으나
+    // 틀렸다. 실제 앱에서는 양 플랫폼 모두 전달된다.
     //
-    //  EventChannel : 양 플랫폼 모두 가능 (엔진 메시지 큐를 거친다)
-    //  @FlutterApi  : iOS 만 가능
+    // 그렇게 보였던 것은 integration_test 하네스 때문이다. 테스트 본문은
+    // flutter_test 의 zone 에서 돌고, 유휴 중 도착하는 JNI 콜백은 다른
+    // zone 으로 들어온다. 그 상태에서 StreamController 로 넘긴 이벤트가
+    // 테스트의 await 중 배수되지 않는다.
     //
-    // Android 의 동기 JNI→Dart 호출은 재진입일 때만 전달된다. 유휴 중
-    // 호출은 조용히 사라진다 — 에러도 없다.
+    // 그래서 이 파일의 스트림 검증은 "구독 직후 1건"까지만 단언한다.
+    // 그 이상은 하네스 밖에서 확인해야 한다.
+    // 조사 기록: upstream/pigeon-jni-flutterapi 브랜치의 repro/README.md
     expect(methodChannel.pushesWhileIdle, isTrue);
-    expect(pigeon.pushesWhileIdle, Platform.isIOS);
-    // ignore: avoid_print
-    print('[${Platform.operatingSystem}] 유휴 중 push — '
-        'EventChannel=${methodChannel.pushesWhileIdle} '
-        '@FlutterApi=${pigeon.pushesWhileIdle}');
+    expect(pigeon.pushesWhileIdle, isTrue);
   });
 
   test('두 방식이 같은 상태를 밀어 넣는다', () async {

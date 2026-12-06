@@ -9,7 +9,7 @@ Flutter에서 네이티브 기능을 구현하는 두 계열의 방식을, **같
 
 ```
 Flutter 3.50.1 · Dart 3.14.0 · Android(API 35) + iOS(26.2)
-통합 테스트 56개, 양 플랫폼 통과
+통합 테스트 73개, 양 플랫폼 통과
 ```
 
 ---
@@ -52,6 +52,8 @@ Flutter 3.50.1 · Dart 3.14.0 · Android(API 35) + iOS(26.2)
 | 6 | 보안 저장소 | Top-down | `@async`가 바꾸는 것 | [f06](docs/findings/f06-secure-storage.md) |
 | 7 | 카메라 권한 | Bottom-up | **Bottom-up이 막히는 지점** | [f07](docs/findings/f07-permissions.md) |
 | 8 | 센서 스트림 | Bottom-up | **Pigeon NI가 막히는 지점** | [f08](docs/findings/f08-sensor-stream.md) |
+| 9 | 이미지 처리 | Top-down | 대용량 바이트 + Background Isolate | [f09](docs/findings/f09-image-processor.md) |
+| 10 | 연결 상태 | Top-down | `@FlutterApi` 역방향 호출 | [f10](docs/findings/f10-connectivity.md) |
 
 기능 선정은 pub.dev 30일 다운로드 수를 근거로 했다 (`path_provider` 11.6M, `url_launcher` 10.6M, `shared_preferences` 10.0M …).
 
@@ -78,6 +80,22 @@ Flutter 3.50.1 · Dart 3.14.0 · Android(API 35) + iOS(26.2)
 → 올바른 질문은 **"내 기능에서 네이티브 작업이 90µs보다 충분히 싼가"** 다.
 
 iOS는 경계 비용이 약 40µs로 더 싸서, 네이티브 작업이 조금만 늘어도 두 방식이 같아진다 (#2, #3).
+
+### 대용량 데이터도 극적이지 않다 (#9)
+
+연산 없이 바이트만 왕복시켜(`echoBytes`) 전송 비용만 분리 측정했다.
+
+| 왕복 크기 | Android MC | Android Pigeon | 비율 |
+|---|---|---|---|
+| 16KB | 122µs | **24µs** | 5.08배 |
+| 256KB | 384µs | **168µs** | 2.29배 |
+| 1MB | 1316µs | **703µs** | 1.87배 |
+| 4MB | 5675µs | **3554µs** | **1.60배** |
+
+절감되는 **절대 시간**은 98 → 2121µs로 커지지만 **비율은 1에 수렴한다.**
+바이트당 비용 차이가 1.6~2배에 그치기 때문이다. 큰 비율은 고정비에서 나온다.
+
+> **"대용량에서 극적으로 유리하다"는 과장이다.** 전송에서 얻는 것은 상수배(1.6~2배) + 고정비 90µs다. 직접 호출이 zero-copy를 뜻하지 않는다.
 
 > 측정값은 이 기기·이 빌드 모드의 관측값이며 일반화된 배율이 아니다.
 
@@ -124,14 +142,38 @@ class KeyValueStoreApi {
 
 반대로 센서(#8)는 리스너 객체를 내가 넘기므로 `SensorEventListener.implement()`로 Kotlin 없이 해결된다. `onActivityResult`, `BroadcastReceiver` 등이 전자에 해당하므로 Android에서 Bottom-up으로 커버 못 하는 영역이 생각보다 넓다.
 
-### Pigeon Native Interop이 막히는 곳 (#8)
+### Pigeon Native Interop이 막히는 곳 (#8, #10)
 
 ```
 Error: Kotlin JNI does not support event channels yet (in API "ProbeEvents").
 Move them to a separate pigeon file that doesn't use Kotlin JNI.
 ```
 
-`@EventChannelApi`, `@ProxyApi`, `@TaskQueue` 미지원. **생성 단계에서 거부된다.** 스트림이 필요하면 EventChannel이거나 Bottom-up이다.
+`@EventChannelApi`, `@ProxyApi`, `@TaskQueue` 미지원 — **생성 단계에서 거부된다.**
+
+`@FlutterApi`(네이티브 → Dart)는 지원되지만 **Android에서 반쪽만 동작한다**(#10).
+
+```
+[android] 유휴 중 push — EventChannel=true  @FlutterApi=false
+[ios]     유휴 중 push — EventChannel=true  @FlutterApi=true
+```
+
+Pigeon이 생성하는 JNI 콜백이 동기라서, Dart isolate가 네이티브 호출을 기다리는 동안(**재진입**)에만 전달된다. Dart가 유휴 상태면 호출은 정상 반환되지만 **조용히 사라진다 — 에러도 없다.** `@async`를 붙여도 Android 브리지는 바뀌지 않는다.
+
+→ **Android에서 push가 필요하면 EventChannel을 써야 한다.**
+
+### 반대로, Background Isolate는 Pigeon이 압도적이다 (#9)
+
+```dart
+// Pigeon NI — 설정 없이 그냥 된다
+await Isolate.run(() => ImageProcessorApiForNativeInterop.getInstance()!.grayscale(bytes));
+
+// MethodChannel — 같은 코드가 실패한다
+// Bad state: The BackgroundIsolateBinaryMessenger.instance value is invalid
+// until BackgroundIsolateBinaryMessenger.ensureInitialized is executed.
+```
+
+`RootIsolateToken`을 넘길 필요도, 메신저를 초기화할 필요도 없다. **무거운 네이티브 작업을 UI 밖으로 빼는 일이 훨씬 쉬워진다** — 성능 수치보다 이쪽이 더 실질적인 이득으로 보인다.
 
 ## 핵심 결론 4 — 플러그인이 하는 일은 바인딩만이 아니다
 
@@ -166,13 +208,13 @@ Top-down(#5)은 **Kotlin과 Swift가 각각 절반으로 줄어** 처음으로 �
 
 ### 생성물의 규모
 
-| | 파일 | 줄 |
-|---|---|---|
-| Android 바인딩 (JNIgen) | 187 | 62,024 |
-| iOS 바인딩 (FFIgen) | 2 | 19,938 |
-| Pigeon (Dart/Kotlin/Swift) | 12 | 9,952 |
-| **생성물 합계** | **201** | **91,914** |
-| **손으로 쓴 코드** | — | **2,450** |
+| | 줄 |
+|---|---|
+| Android 바인딩 (JNIgen, 187개 파일) | 62,024 |
+| iOS 바인딩 (FFIgen) | 19,938 |
+| Pigeon (Dart/Kotlin/Swift/ObjC, 4개 스키마) | 21,138 |
+| **생성물 합계** | **103,100** |
+| **손으로 쓴 코드** (Dart 2,064 + Kotlin 594 + Swift 597 + 계약 123) | **3,378** |
 
 JNIgen은 요청한 클래스가 참조하는 타입까지 stub으로 끌고 온다. `PackageManager` 하나가 9,777줄이다. **정말 필요한 클래스만 요청하는 규율이 필요하다.**
 
@@ -189,10 +231,13 @@ JNIgen은 요청한 클래스가 참조하는 타입까지 stub으로 끌고 온
 │
 └─ NO ── 내 로직을 네이티브에 작성해야 한다
           │
-          ├─ 스트림이 필요하다 → EventChannel  (Pigeon NI 불가)
+          ├─ 네이티브 → Dart push 가 필요하다
+          │     ├─ Android 지원 → EventChannel
+          │     └─ iOS 전용    → @FlutterApi 도 가능
           │
           └─ 아니다 → Pigeon Native Interop (Preview)
-                       무거운 작업이면 @async
+                       무거운 작업 → @async (동기 표면은 사라짐)
+                       Background Isolate → @async 없이 (설정 불필요)
 ```
 
 **다만 Pigeon Native Interop은 Preview다.** 지금 감수해야 하는 것:
@@ -230,7 +275,7 @@ tool/
 docs/
   superpowers/specs/                # 설계 문서
   findings/                         # 기능별 측정·발견 기록
-integration_test/                   # 56개 테스트, 양 플랫폼 통과
+integration_test/                   # 73개 테스트, 양 플랫폼 통과
 ```
 
 **생성기 설정은 기능별로 나누지 않고 플랫폼당 하나만 둔다.** 기능마다 두면 두 기능이 같은 클래스(`android.content.Context` 등)를 요구할 때 동일한 extension type이 두 번 생성되어 충돌한다.

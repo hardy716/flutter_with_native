@@ -39,6 +39,9 @@ Future<void> main(List<String> args) async {
         // 앱 이름은 CharSequence 로 돌아온다. include 하지 않으면 stub 만
         // 생성되어 toString() 조차 부를 수 없다.
         'java.lang.CharSequence',
+
+        // #3 파일 경로 — Context 가 돌려주는 File 객체에서 경로를 꺼낸다
+        'java.io.File',
       ],
     ),
   ).generate();

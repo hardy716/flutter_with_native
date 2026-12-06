@@ -8,5 +8,6 @@ class MainActivity : FlutterActivity() {
     super.configureFlutterEngine(flutterEngine)
     DeviceInfoMethodChannel.register(flutterEngine)
     PackageInfoMethodChannel.register(flutterEngine, applicationContext)
+    AppPathsMethodChannel.register(flutterEngine, applicationContext)
   }
 }

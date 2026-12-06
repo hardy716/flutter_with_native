@@ -28,6 +28,8 @@ const Map<String, String> _entryPoints = <String, String>{
   'UIDevice': '$_frameworks/UIKit.framework/Headers/UIDevice.h',
   // #2 앱/패키지 정보
   'NSBundle': '$_frameworks/Foundation.framework/Headers/NSBundle.h',
+  // #3 파일 경로 — NSFileManager 는 package:objective_c 에 없어서 직접 생성한다
+  'NSFileManager': '$_frameworks/Foundation.framework/Headers/NSFileManager.h',
 };
 
 /// Dart 바인딩을 생성할 Objective-C 인터페이스.
@@ -37,6 +39,13 @@ const Map<String, String> _entryPoints = <String, String>{
 const Set<String> _includedInterfaces = <String>{
   'UIDevice', // #1
   'NSBundle', // #2
+  'NSFileManager', // #3
+};
+
+/// 값을 써야 하는 열거형.
+const Set<String> _includedEnums = <String>{
+  'NSSearchPathDirectory', // #3
+  'NSSearchPathDomainMask', // #3
 };
 
 Future<void> main(List<String> args) async {
@@ -69,12 +78,23 @@ Future<void> main(List<String> args) async {
             node.isIncluded = true;
           }
         },
+        // #3 에서 NSSearchPathDirectory 등의 상수가 필요하다.
+        enumClass: (EnumClass node) {
+          if (_includedEnums.contains(node.originalName)) {
+            node.isIncluded = true;
+          }
+        },
       ),
     ],
     output: Output(
       dart: DartOutput(
         path: packageRoot.resolve('lib/gen/ios/apple_bindings.dart'),
       ),
+      // Objective-C 블록 트램폴린이 필요한 바인딩이 있으면 FFIgen 이 .m 을
+      // 함께 만든다. 이 파일은 **반드시 앱과 함께 컴파일**되어야 하므로
+      // Xcode 가 집어갈 수 있는 ios/Runner/ 아래에 둔다.
+      // 등록: python3 tool/add_ios_source.py apple_bindings.m
+      objectiveCFile: packageRoot.resolve('ios/Runner/apple_bindings.m'),
       preamble: '''
 // AUTO GENERATED — 직접 수정하지 말 것.
 // 재생성: dart run tool/ffigen_apple.dart

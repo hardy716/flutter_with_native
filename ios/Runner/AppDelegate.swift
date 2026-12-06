@@ -16,5 +16,6 @@ import UIKit
     let messenger = engineBridge.applicationRegistrar.messenger()
     DeviceInfoMethodChannel.register(messenger: messenger)
     PackageInfoMethodChannel.register(messenger: messenger)
+    AppPathsMethodChannel.register(messenger: messenger)
   }
 }

@@ -12,6 +12,67 @@ import 'package:objective_c/objective_c.dart' as objc;
 import 'package:ffi/ffi.dart' as pkg_ffi;
 
 const _$objcVersionCheck = objc.ObjCVersionCheck(9, 6);
+@ffi.Native<
+  ffi.Pointer<objc.ObjCBlockImpl> Function(
+    ffi.Int64,
+    ffi.Pointer<objc.DOBJC_Context>,
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> args)
+      >
+    >,
+  )
+>(isLeaf: true)
+external ffi.Pointer<objc.ObjCBlockImpl> _1wn8gtq_wrapBlockingBlock_pfv6jd(
+  int port,
+  ffi.Pointer<objc.DOBJC_Context> context,
+  ffi.Pointer<
+    ffi.NativeFunction<ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> args)>
+  >
+  directInvoke,
+);
+
+@ffi.Native<
+  ffi.Pointer<objc.ObjCBlockImpl> Function(
+    ffi.Int64,
+    ffi.Pointer<objc.DOBJC_Context>,
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> args)
+      >
+    >,
+  )
+>(isLeaf: true)
+external ffi.Pointer<objc.ObjCBlockImpl> _1wn8gtq_wrapBlockingBlock_xtuoz7(
+  int port,
+  ffi.Pointer<objc.DOBJC_Context> context,
+  ffi.Pointer<
+    ffi.NativeFunction<ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> args)>
+  >
+  directInvoke,
+);
+
+@ffi.Native<
+  ffi.Pointer<objc.ObjCBlockImpl> Function(
+    ffi.Int64,
+    ffi.Pointer<objc.DOBJC_Context>,
+  )
+>(isLeaf: true)
+external ffi.Pointer<objc.ObjCBlockImpl> _1wn8gtq_wrapListenerBlock_pfv6jd(
+  int port,
+  ffi.Pointer<objc.DOBJC_Context> context,
+);
+
+@ffi.Native<
+  ffi.Pointer<objc.ObjCBlockImpl> Function(
+    ffi.Int64,
+    ffi.Pointer<objc.DOBJC_Context>,
+  )
+>(isLeaf: true)
+external ffi.Pointer<objc.ObjCBlockImpl> _1wn8gtq_wrapListenerBlock_xtuoz7(
+  int port,
+  ffi.Pointer<objc.DOBJC_Context> context,
+);
 
 /// NSBundleResourceRequestAdditions
 extension NSBundleResourceRequestAdditions on objc.NSBundle {
@@ -55,6 +116,1768 @@ extension NSBundleResourceRequestAdditions on objc.NSBundle {
   }
 }
 
+sealed class NSDirectoryEnumerationOptions {
+  static const NSDirectoryEnumerationSkipsSubdirectoryDescendants = 1;
+  static const NSDirectoryEnumerationSkipsPackageDescendants = 2;
+  static const NSDirectoryEnumerationSkipsHiddenFiles = 4;
+  static const NSDirectoryEnumerationIncludesDirectoriesPostOrder = 8;
+  static const NSDirectoryEnumerationProducesRelativePathURLs = 16;
+}
+
+/// WARNING: NSDirectoryEnumerator is a stub. To generate bindings for this class, include
+/// NSDirectoryEnumerator in your config's objc-interfaces list.
+///
+/// NSDirectoryEnumerator
+extension type NSDirectoryEnumerator._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSEnumerator {
+  /// Constructs a [NSDirectoryEnumerator] that points to the same underlying object as [other].
+  NSDirectoryEnumerator.as(objc.ObjCObject other) : object$ = other {}
+
+  /// Constructs a [NSDirectoryEnumerator] that wraps the given raw object pointer.
+  NSDirectoryEnumerator.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
+}
+
+/// NSFileManager
+extension type NSFileManager._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject {
+  /// Constructs a [NSFileManager] that points to the same underlying object as [other].
+  NSFileManager.as(objc.ObjCObject other) : object$ = other {
+    assert(isA(object$));
+  }
+
+  /// Constructs a [NSFileManager] that wraps the given raw object pointer.
+  NSFileManager.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [NSFileManager].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class_NSFileManager,
+        );
+
+  /// alloc
+  static NSFileManager alloc() {
+    final $ret = _objc_msgSend_151sglz(_class_NSFileManager, _sel_alloc);
+    return NSFileManager.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// allocWithZone:
+  static NSFileManager allocWithZone(ffi.Pointer<objc.NSZone> zone) {
+    final $ret = _objc_msgSend_1cwp428(
+      _class_NSFileManager,
+      _sel_allocWithZone_,
+      zone,
+    );
+    return NSFileManager.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// defaultManager
+  static NSFileManager getDefaultManager() {
+    final $ret = _objc_msgSend_151sglz(
+      _class_NSFileManager,
+      _sel_defaultManager,
+    );
+    return NSFileManager.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// new
+  static NSFileManager new$() {
+    final $ret = _objc_msgSend_151sglz(_class_NSFileManager, _sel_new);
+    return NSFileManager.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// Returns a new instance of NSFileManager constructed with the default `new` method.
+  NSFileManager() : this.as(new$().object$);
+}
+
+extension NSFileManager$Methods on NSFileManager {
+  /// URLForDirectory:inDomain:appropriateForURL:create:error:
+  objc.NSURL? URLForDirectory(
+    NSSearchPathDirectory directory, {
+    required int inDomain,
+    objc.NSURL? appropriateForURL,
+    required bool create,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = appropriateForURL?.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.URLForDirectory:inDomain:appropriateForURL:create:error:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 6, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_1crui9(
+        _$$ref.pointer,
+        _sel_URLForDirectory_inDomain_appropriateForURL_create_error_,
+        directory.value,
+        inDomain,
+        _$$ref$1?.pointer ?? ffi.nullptr,
+        create,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret.address == 0
+          ? null
+          : objc.NSURL.fromPointer($ret, retain: true, release: true);
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// URLForPublishingUbiquitousItemAtURL:expirationDate:error:
+  objc.NSURL? URLForPublishingUbiquitousItemAtURL(
+    objc.NSURL url, {
+    required ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>> expirationDate,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.URLForPublishingUbiquitousItemAtURL:expirationDate:error:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_b99g2z(
+        _$$ref.pointer,
+        _sel_URLForPublishingUbiquitousItemAtURL_expirationDate_error_,
+        _$$ref$1.pointer,
+        expirationDate,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret.address == 0
+          ? null
+          : objc.NSURL.fromPointer($ret, retain: true, release: true);
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// URLForUbiquityContainerIdentifier:
+  objc.NSURL? URLForUbiquityContainerIdentifier(
+    objc.NSString? containerIdentifier,
+  ) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = containerIdentifier?.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.URLForUbiquityContainerIdentifier:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.pointer,
+      _sel_URLForUbiquityContainerIdentifier_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSURL.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// URLsForDirectory:inDomains:
+  objc.NSArray URLsForDirectory(
+    NSSearchPathDirectory directory, {
+    required int inDomains,
+  }) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.URLsForDirectory:inDomains:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 6, 0)),
+    );
+    final $ret = _objc_msgSend_12kqj12(
+      _$$ref.pointer,
+      _sel_URLsForDirectory_inDomains_,
+      directory.value,
+      inDomains,
+    );
+    return objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// attributesOfFileSystemForPath:error:
+  objc.NSDictionary? attributesOfFileSystemForPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.attributesOfFileSystemForPath:error:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_1lhpu4m(
+        _$$ref.pointer,
+        _sel_attributesOfFileSystemForPath_error_,
+        _$$ref$1.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret.address == 0
+          ? null
+          : objc.NSDictionary.fromPointer($ret, retain: true, release: true);
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// attributesOfItemAtPath:error:
+  objc.NSDictionary? attributesOfItemAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.attributesOfItemAtPath:error:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_1lhpu4m(
+        _$$ref.pointer,
+        _sel_attributesOfItemAtPath_error_,
+        _$$ref$1.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret.address == 0
+          ? null
+          : objc.NSDictionary.fromPointer($ret, retain: true, release: true);
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// changeCurrentDirectoryPath:
+  bool changeCurrentDirectoryPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    return _objc_msgSend_19nvye5(
+      _$$ref.pointer,
+      _sel_changeCurrentDirectoryPath_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// changeFileAttributes:atPath:
+  @Deprecated('Use -setAttributes:ofItemAtPath:error: instead')
+  bool changeFileAttributes(
+    objc.NSDictionary attributes, {
+    required objc.NSString atPath,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = attributes.ref;
+    final _$$ref$2 = atPath.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.changeFileAttributes:atPath:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+    return _objc_msgSend_1lsax7n(
+      _$$ref.pointer,
+      _sel_changeFileAttributes_atPath_,
+      _$$ref$1.pointer,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// componentsToDisplayForPath:
+  objc.NSArray? componentsToDisplayForPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.pointer,
+      _sel_componentsToDisplayForPath_,
+      _$$ref$1.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// containerURLForSecurityApplicationGroupIdentifier:
+  objc.NSURL? containerURLForSecurityApplicationGroupIdentifier(
+    objc.NSString groupIdentifier,
+  ) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = groupIdentifier.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.containerURLForSecurityApplicationGroupIdentifier:',
+      iOS: (false, (7, 0, 0)),
+      macOS: (false, (10, 8, 0)),
+    );
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.pointer,
+      _sel_containerURLForSecurityApplicationGroupIdentifier_,
+      _$$ref$1.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSURL.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// contentsAtPath:
+  objc.NSData? contentsAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.pointer,
+      _sel_contentsAtPath_,
+      _$$ref$1.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSData.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// contentsEqualAtPath:andPath:
+  bool contentsEqualAtPath(
+    objc.NSString path1, {
+    required objc.NSString andPath,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path1.ref;
+    final _$$ref$2 = andPath.ref;
+    return _objc_msgSend_1lsax7n(
+      _$$ref.pointer,
+      _sel_contentsEqualAtPath_andPath_,
+      _$$ref$1.pointer,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// contentsOfDirectoryAtPath:error:
+  objc.NSArray? contentsOfDirectoryAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.contentsOfDirectoryAtPath:error:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_1lhpu4m(
+        _$$ref.pointer,
+        _sel_contentsOfDirectoryAtPath_error_,
+        _$$ref$1.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret.address == 0
+          ? null
+          : objc.NSArray.fromPointer($ret, retain: true, release: true);
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// contentsOfDirectoryAtURL:includingPropertiesForKeys:options:error:
+  objc.NSArray? contentsOfDirectoryAtURL(
+    objc.NSURL url, {
+    objc.NSArray? includingPropertiesForKeys,
+    required int options,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    final _$$ref$2 = includingPropertiesForKeys?.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.contentsOfDirectoryAtURL:includingPropertiesForKeys:options:error:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 6, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_1axzbp9(
+        _$$ref.pointer,
+        _sel_contentsOfDirectoryAtURL_includingPropertiesForKeys_options_error_,
+        _$$ref$1.pointer,
+        _$$ref$2?.pointer ?? ffi.nullptr,
+        options,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret.address == 0
+          ? null
+          : objc.NSArray.fromPointer($ret, retain: true, release: true);
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// copyItemAtPath:toPath:error:
+  bool copyItemAtPath(objc.NSString srcPath, {required objc.NSString toPath}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = srcPath.ref;
+    final _$$ref$2 = toPath.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.copyItemAtPath:toPath:error:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_6z4k82(
+        _$$ref.pointer,
+        _sel_copyItemAtPath_toPath_error_,
+        _$$ref$1.pointer,
+        _$$ref$2.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// copyItemAtURL:toURL:error:
+  bool copyItemAtURL(objc.NSURL srcURL, {required objc.NSURL toURL}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = srcURL.ref;
+    final _$$ref$2 = toURL.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.copyItemAtURL:toURL:error:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 6, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_6z4k82(
+        _$$ref.pointer,
+        _sel_copyItemAtURL_toURL_error_,
+        _$$ref$1.pointer,
+        _$$ref$2.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// createDirectoryAtPath:attributes:
+  @Deprecated(
+    'Use -createDirectoryAtPath:withIntermediateDirectories:attributes:error: instead',
+  )
+  bool createDirectoryAtPath(
+    objc.NSString path, {
+    required objc.NSDictionary attributes,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    final _$$ref$2 = attributes.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.createDirectoryAtPath:attributes:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+    return _objc_msgSend_1lsax7n(
+      _$$ref.pointer,
+      _sel_createDirectoryAtPath_attributes_,
+      _$$ref$1.pointer,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// createDirectoryAtPath:withIntermediateDirectories:attributes:error:
+  bool createDirectoryAtPath$1(
+    objc.NSString path, {
+    required bool withIntermediateDirectories,
+    objc.NSDictionary? attributes,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    final _$$ref$2 = attributes?.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.createDirectoryAtPath:withIntermediateDirectories:attributes:error:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_k3avh6(
+        _$$ref.pointer,
+        _sel_createDirectoryAtPath_withIntermediateDirectories_attributes_error_,
+        _$$ref$1.pointer,
+        withIntermediateDirectories,
+        _$$ref$2?.pointer ?? ffi.nullptr,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// createDirectoryAtURL:withIntermediateDirectories:attributes:error:
+  bool createDirectoryAtURL(
+    objc.NSURL url, {
+    required bool withIntermediateDirectories,
+    objc.NSDictionary? attributes,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    final _$$ref$2 = attributes?.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.createDirectoryAtURL:withIntermediateDirectories:attributes:error:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_k3avh6(
+        _$$ref.pointer,
+        _sel_createDirectoryAtURL_withIntermediateDirectories_attributes_error_,
+        _$$ref$1.pointer,
+        withIntermediateDirectories,
+        _$$ref$2?.pointer ?? ffi.nullptr,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// createFileAtPath:contents:attributes:
+  bool createFileAtPath(
+    objc.NSString path, {
+    objc.NSData? contents,
+    objc.NSDictionary? attributes,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    final _$$ref$2 = contents?.ref;
+    final _$$ref$3 = attributes?.ref;
+    return _objc_msgSend_gtxojt(
+      _$$ref.pointer,
+      _sel_createFileAtPath_contents_attributes_,
+      _$$ref$1.pointer,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+      _$$ref$3?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// createSymbolicLinkAtPath:pathContent:
+  @Deprecated('Use -createSymbolicLinkAtPath:error: instead')
+  bool createSymbolicLinkAtPath(
+    objc.NSString path, {
+    required objc.NSString pathContent,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    final _$$ref$2 = pathContent.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.createSymbolicLinkAtPath:pathContent:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+    return _objc_msgSend_1lsax7n(
+      _$$ref.pointer,
+      _sel_createSymbolicLinkAtPath_pathContent_,
+      _$$ref$1.pointer,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// createSymbolicLinkAtPath:withDestinationPath:error:
+  bool createSymbolicLinkAtPath$1(
+    objc.NSString path, {
+    required objc.NSString withDestinationPath,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    final _$$ref$2 = withDestinationPath.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.createSymbolicLinkAtPath:withDestinationPath:error:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_6z4k82(
+        _$$ref.pointer,
+        _sel_createSymbolicLinkAtPath_withDestinationPath_error_,
+        _$$ref$1.pointer,
+        _$$ref$2.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// createSymbolicLinkAtURL:withDestinationURL:error:
+  bool createSymbolicLinkAtURL(
+    objc.NSURL url, {
+    required objc.NSURL withDestinationURL,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    final _$$ref$2 = withDestinationURL.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.createSymbolicLinkAtURL:withDestinationURL:error:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_6z4k82(
+        _$$ref.pointer,
+        _sel_createSymbolicLinkAtURL_withDestinationURL_error_,
+        _$$ref$1.pointer,
+        _$$ref$2.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// currentDirectoryPath
+  objc.NSString get currentDirectoryPath {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_currentDirectoryPath,
+    );
+    return objc.NSString.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// delegate
+  NSFileManagerDelegate? get delegate {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.delegate',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_delegate);
+    return $ret.address == 0
+        ? null
+        : NSFileManagerDelegate.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// destinationOfSymbolicLinkAtPath:error:
+  objc.NSString? destinationOfSymbolicLinkAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.destinationOfSymbolicLinkAtPath:error:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_1lhpu4m(
+        _$$ref.pointer,
+        _sel_destinationOfSymbolicLinkAtPath_error_,
+        _$$ref$1.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret.address == 0
+          ? null
+          : objc.NSString.fromPointer($ret, retain: true, release: true);
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// directoryContentsAtPath:
+  @Deprecated('Use -contentsOfDirectoryAtPath:error: instead')
+  objc.NSArray? directoryContentsAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.directoryContentsAtPath:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.pointer,
+      _sel_directoryContentsAtPath_,
+      _$$ref$1.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// displayNameAtPath:
+  objc.NSString displayNameAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.pointer,
+      _sel_displayNameAtPath_,
+      _$$ref$1.pointer,
+    );
+    return objc.NSString.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// enumeratorAtPath:
+  NSDirectoryEnumerator? enumeratorAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.pointer,
+      _sel_enumeratorAtPath_,
+      _$$ref$1.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : NSDirectoryEnumerator.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// enumeratorAtURL:includingPropertiesForKeys:options:errorHandler:
+  NSDirectoryEnumerator? enumeratorAtURL(
+    objc.NSURL url, {
+    objc.NSArray? includingPropertiesForKeys,
+    required int options,
+    objc.ObjCBlock<ffi.Bool Function(objc.NSURL, objc.NSError)>? errorHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    final _$$ref$2 = includingPropertiesForKeys?.ref;
+    final _$$ref$3 = errorHandler?.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.enumeratorAtURL:includingPropertiesForKeys:options:errorHandler:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 6, 0)),
+    );
+    final $ret = _objc_msgSend_fx4ekv(
+      _$$ref.pointer,
+      _sel_enumeratorAtURL_includingPropertiesForKeys_options_errorHandler_,
+      _$$ref$1.pointer,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+      options,
+      _$$ref$3?.pointer ?? ffi.nullptr,
+    );
+    return $ret.address == 0
+        ? null
+        : NSDirectoryEnumerator.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// evictUbiquitousItemAtURL:error:
+  bool evictUbiquitousItemAtURL(objc.NSURL url) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.evictUbiquitousItemAtURL:error:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_l9p60w(
+        _$$ref.pointer,
+        _sel_evictUbiquitousItemAtURL_error_,
+        _$$ref$1.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// fetchLatestRemoteVersionOfItemAtURL:completionHandler:
+  void fetchLatestRemoteVersionOfItemAtURL(
+    objc.NSURL url, {
+    required objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>
+    completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    final _$$ref$2 = completionHandler.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.fetchLatestRemoteVersionOfItemAtURL:completionHandler:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    _objc_msgSend_o762yo(
+      _$$ref.pointer,
+      _sel_fetchLatestRemoteVersionOfItemAtURL_completionHandler_,
+      _$$ref$1.pointer,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// fileAttributesAtPath:traverseLink:
+  @Deprecated('Use -attributesOfItemAtPath:error: instead')
+  objc.NSDictionary? fileAttributesAtPath(
+    objc.NSString path, {
+    required bool traverseLink,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.fileAttributesAtPath:traverseLink:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+    final $ret = _objc_msgSend_17amj0z(
+      _$$ref.pointer,
+      _sel_fileAttributesAtPath_traverseLink_,
+      _$$ref$1.pointer,
+      traverseLink,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSDictionary.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// fileExistsAtPath:
+  bool fileExistsAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    return _objc_msgSend_19nvye5(
+      _$$ref.pointer,
+      _sel_fileExistsAtPath_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// fileExistsAtPath:isDirectory:
+  bool fileExistsAtPath$1(
+    objc.NSString path, {
+    required ffi.Pointer<ffi.Bool> isDirectory,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    return _objc_msgSend_1fuj22f(
+      _$$ref.pointer,
+      _sel_fileExistsAtPath_isDirectory_,
+      _$$ref$1.pointer,
+      isDirectory,
+    );
+  }
+
+  /// fileSystemAttributesAtPath:
+  @Deprecated('Use -attributesOfFileSystemForPath:error: instead')
+  objc.NSDictionary? fileSystemAttributesAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.fileSystemAttributesAtPath:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.pointer,
+      _sel_fileSystemAttributesAtPath_,
+      _$$ref$1.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSDictionary.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// fileSystemRepresentationWithPath:
+  ffi.Pointer<ffi.Char> fileSystemRepresentationWithPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    return _objc_msgSend_uffm97(
+      _$$ref.pointer,
+      _sel_fileSystemRepresentationWithPath_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// getFileProviderServicesForItemAtURL:completionHandler:
+  void getFileProviderServicesForItemAtURL(
+    objc.NSURL url, {
+    required objc.ObjCBlock<
+      ffi.Void Function(objc.NSDictionary?, objc.NSError?)
+    >
+    completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    final _$$ref$2 = completionHandler.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.getFileProviderServicesForItemAtURL:completionHandler:',
+      iOS: (false, (11, 0, 0)),
+      macOS: (false, (10, 13, 0)),
+    );
+    _objc_msgSend_o762yo(
+      _$$ref.pointer,
+      _sel_getFileProviderServicesForItemAtURL_completionHandler_,
+      _$$ref$1.pointer,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// getRelationship:ofDirectory:inDomain:toItemAtURL:error:
+  bool getRelationship(
+    ffi.Pointer<ffi.Long> outRelationship, {
+    required NSSearchPathDirectory ofDirectory,
+    required int inDomain,
+    required objc.NSURL toItemAtURL,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = toItemAtURL.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.getRelationship:ofDirectory:inDomain:toItemAtURL:error:',
+      iOS: (false, (8, 0, 0)),
+      macOS: (false, (10, 10, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_n2wx31(
+        _$$ref.pointer,
+        _sel_getRelationship_ofDirectory_inDomain_toItemAtURL_error_,
+        outRelationship,
+        ofDirectory.value,
+        inDomain,
+        _$$ref$1.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// getRelationship:ofDirectoryAtURL:toItemAtURL:error:
+  bool getRelationship$1(
+    ffi.Pointer<ffi.Long> outRelationship, {
+    required objc.NSURL ofDirectoryAtURL,
+    required objc.NSURL toItemAtURL,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = ofDirectoryAtURL.ref;
+    final _$$ref$2 = toItemAtURL.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.getRelationship:ofDirectoryAtURL:toItemAtURL:error:',
+      iOS: (false, (8, 0, 0)),
+      macOS: (false, (10, 10, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_gvucxc(
+        _$$ref.pointer,
+        _sel_getRelationship_ofDirectoryAtURL_toItemAtURL_error_,
+        outRelationship,
+        _$$ref$1.pointer,
+        _$$ref$2.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// init
+  NSFileManager init() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.init',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.retainAndReturnPointer(),
+      _sel_init,
+    );
+    return NSFileManager.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// isDeletableFileAtPath:
+  bool isDeletableFileAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    return _objc_msgSend_19nvye5(
+      _$$ref.pointer,
+      _sel_isDeletableFileAtPath_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// isExecutableFileAtPath:
+  bool isExecutableFileAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    return _objc_msgSend_19nvye5(
+      _$$ref.pointer,
+      _sel_isExecutableFileAtPath_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// isReadableFileAtPath:
+  bool isReadableFileAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    return _objc_msgSend_19nvye5(
+      _$$ref.pointer,
+      _sel_isReadableFileAtPath_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// isUbiquitousItemAtURL:
+  bool isUbiquitousItemAtURL(objc.NSURL url) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.isUbiquitousItemAtURL:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    return _objc_msgSend_19nvye5(
+      _$$ref.pointer,
+      _sel_isUbiquitousItemAtURL_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// isWritableFileAtPath:
+  bool isWritableFileAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    return _objc_msgSend_19nvye5(
+      _$$ref.pointer,
+      _sel_isWritableFileAtPath_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// linkItemAtPath:toPath:error:
+  bool linkItemAtPath(objc.NSString srcPath, {required objc.NSString toPath}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = srcPath.ref;
+    final _$$ref$2 = toPath.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.linkItemAtPath:toPath:error:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_6z4k82(
+        _$$ref.pointer,
+        _sel_linkItemAtPath_toPath_error_,
+        _$$ref$1.pointer,
+        _$$ref$2.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// linkItemAtURL:toURL:error:
+  bool linkItemAtURL(objc.NSURL srcURL, {required objc.NSURL toURL}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = srcURL.ref;
+    final _$$ref$2 = toURL.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.linkItemAtURL:toURL:error:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 6, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_6z4k82(
+        _$$ref.pointer,
+        _sel_linkItemAtURL_toURL_error_,
+        _$$ref$1.pointer,
+        _$$ref$2.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// mountedVolumeURLsIncludingResourceValuesForKeys:options:
+  objc.NSArray? mountedVolumeURLsIncludingResourceValuesForKeys(
+    objc.NSArray? propertyKeys, {
+    required int options,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = propertyKeys?.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.mountedVolumeURLsIncludingResourceValuesForKeys:options:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 6, 0)),
+    );
+    final $ret = _objc_msgSend_74a1at(
+      _$$ref.pointer,
+      _sel_mountedVolumeURLsIncludingResourceValuesForKeys_options_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+      options,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// moveItemAtPath:toPath:error:
+  bool moveItemAtPath(objc.NSString srcPath, {required objc.NSString toPath}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = srcPath.ref;
+    final _$$ref$2 = toPath.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.moveItemAtPath:toPath:error:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_6z4k82(
+        _$$ref.pointer,
+        _sel_moveItemAtPath_toPath_error_,
+        _$$ref$1.pointer,
+        _$$ref$2.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// moveItemAtURL:toURL:error:
+  bool moveItemAtURL(objc.NSURL srcURL, {required objc.NSURL toURL}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = srcURL.ref;
+    final _$$ref$2 = toURL.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.moveItemAtURL:toURL:error:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 6, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_6z4k82(
+        _$$ref.pointer,
+        _sel_moveItemAtURL_toURL_error_,
+        _$$ref$1.pointer,
+        _$$ref$2.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// pathContentOfSymbolicLinkAtPath:
+  @Deprecated('Use -destinationOfSymbolicLinkAtPath:error:')
+  objc.NSString? pathContentOfSymbolicLinkAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.pathContentOfSymbolicLinkAtPath:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.pointer,
+      _sel_pathContentOfSymbolicLinkAtPath_,
+      _$$ref$1.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSString.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// pauseSyncForUbiquitousItemAtURL:completionHandler:
+  void pauseSyncForUbiquitousItemAtURL(
+    objc.NSURL url, {
+    required objc.ObjCBlock<ffi.Void Function(objc.NSError?)> completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    final _$$ref$2 = completionHandler.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.pauseSyncForUbiquitousItemAtURL:completionHandler:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    _objc_msgSend_o762yo(
+      _$$ref.pointer,
+      _sel_pauseSyncForUbiquitousItemAtURL_completionHandler_,
+      _$$ref$1.pointer,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// removeItemAtPath:error:
+  bool removeItemAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.removeItemAtPath:error:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_l9p60w(
+        _$$ref.pointer,
+        _sel_removeItemAtPath_error_,
+        _$$ref$1.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// removeItemAtURL:error:
+  bool removeItemAtURL(objc.NSURL URL) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = URL.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.removeItemAtURL:error:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 6, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_l9p60w(
+        _$$ref.pointer,
+        _sel_removeItemAtURL_error_,
+        _$$ref$1.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// replaceItemAtURL:withItemAtURL:backupItemName:options:resultingItemURL:error:
+  bool replaceItemAtURL(
+    objc.NSURL originalItemURL, {
+    required objc.NSURL withItemAtURL,
+    objc.NSString? backupItemName,
+    required int options,
+    required ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>> resultingItemURL,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = originalItemURL.ref;
+    final _$$ref$2 = withItemAtURL.ref;
+    final _$$ref$3 = backupItemName?.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.replaceItemAtURL:withItemAtURL:backupItemName:options:resultingItemURL:error:',
+      iOS: (false, (4, 0, 0)),
+      macOS: (false, (10, 6, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_4w6uxs(
+        _$$ref.pointer,
+        _sel_replaceItemAtURL_withItemAtURL_backupItemName_options_resultingItemURL_error_,
+        _$$ref$1.pointer,
+        _$$ref$2.pointer,
+        _$$ref$3?.pointer ?? ffi.nullptr,
+        options,
+        resultingItemURL,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// resumeSyncForUbiquitousItemAtURL:withBehavior:completionHandler:
+  void resumeSyncForUbiquitousItemAtURL(
+    objc.NSURL url, {
+    required NSFileManagerResumeSyncBehavior withBehavior,
+    required objc.ObjCBlock<ffi.Void Function(objc.NSError?)> completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    final _$$ref$2 = completionHandler.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.resumeSyncForUbiquitousItemAtURL:withBehavior:completionHandler:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    _objc_msgSend_10z0g14(
+      _$$ref.pointer,
+      _sel_resumeSyncForUbiquitousItemAtURL_withBehavior_completionHandler_,
+      _$$ref$1.pointer,
+      withBehavior.value,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// setAttributes:ofItemAtPath:error:
+  bool setAttributes(
+    objc.NSDictionary attributes, {
+    required objc.NSString ofItemAtPath,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = attributes.ref;
+    final _$$ref$2 = ofItemAtPath.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.setAttributes:ofItemAtPath:error:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_6z4k82(
+        _$$ref.pointer,
+        _sel_setAttributes_ofItemAtPath_error_,
+        _$$ref$1.pointer,
+        _$$ref$2.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// setDelegate:
+  set delegate(NSFileManagerDelegate? value) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = value?.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.setDelegate:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setDelegate_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// setUbiquitous:itemAtURL:destinationURL:error:
+  bool setUbiquitous(
+    bool flag, {
+    required objc.NSURL itemAtURL,
+    required objc.NSURL destinationURL,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = itemAtURL.ref;
+    final _$$ref$2 = destinationURL.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.setUbiquitous:itemAtURL:destinationURL:error:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_70y61a(
+        _$$ref.pointer,
+        _sel_setUbiquitous_itemAtURL_destinationURL_error_,
+        flag,
+        _$$ref$1.pointer,
+        _$$ref$2.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// startDownloadingUbiquitousItemAtURL:error:
+  bool startDownloadingUbiquitousItemAtURL(objc.NSURL url) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.startDownloadingUbiquitousItemAtURL:error:',
+      iOS: (false, (5, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_l9p60w(
+        _$$ref.pointer,
+        _sel_startDownloadingUbiquitousItemAtURL_error_,
+        _$$ref$1.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// stringWithFileSystemRepresentation:length:
+  objc.NSString stringWithFileSystemRepresentation(
+    ffi.Pointer<ffi.Char> str, {
+    required int length,
+  }) {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_erqryg(
+      _$$ref.pointer,
+      _sel_stringWithFileSystemRepresentation_length_,
+      str,
+      length,
+    );
+    return objc.NSString.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// subpathsAtPath:
+  objc.NSArray? subpathsAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.pointer,
+      _sel_subpathsAtPath_,
+      _$$ref$1.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// subpathsOfDirectoryAtPath:error:
+  objc.NSArray? subpathsOfDirectoryAtPath(objc.NSString path) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = path.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.subpathsOfDirectoryAtPath:error:',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 5, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_1lhpu4m(
+        _$$ref.pointer,
+        _sel_subpathsOfDirectoryAtPath_error_,
+        _$$ref$1.pointer,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret.address == 0
+          ? null
+          : objc.NSArray.fromPointer($ret, retain: true, release: true);
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// trashItemAtURL:resultingItemURL:error:
+  bool trashItemAtURL(
+    objc.NSURL url, {
+    required ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>> resultingItemURL,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.trashItemAtURL:resultingItemURL:error:',
+      iOS: (false, (11, 0, 0)),
+      macOS: (false, (10, 8, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_tyshih(
+        _$$ref.pointer,
+        _sel_trashItemAtURL_resultingItemURL_error_,
+        _$$ref$1.pointer,
+        resultingItemURL,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return $ret;
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+
+  /// ubiquityIdentityToken
+  objc.NSObjectProtocol? get ubiquityIdentityToken {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.ubiquityIdentityToken',
+      iOS: (false, (6, 0, 0)),
+      macOS: (false, (10, 8, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_ubiquityIdentityToken,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSObjectProtocol.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// unmountVolumeAtURL:options:completionHandler:
+  void unmountVolumeAtURL(
+    objc.NSURL url, {
+    required int options,
+    required objc.ObjCBlock<ffi.Void Function(objc.NSError?)> completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    final _$$ref$2 = completionHandler.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.unmountVolumeAtURL:options:completionHandler:',
+      iOS: (true, null),
+      macOS: (false, (10, 11, 0)),
+    );
+    _objc_msgSend_5yys50(
+      _$$ref.pointer,
+      _sel_unmountVolumeAtURL_options_completionHandler_,
+      _$$ref$1.pointer,
+      options,
+      _$$ref$2.pointer,
+    );
+  }
+
+  /// uploadLocalVersionOfUbiquitousItemAtURL:withConflictResolutionPolicy:completionHandler:
+  void uploadLocalVersionOfUbiquitousItemAtURL(
+    objc.NSURL url, {
+    required NSFileManagerUploadLocalVersionConflictPolicy
+    withConflictResolutionPolicy,
+    required objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>
+    completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    final _$$ref$2 = completionHandler.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.uploadLocalVersionOfUbiquitousItemAtURL:withConflictResolutionPolicy:completionHandler:',
+      iOS: (false, (26, 0, 0)),
+      macOS: (false, (26, 0, 0)),
+    );
+    _objc_msgSend_1er12ey(
+      _$$ref.pointer,
+      _sel_uploadLocalVersionOfUbiquitousItemAtURL_withConflictResolutionPolicy_completionHandler_,
+      _$$ref$1.pointer,
+      withConflictResolutionPolicy.value,
+      _$$ref$2.pointer,
+    );
+  }
+}
+
+/// WARNING: NSFileManagerDelegate is a stub. To generate bindings for this class, include
+/// NSFileManagerDelegate in your config's objc-protocols list.
+///
+/// NSFileManagerDelegate
+extension type NSFileManagerDelegate._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [NSFileManagerDelegate] that points to the same underlying object as [other].
+  NSFileManagerDelegate.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [NSFileManagerDelegate] that wraps the given raw object pointer.
+  NSFileManagerDelegate.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+sealed class NSFileManagerItemReplacementOptions {
+  static const NSFileManagerItemReplacementUsingNewMetadataOnly = 1;
+  static const NSFileManagerItemReplacementWithoutDeletingBackupItem = 2;
+}
+
+/// The behaviors the file manager can apply to resolve conflicts when resuming a sync.
+///
+/// You use this type when calling ``FileManager/resumeSyncForUbiquitousItem(at:with:completionHandler:)`` to resume synchronizing.
+/// In most situations, the ``NSFileManagerResumeSyncBehavior/preserveLocalChanges`` behavior is the best choice to avoid risk of data loss.
+enum NSFileManagerResumeSyncBehavior {
+  NSFileManagerResumeSyncBehaviorPreserveLocalChanges(0),
+  NSFileManagerResumeSyncBehaviorAfterUploadWithFailOnConflict(1),
+  NSFileManagerResumeSyncBehaviorDropLocalChanges(2);
+
+  final int value;
+  const NSFileManagerResumeSyncBehavior(this.value);
+
+  static NSFileManagerResumeSyncBehavior fromValue(int value) =>
+      switch (value) {
+        0 => NSFileManagerResumeSyncBehaviorPreserveLocalChanges,
+        1 => NSFileManagerResumeSyncBehaviorAfterUploadWithFailOnConflict,
+        2 => NSFileManagerResumeSyncBehaviorDropLocalChanges,
+        _ => throw ArgumentError(
+          'Unknown value for NSFileManagerResumeSyncBehavior: $value',
+        ),
+      };
+}
+
+sealed class NSFileManagerUnmountOptions {
+  static const NSFileManagerUnmountAllPartitionsAndEjectDisk = 1;
+  static const NSFileManagerUnmountWithoutUI = 2;
+}
+
+/// The policies the file manager can apply to resolve conflicts when uploading a local version of a file.
+enum NSFileManagerUploadLocalVersionConflictPolicy {
+  NSFileManagerUploadConflictPolicyDefault(0),
+  NSFileManagerUploadConflictPolicyFailOnConflict(1);
+
+  final int value;
+  const NSFileManagerUploadLocalVersionConflictPolicy(this.value);
+
+  static NSFileManagerUploadLocalVersionConflictPolicy fromValue(
+    int value,
+  ) => switch (value) {
+    0 => NSFileManagerUploadConflictPolicyDefault,
+    1 => NSFileManagerUploadConflictPolicyFailOnConflict,
+    _ => throw ArgumentError(
+      'Unknown value for NSFileManagerUploadLocalVersionConflictPolicy: $value',
+    ),
+  };
+}
+
+/// WARNING: NSFileVersion is a stub. To generate bindings for this class, include
+/// NSFileVersion in your config's objc-interfaces list.
+///
+/// NSFileVersion
+extension type NSFileVersion._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject {
+  /// Constructs a [NSFileVersion] that points to the same underlying object as [other].
+  NSFileVersion.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal(
+      'NSFileVersion',
+      iOS: (false, (5, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+  }
+
+  /// Constructs a [NSFileVersion] that wraps the given raw object pointer.
+  NSFileVersion.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal(
+      'NSFileVersion',
+      iOS: (false, (5, 0, 0)),
+      macOS: (false, (10, 7, 0)),
+    );
+  }
+}
+
+enum NSSearchPathDirectory {
+  NSApplicationDirectory(1),
+  NSDemoApplicationDirectory(2),
+  NSDeveloperApplicationDirectory(3),
+  NSAdminApplicationDirectory(4),
+  NSLibraryDirectory(5),
+  NSDeveloperDirectory(6),
+  NSUserDirectory(7),
+  NSDocumentationDirectory(8),
+  NSDocumentDirectory(9),
+  NSCoreServiceDirectory(10),
+  NSAutosavedInformationDirectory(11),
+  NSDesktopDirectory(12),
+  NSCachesDirectory(13),
+  NSApplicationSupportDirectory(14),
+  NSDownloadsDirectory(15),
+  NSInputMethodsDirectory(16),
+  NSMoviesDirectory(17),
+  NSMusicDirectory(18),
+  NSPicturesDirectory(19),
+  NSPrinterDescriptionDirectory(20),
+  NSSharedPublicDirectory(21),
+  NSPreferencePanesDirectory(22),
+  NSApplicationScriptsDirectory(23),
+  NSItemReplacementDirectory(99),
+  NSAllApplicationsDirectory(100),
+  NSAllLibrariesDirectory(101),
+  NSTrashDirectory(102);
+
+  final int value;
+  const NSSearchPathDirectory(this.value);
+
+  static NSSearchPathDirectory fromValue(int value) => switch (value) {
+    1 => NSApplicationDirectory,
+    2 => NSDemoApplicationDirectory,
+    3 => NSDeveloperApplicationDirectory,
+    4 => NSAdminApplicationDirectory,
+    5 => NSLibraryDirectory,
+    6 => NSDeveloperDirectory,
+    7 => NSUserDirectory,
+    8 => NSDocumentationDirectory,
+    9 => NSDocumentDirectory,
+    10 => NSCoreServiceDirectory,
+    11 => NSAutosavedInformationDirectory,
+    12 => NSDesktopDirectory,
+    13 => NSCachesDirectory,
+    14 => NSApplicationSupportDirectory,
+    15 => NSDownloadsDirectory,
+    16 => NSInputMethodsDirectory,
+    17 => NSMoviesDirectory,
+    18 => NSMusicDirectory,
+    19 => NSPicturesDirectory,
+    20 => NSPrinterDescriptionDirectory,
+    21 => NSSharedPublicDirectory,
+    22 => NSPreferencePanesDirectory,
+    23 => NSApplicationScriptsDirectory,
+    99 => NSItemReplacementDirectory,
+    100 => NSAllApplicationsDirectory,
+    101 => NSAllLibrariesDirectory,
+    102 => NSTrashDirectory,
+    _ => throw ArgumentError('Unknown value for NSSearchPathDirectory: $value'),
+  };
+}
+
+sealed class NSSearchPathDomainMask {
+  static const NSUserDomainMask = 1;
+  static const NSLocalDomainMask = 2;
+  static const NSNetworkDomainMask = 4;
+  static const NSSystemDomainMask = 8;
+  static const NSAllDomainsMask = 65535;
+}
+
+enum NSURLRelationship {
+  NSURLRelationshipContains(0),
+  NSURLRelationshipSame(1),
+  NSURLRelationshipOther(2);
+
+  final int value;
+  const NSURLRelationship(this.value);
+
+  static NSURLRelationship fromValue(int value) => switch (value) {
+    0 => NSURLRelationshipContains,
+    1 => NSURLRelationshipSame,
+    2 => NSURLRelationshipOther,
+    _ => throw ArgumentError('Unknown value for NSURLRelationship: $value'),
+  };
+}
+
 /// WARNING: NSUUID is a stub. To generate bindings for this class, include
 /// NSUUID in your config's objc-interfaces list.
 ///
@@ -84,6 +1907,784 @@ extension type NSUUID._(objc.ObjCObject object$)
       'NSUUID',
       iOS: (false, (6, 0, 0)),
       macOS: (false, (10, 8, 0)),
+    );
+  }
+}
+
+/// NSUserInformation
+extension NSUserInformation on NSFileManager {
+  /// homeDirectoryForCurrentUser
+  objc.NSURL get homeDirectoryForCurrentUser {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.homeDirectoryForCurrentUser',
+      iOS: (true, null),
+      macOS: (false, (10, 12, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_homeDirectoryForCurrentUser,
+    );
+    return objc.NSURL.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// homeDirectoryForUser:
+  objc.NSURL? homeDirectoryForUser(objc.NSString userName) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = userName.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.homeDirectoryForUser:',
+      iOS: (true, null),
+      macOS: (false, (10, 12, 0)),
+    );
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.pointer,
+      _sel_homeDirectoryForUser_,
+      _$$ref$1.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSURL.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// temporaryDirectory
+  objc.NSURL get temporaryDirectory {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'NSFileManager.temporaryDirectory',
+      iOS: (false, (10, 0, 0)),
+      macOS: (false, (10, 12, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_temporaryDirectory);
+    return objc.NSURL.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+sealed class NSVolumeEnumerationOptions {
+  static const NSVolumeEnumerationSkipHiddenVolumes = 2;
+  static const NSVolumeEnumerationProduceFileReferenceURLs = 4;
+}
+
+/// Construction methods for `objc.ObjCBlock<ffi.Bool Function(objc.NSURL, objc.NSError)>`.
+abstract final class ObjCBlock_bool_NSURL_NSError {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<ffi.Bool Function(objc.NSURL, objc.NSError)>
+  fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<ffi.Bool Function(objc.NSURL, objc.NSError)>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<ffi.Bool Function(objc.NSURL, objc.NSError)>
+  fromFunctionPointer(
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl> arg0,
+          ffi.Pointer<objc.ObjCObjectImpl> arg1,
+        )
+      >
+    >
+    ptr,
+  ) => objc.ObjCBlock<ffi.Bool Function(objc.NSURL, objc.NSError)>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Bool Function(objc.NSURL, objc.NSError)>
+  fromFunction(
+    bool Function(objc.NSURL, objc.NSError) fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<ffi.Bool Function(objc.NSURL, objc.NSError)>(
+    objc.newClosureBlock(_closureCallable, (
+      ffi.Pointer<objc.ObjCObjectImpl> arg0,
+      ffi.Pointer<objc.ObjCObjectImpl> arg1,
+    ) {
+      return fn(
+        objc.NSURL.fromPointer(arg0, retain: true, release: true),
+        objc.NSError.fromPointer(arg1, retain: true, release: true),
+      );
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  static bool _fnPtrTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) => block.ref.target
+      .cast<
+        ffi.NativeFunction<
+          ffi.Bool Function(
+            ffi.Pointer<objc.ObjCObjectImpl> arg0,
+            ffi.Pointer<objc.ObjCObjectImpl> arg1,
+          )
+        >
+      >()
+      .asFunction<
+        bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >()(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Bool Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_fnPtrTrampoline, false)
+          .cast();
+  static bool _closureTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) =>
+      (objc.getBlockClosure(block)
+          as bool Function(
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          ))(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Bool Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_closureTrampoline, false)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<ffi.Bool Function(objc.NSURL, objc.NSError)>`.
+extension ObjCBlock_bool_NSURL_NSError$CallExtension
+    on objc.ObjCBlock<ffi.Bool Function(objc.NSURL, objc.NSError)> {
+  bool call(objc.NSURL arg0, objc.NSError arg1) {
+    final _$$ref = arg0.ref;
+    final _$$ref$1 = arg1.ref;
+    return ref.pointer.ref.invoke
+        .cast<
+          ffi.NativeFunction<
+            ffi.Bool Function(
+              ffi.Pointer<objc.ObjCBlockImpl> block,
+              ffi.Pointer<objc.ObjCObjectImpl> arg0,
+              ffi.Pointer<objc.ObjCObjectImpl> arg1,
+            )
+          >
+        >()
+        .asFunction<
+          bool Function(
+            ffi.Pointer<objc.ObjCBlockImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          )
+        >()(ref.pointer, _$$ref.pointer, _$$ref$1.pointer);
+  }
+}
+
+/// Construction methods for `objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>`.
+abstract final class ObjCBlock_ffiVoid_NSDictionary_NSError {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>
+  fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>
+  fromFunctionPointer(
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl> arg0,
+          ffi.Pointer<objc.ObjCObjectImpl> arg1,
+        )
+      >
+    >
+    ptr,
+  ) => objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>
+  fromFunction(
+    void Function(objc.NSDictionary?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>(
+    objc.newClosureBlock(_closureCallable, (
+      ffi.Pointer<objc.ObjCObjectImpl> arg0,
+      ffi.Pointer<objc.ObjCObjectImpl> arg1,
+    ) {
+      return fn(
+        arg0.address == 0
+            ? null
+            : objc.NSDictionary.fromPointer(arg0, retain: true, release: true),
+        arg1.address == 0
+            ? null
+            : objc.NSError.fromPointer(arg1, retain: true, release: true),
+      );
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a listener block from a Dart function.
+  ///
+  /// This block can be invoked from any thread, but only supports void
+  /// functions, and is not run synchronously. Async functions (ie returning
+  /// Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>
+  listener(
+    void Function(objc.NSDictionary?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>(
+      objc.newBlockPort(_1wn8gtq_wrapListenerBlock_pfv6jd, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_t18jcw.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  /// Creates a blocking block from a Dart function.
+  ///
+  /// This callback can be invoked from any native thread, and will block the
+  /// caller until the callback is handled by the Dart isolate that created
+  /// the block. Async functions (ie returning Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC. If the owner isolate
+  /// has shut down, and the block is invoked by native code, it may block
+  /// indefinitely, or have other undefined behavior.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>
+  blocking(
+    void Function(objc.NSDictionary?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>(
+      objc.newBlockingBlockPort(_1wn8gtq_wrapBlockingBlock_pfv6jd, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_t18jcw.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  static void _fnPtrTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) => block.ref.target
+      .cast<
+        ffi.NativeFunction<
+          ffi.Void Function(
+            ffi.Pointer<objc.ObjCObjectImpl> arg0,
+            ffi.Pointer<objc.ObjCObjectImpl> arg1,
+          )
+        >
+      >()
+      .asFunction<
+        void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >()(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_fnPtrTrampoline)
+          .cast();
+  static void _closureTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) =>
+      (objc.getBlockClosure(block)
+          as void Function(
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          ))(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_closureTrampoline)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>`.
+extension ObjCBlock_ffiVoid_NSDictionary_NSError$CallExtension
+    on objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)> {
+  void call(objc.NSDictionary? arg0, objc.NSError? arg1) {
+    final _$$ref = arg0?.ref;
+    final _$$ref$1 = arg1?.ref;
+    return ref.pointer.ref.invoke
+        .cast<
+          ffi.NativeFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl> block,
+              ffi.Pointer<objc.ObjCObjectImpl> arg0,
+              ffi.Pointer<objc.ObjCObjectImpl> arg1,
+            )
+          >
+        >()
+        .asFunction<
+          void Function(
+            ffi.Pointer<objc.ObjCBlockImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          )
+        >()(
+      ref.pointer,
+      _$$ref?.pointer ?? ffi.nullptr,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+}
+
+/// Construction methods for `objc.ObjCBlock<ffi.Void Function(objc.NSError?)>`.
+abstract final class ObjCBlock_ffiVoid_NSError {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSError?)> fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<ffi.Void Function(objc.NSError?)>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSError?)> fromFunctionPointer(
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> arg0)
+      >
+    >
+    ptr,
+  ) => objc.ObjCBlock<ffi.Void Function(objc.NSError?)>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSError?)> fromFunction(
+    void Function(objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<ffi.Void Function(objc.NSError?)>(
+    objc.newClosureBlock(_closureCallable, (
+      ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ) {
+      return fn(
+        arg0.address == 0
+            ? null
+            : objc.NSError.fromPointer(arg0, retain: true, release: true),
+      );
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a listener block from a Dart function.
+  ///
+  /// This block can be invoked from any thread, but only supports void
+  /// functions, and is not run synchronously. Async functions (ie returning
+  /// Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSError?)> listener(
+    void Function(objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(objc.NSError?)>(
+      objc.newBlockPort(_1wn8gtq_wrapListenerBlock_xtuoz7, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_117e0ww.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  /// Creates a blocking block from a Dart function.
+  ///
+  /// This callback can be invoked from any native thread, and will block the
+  /// caller until the callback is handled by the Dart isolate that created
+  /// the block. Async functions (ie returning Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC. If the owner isolate
+  /// has shut down, and the block is invoked by native code, it may block
+  /// indefinitely, or have other undefined behavior.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSError?)> blocking(
+    void Function(objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(objc.NSError?)>(
+      objc.newBlockingBlockPort(_1wn8gtq_wrapBlockingBlock_xtuoz7, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_117e0ww.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  static void _fnPtrTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+  ) => block.ref.target
+      .cast<
+        ffi.NativeFunction<
+          ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> arg0)
+        >
+      >()
+      .asFunction<void Function(ffi.Pointer<objc.ObjCObjectImpl>)>()(arg0);
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_fnPtrTrampoline)
+          .cast();
+  static void _closureTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+  ) =>
+      (objc.getBlockClosure(block)
+          as void Function(ffi.Pointer<objc.ObjCObjectImpl>))(arg0);
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_closureTrampoline)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<ffi.Void Function(objc.NSError?)>`.
+extension ObjCBlock_ffiVoid_NSError$CallExtension
+    on objc.ObjCBlock<ffi.Void Function(objc.NSError?)> {
+  void call(objc.NSError? arg0) {
+    final _$$ref = arg0?.ref;
+    return ref.pointer.ref.invoke
+        .cast<
+          ffi.NativeFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl> block,
+              ffi.Pointer<objc.ObjCObjectImpl> arg0,
+            )
+          >
+        >()
+        .asFunction<
+          void Function(
+            ffi.Pointer<objc.ObjCBlockImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          )
+        >()(ref.pointer, _$$ref?.pointer ?? ffi.nullptr);
+  }
+}
+
+/// Construction methods for `objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>`.
+abstract final class ObjCBlock_ffiVoid_NSFileVersion_NSError {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>
+  fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>
+  fromFunctionPointer(
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl> arg0,
+          ffi.Pointer<objc.ObjCObjectImpl> arg1,
+        )
+      >
+    >
+    ptr,
+  ) => objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>
+  fromFunction(
+    void Function(NSFileVersion?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>(
+    objc.newClosureBlock(_closureCallable, (
+      ffi.Pointer<objc.ObjCObjectImpl> arg0,
+      ffi.Pointer<objc.ObjCObjectImpl> arg1,
+    ) {
+      return fn(
+        arg0.address == 0
+            ? null
+            : NSFileVersion.fromPointer(arg0, retain: true, release: true),
+        arg1.address == 0
+            ? null
+            : objc.NSError.fromPointer(arg1, retain: true, release: true),
+      );
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a listener block from a Dart function.
+  ///
+  /// This block can be invoked from any thread, but only supports void
+  /// functions, and is not run synchronously. Async functions (ie returning
+  /// Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>
+  listener(
+    void Function(NSFileVersion?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>(
+      objc.newBlockPort(_1wn8gtq_wrapListenerBlock_pfv6jd, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_iyog2s.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  /// Creates a blocking block from a Dart function.
+  ///
+  /// This callback can be invoked from any native thread, and will block the
+  /// caller until the callback is handled by the Dart isolate that created
+  /// the block. Async functions (ie returning Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC. If the owner isolate
+  /// has shut down, and the block is invoked by native code, it may block
+  /// indefinitely, or have other undefined behavior.
+  static objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>
+  blocking(
+    void Function(NSFileVersion?, objc.NSError?) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>(
+      objc.newBlockingBlockPort(_1wn8gtq_wrapBlockingBlock_pfv6jd, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_iyog2s.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0, args.arg1);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  static void _fnPtrTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) => block.ref.target
+      .cast<
+        ffi.NativeFunction<
+          ffi.Void Function(
+            ffi.Pointer<objc.ObjCObjectImpl> arg0,
+            ffi.Pointer<objc.ObjCObjectImpl> arg1,
+          )
+        >
+      >()
+      .asFunction<
+        void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >()(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_fnPtrTrampoline)
+          .cast();
+  static void _closureTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ffi.Pointer<objc.ObjCObjectImpl> arg1,
+  ) =>
+      (objc.getBlockClosure(block)
+          as void Function(
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          ))(arg0, arg1);
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_closureTrampoline)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>`.
+extension ObjCBlock_ffiVoid_NSFileVersion_NSError$CallExtension
+    on objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)> {
+  void call(NSFileVersion? arg0, objc.NSError? arg1) {
+    final _$$ref = arg0?.ref;
+    final _$$ref$1 = arg1?.ref;
+    return ref.pointer.ref.invoke
+        .cast<
+          ffi.NativeFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl> block,
+              ffi.Pointer<objc.ObjCObjectImpl> arg0,
+              ffi.Pointer<objc.ObjCObjectImpl> arg1,
+            )
+          >
+        >()
+        .asFunction<
+          void Function(
+            ffi.Pointer<objc.ObjCBlockImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          )
+        >()(
+      ref.pointer,
+      _$$ref?.pointer ?? ffi.nullptr,
+      _$$ref$1?.pointer ?? ffi.nullptr,
     );
   }
 }
@@ -449,12 +3050,146 @@ enum UIUserInterfaceIdiom {
   };
 }
 
+extension type _BlockArgs_117e0ww._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [_BlockArgs_117e0ww] that points to the same underlying object as [other].
+  _BlockArgs_117e0ww.as(objc.ObjCObject other) : object$ = other {
+    assert(isA(object$));
+  }
+
+  /// Constructs a [_BlockArgs_117e0ww] that wraps the given raw object pointer.
+  _BlockArgs_117e0ww.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [_BlockArgs_117e0ww].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class__BlockArgs_117e0ww,
+        );
+}
+
+extension _BlockArgs_117e0ww$Methods on _BlockArgs_117e0ww {
+  objc.NSError? get arg0 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg0);
+    return $ret.address == 0
+        ? null
+        : objc.NSError.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+extension type _BlockArgs_iyog2s._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [_BlockArgs_iyog2s] that points to the same underlying object as [other].
+  _BlockArgs_iyog2s.as(objc.ObjCObject other) : object$ = other {
+    assert(isA(object$));
+  }
+
+  /// Constructs a [_BlockArgs_iyog2s] that wraps the given raw object pointer.
+  _BlockArgs_iyog2s.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [_BlockArgs_iyog2s].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class__BlockArgs_iyog2s,
+        );
+}
+
+extension _BlockArgs_iyog2s$Methods on _BlockArgs_iyog2s {
+  NSFileVersion? get arg0 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg0);
+    return $ret.address == 0
+        ? null
+        : NSFileVersion.fromPointer($ret, retain: true, release: true);
+  }
+
+  objc.NSError? get arg1 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg1);
+    return $ret.address == 0
+        ? null
+        : objc.NSError.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+extension type _BlockArgs_t18jcw._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [_BlockArgs_t18jcw] that points to the same underlying object as [other].
+  _BlockArgs_t18jcw.as(objc.ObjCObject other) : object$ = other {
+    assert(isA(object$));
+  }
+
+  /// Constructs a [_BlockArgs_t18jcw] that wraps the given raw object pointer.
+  _BlockArgs_t18jcw.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [_BlockArgs_t18jcw].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class__BlockArgs_t18jcw,
+        );
+}
+
+extension _BlockArgs_t18jcw$Methods on _BlockArgs_t18jcw {
+  objc.NSDictionary? get arg0 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg0);
+    return $ret.address == 0
+        ? null
+        : objc.NSDictionary.fromPointer($ret, retain: true, release: true);
+  }
+
+  objc.NSError? get arg1 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg1);
+    return $ret.address == 0
+        ? null
+        : objc.NSError.fromPointer($ret, retain: true, release: true);
+  }
+}
+
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(symbol: 'OBJC_CLASS_\$_NSBundle')
 external ffi.Pointer<objc.ObjCObjectImpl> _class_NSBundle_raw;
 final _class_NSBundle = objc.getClass(
   "NSBundle",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class_NSBundle_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$_NSFileManager',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class_NSFileManager_raw;
+final _class_NSFileManager = objc.getClass(
+  "NSFileManager",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class_NSFileManager_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(symbol: 'OBJC_CLASS_\$_UIDevice')
@@ -465,6 +3200,76 @@ final _class_UIDevice = objc.getClass(
     _class_UIDevice_raw,
   ).cast(),
 );
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$__1wn8gtq_BlockArgs_xtuoz7',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_117e0ww_raw;
+final _class__BlockArgs_117e0ww = objc.getClass(
+  "_1wn8gtq_BlockArgs_xtuoz7",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class__BlockArgs_117e0ww_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$__1wn8gtq_BlockArgs_pfv6jd',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_iyog2s_raw;
+final _class__BlockArgs_iyog2s = objc.getClass(
+  "_1wn8gtq_BlockArgs_pfv6jd",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class__BlockArgs_iyog2s_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$__1wn8gtq_BlockArgs_pfv6jd',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_t18jcw_raw;
+final _class__BlockArgs_t18jcw = objc.getClass(
+  "_1wn8gtq_BlockArgs_pfv6jd",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class__BlockArgs_t18jcw_raw,
+  ).cast(),
+);
+final _objc_msgSend_10z0g14 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Long,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        int,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
+final _objc_msgSend_12kqj12 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.UnsignedLong,
+          ffi.UnsignedLong,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<objc.ObjCObjectImpl> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+        int,
+      )
+    >();
 final _objc_msgSend_130mcug = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -499,6 +3304,25 @@ final _objc_msgSend_151sglz = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
       )
     >();
+final _objc_msgSend_17amj0z = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Bool,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<objc.ObjCObjectImpl> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        bool,
+      )
+    >();
 final _objc_msgSend_19nvye5 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -516,6 +3340,54 @@ final _objc_msgSend_19nvye5 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
       )
     >();
+final _objc_msgSend_1axzbp9 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.UnsignedLong,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<objc.ObjCObjectImpl> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        int,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_1crui9 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.UnsignedLong,
+          ffi.UnsignedLong,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Bool,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<objc.ObjCObjectImpl> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+        int,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        bool,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
 final _objc_msgSend_1cwp428 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -531,6 +3403,84 @@ final _objc_msgSend_1cwp428 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
         ffi.Pointer<objc.NSZone>,
+      )
+    >();
+final _objc_msgSend_1er12ey = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Long,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        int,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
+final _objc_msgSend_1fuj22f = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<ffi.Bool>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<ffi.Bool>,
+      )
+    >();
+final _objc_msgSend_1lhpu4m = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<objc.ObjCObjectImpl> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_1lsax7n = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
       )
     >();
 final _objc_msgSend_1ogkvr5 = objc.msgSendPointer
@@ -580,6 +3530,23 @@ final _objc_msgSend_1s56lr9 = objc.msgSendPointer
         bool,
       )
     >();
+final _objc_msgSend_1sotr3r = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<objc.ObjCObjectImpl> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
 final _objc_msgSend_1ug6jk3 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -625,6 +3592,117 @@ final _objc_msgSend_2cgrxlFpret = objc.msgSendFpretPointer
         ffi.Pointer<objc.ObjCSelector>,
       )
     >();
+final _objc_msgSend_4w6uxs = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.UnsignedLong,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        int,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_5yys50 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.UnsignedLong,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        int,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
+final _objc_msgSend_6z4k82 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_70y61a = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Bool,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        bool,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_74a1at = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.UnsignedLong,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<objc.ObjCObjectImpl> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        int,
+      )
+    >();
 final _objc_msgSend_91o635 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -638,6 +3716,155 @@ final _objc_msgSend_91o635 = objc.msgSendPointer
       bool Function(
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_b99g2z = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<objc.ObjCObjectImpl> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_erqryg = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<ffi.Char>,
+          ffi.UnsignedLong,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<objc.ObjCObjectImpl> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<ffi.Char>,
+        int,
+      )
+    >();
+final _objc_msgSend_fx4ekv = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.UnsignedLong,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<objc.ObjCObjectImpl> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        int,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
+final _objc_msgSend_gtxojt = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
+final _objc_msgSend_gvucxc = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<ffi.Long>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<ffi.Long>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_k3avh6 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Bool,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        bool,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_l9p60w = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
       )
     >();
 final _objc_msgSend_mabicu = objc.msgSendPointer
@@ -674,6 +3901,50 @@ final _objc_msgSend_mabicuFpret = objc.msgSendFpretPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
       )
     >();
+final _objc_msgSend_n2wx31 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<ffi.Long>,
+          ffi.UnsignedLong,
+          ffi.UnsignedLong,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<ffi.Long>,
+        int,
+        int,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_o762yo = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
 final _objc_msgSend_rtovu5 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -689,20 +3960,195 @@ final _objc_msgSend_rtovu5 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
       )
     >();
+final _objc_msgSend_tyshih = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_uffm97 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<ffi.Char> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<ffi.Char> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
+final _objc_msgSend_xtuoz7 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
+late final _sel_URLForDirectory_inDomain_appropriateForURL_create_error_ = objc
+    .registerName("URLForDirectory:inDomain:appropriateForURL:create:error:");
+late final _sel_URLForPublishingUbiquitousItemAtURL_expirationDate_error_ = objc
+    .registerName("URLForPublishingUbiquitousItemAtURL:expirationDate:error:");
+late final _sel_URLForUbiquityContainerIdentifier_ = objc.registerName(
+  "URLForUbiquityContainerIdentifier:",
+);
+late final _sel_URLsForDirectory_inDomains_ = objc.registerName(
+  "URLsForDirectory:inDomains:",
+);
 late final _sel_alloc = objc.registerName("alloc");
 late final _sel_allocWithZone_ = objc.registerName("allocWithZone:");
+late final _sel_arg0 = objc.registerName("arg0");
+late final _sel_arg1 = objc.registerName("arg1");
+late final _sel_attributesOfFileSystemForPath_error_ = objc.registerName(
+  "attributesOfFileSystemForPath:error:",
+);
+late final _sel_attributesOfItemAtPath_error_ = objc.registerName(
+  "attributesOfItemAtPath:error:",
+);
 late final _sel_batteryLevel = objc.registerName("batteryLevel");
 late final _sel_batteryState = objc.registerName("batteryState");
 late final _sel_beginGeneratingDeviceOrientationNotifications = objc
     .registerName("beginGeneratingDeviceOrientationNotifications");
+late final _sel_changeCurrentDirectoryPath_ = objc.registerName(
+  "changeCurrentDirectoryPath:",
+);
+late final _sel_changeFileAttributes_atPath_ = objc.registerName(
+  "changeFileAttributes:atPath:",
+);
+late final _sel_componentsToDisplayForPath_ = objc.registerName(
+  "componentsToDisplayForPath:",
+);
+late final _sel_containerURLForSecurityApplicationGroupIdentifier_ = objc
+    .registerName("containerURLForSecurityApplicationGroupIdentifier:");
+late final _sel_contentsAtPath_ = objc.registerName("contentsAtPath:");
+late final _sel_contentsEqualAtPath_andPath_ = objc.registerName(
+  "contentsEqualAtPath:andPath:",
+);
+late final _sel_contentsOfDirectoryAtPath_error_ = objc.registerName(
+  "contentsOfDirectoryAtPath:error:",
+);
+late final _sel_contentsOfDirectoryAtURL_includingPropertiesForKeys_options_error_ =
+    objc.registerName(
+      "contentsOfDirectoryAtURL:includingPropertiesForKeys:options:error:",
+    );
+late final _sel_copyItemAtPath_toPath_error_ = objc.registerName(
+  "copyItemAtPath:toPath:error:",
+);
+late final _sel_copyItemAtURL_toURL_error_ = objc.registerName(
+  "copyItemAtURL:toURL:error:",
+);
+late final _sel_createDirectoryAtPath_attributes_ = objc.registerName(
+  "createDirectoryAtPath:attributes:",
+);
+late final _sel_createDirectoryAtPath_withIntermediateDirectories_attributes_error_ =
+    objc.registerName(
+      "createDirectoryAtPath:withIntermediateDirectories:attributes:error:",
+    );
+late final _sel_createDirectoryAtURL_withIntermediateDirectories_attributes_error_ =
+    objc.registerName(
+      "createDirectoryAtURL:withIntermediateDirectories:attributes:error:",
+    );
+late final _sel_createFileAtPath_contents_attributes_ = objc.registerName(
+  "createFileAtPath:contents:attributes:",
+);
+late final _sel_createSymbolicLinkAtPath_pathContent_ = objc.registerName(
+  "createSymbolicLinkAtPath:pathContent:",
+);
+late final _sel_createSymbolicLinkAtPath_withDestinationPath_error_ = objc
+    .registerName("createSymbolicLinkAtPath:withDestinationPath:error:");
+late final _sel_createSymbolicLinkAtURL_withDestinationURL_error_ = objc
+    .registerName("createSymbolicLinkAtURL:withDestinationURL:error:");
 late final _sel_currentDevice = objc.registerName("currentDevice");
+late final _sel_currentDirectoryPath = objc.registerName(
+  "currentDirectoryPath",
+);
+late final _sel_defaultManager = objc.registerName("defaultManager");
+late final _sel_delegate = objc.registerName("delegate");
+late final _sel_destinationOfSymbolicLinkAtPath_error_ = objc.registerName(
+  "destinationOfSymbolicLinkAtPath:error:",
+);
+late final _sel_directoryContentsAtPath_ = objc.registerName(
+  "directoryContentsAtPath:",
+);
+late final _sel_displayNameAtPath_ = objc.registerName("displayNameAtPath:");
 late final _sel_endGeneratingDeviceOrientationNotifications = objc.registerName(
   "endGeneratingDeviceOrientationNotifications",
+);
+late final _sel_enumeratorAtPath_ = objc.registerName("enumeratorAtPath:");
+late final _sel_enumeratorAtURL_includingPropertiesForKeys_options_errorHandler_ =
+    objc.registerName(
+      "enumeratorAtURL:includingPropertiesForKeys:options:errorHandler:",
+    );
+late final _sel_evictUbiquitousItemAtURL_error_ = objc.registerName(
+  "evictUbiquitousItemAtURL:error:",
+);
+late final _sel_fetchLatestRemoteVersionOfItemAtURL_completionHandler_ = objc
+    .registerName("fetchLatestRemoteVersionOfItemAtURL:completionHandler:");
+late final _sel_fileAttributesAtPath_traverseLink_ = objc.registerName(
+  "fileAttributesAtPath:traverseLink:",
+);
+late final _sel_fileExistsAtPath_ = objc.registerName("fileExistsAtPath:");
+late final _sel_fileExistsAtPath_isDirectory_ = objc.registerName(
+  "fileExistsAtPath:isDirectory:",
+);
+late final _sel_fileSystemAttributesAtPath_ = objc.registerName(
+  "fileSystemAttributesAtPath:",
+);
+late final _sel_fileSystemRepresentationWithPath_ = objc.registerName(
+  "fileSystemRepresentationWithPath:",
+);
+late final _sel_getFileProviderServicesForItemAtURL_completionHandler_ = objc
+    .registerName("getFileProviderServicesForItemAtURL:completionHandler:");
+late final _sel_getRelationship_ofDirectoryAtURL_toItemAtURL_error_ = objc
+    .registerName("getRelationship:ofDirectoryAtURL:toItemAtURL:error:");
+late final _sel_getRelationship_ofDirectory_inDomain_toItemAtURL_error_ = objc
+    .registerName("getRelationship:ofDirectory:inDomain:toItemAtURL:error:");
+late final _sel_homeDirectoryForCurrentUser = objc.registerName(
+  "homeDirectoryForCurrentUser",
+);
+late final _sel_homeDirectoryForUser_ = objc.registerName(
+  "homeDirectoryForUser:",
 );
 late final _sel_identifierForVendor = objc.registerName("identifierForVendor");
 late final _sel_init = objc.registerName("init");
 late final _sel_isBatteryMonitoringEnabled = objc.registerName(
   "isBatteryMonitoringEnabled",
+);
+late final _sel_isDeletableFileAtPath_ = objc.registerName(
+  "isDeletableFileAtPath:",
+);
+late final _sel_isExecutableFileAtPath_ = objc.registerName(
+  "isExecutableFileAtPath:",
 );
 late final _sel_isGeneratingDeviceOrientationNotifications = objc.registerName(
   "isGeneratingDeviceOrientationNotifications",
@@ -714,27 +4160,98 @@ late final _sel_isMultitaskingSupported = objc.registerName(
 late final _sel_isProximityMonitoringEnabled = objc.registerName(
   "isProximityMonitoringEnabled",
 );
+late final _sel_isReadableFileAtPath_ = objc.registerName(
+  "isReadableFileAtPath:",
+);
+late final _sel_isUbiquitousItemAtURL_ = objc.registerName(
+  "isUbiquitousItemAtURL:",
+);
+late final _sel_isWritableFileAtPath_ = objc.registerName(
+  "isWritableFileAtPath:",
+);
+late final _sel_linkItemAtPath_toPath_error_ = objc.registerName(
+  "linkItemAtPath:toPath:error:",
+);
+late final _sel_linkItemAtURL_toURL_error_ = objc.registerName(
+  "linkItemAtURL:toURL:error:",
+);
 late final _sel_localizedModel = objc.registerName("localizedModel");
 late final _sel_model = objc.registerName("model");
+late final _sel_mountedVolumeURLsIncludingResourceValuesForKeys_options_ = objc
+    .registerName("mountedVolumeURLsIncludingResourceValuesForKeys:options:");
+late final _sel_moveItemAtPath_toPath_error_ = objc.registerName(
+  "moveItemAtPath:toPath:error:",
+);
+late final _sel_moveItemAtURL_toURL_error_ = objc.registerName(
+  "moveItemAtURL:toURL:error:",
+);
 late final _sel_name = objc.registerName("name");
 late final _sel_new = objc.registerName("new");
 late final _sel_orientation = objc.registerName("orientation");
+late final _sel_pathContentOfSymbolicLinkAtPath_ = objc.registerName(
+  "pathContentOfSymbolicLinkAtPath:",
+);
+late final _sel_pauseSyncForUbiquitousItemAtURL_completionHandler_ = objc
+    .registerName("pauseSyncForUbiquitousItemAtURL:completionHandler:");
 late final _sel_playInputClick = objc.registerName("playInputClick");
 late final _sel_preservationPriorityForTag_ = objc.registerName(
   "preservationPriorityForTag:",
 );
 late final _sel_proximityState = objc.registerName("proximityState");
+late final _sel_removeItemAtPath_error_ = objc.registerName(
+  "removeItemAtPath:error:",
+);
+late final _sel_removeItemAtURL_error_ = objc.registerName(
+  "removeItemAtURL:error:",
+);
+late final _sel_replaceItemAtURL_withItemAtURL_backupItemName_options_resultingItemURL_error_ =
+    objc.registerName(
+      "replaceItemAtURL:withItemAtURL:backupItemName:options:resultingItemURL:error:",
+    );
+late final _sel_resumeSyncForUbiquitousItemAtURL_withBehavior_completionHandler_ =
+    objc.registerName(
+      "resumeSyncForUbiquitousItemAtURL:withBehavior:completionHandler:",
+    );
+late final _sel_setAttributes_ofItemAtPath_error_ = objc.registerName(
+  "setAttributes:ofItemAtPath:error:",
+);
 late final _sel_setBatteryMonitoringEnabled_ = objc.registerName(
   "setBatteryMonitoringEnabled:",
 );
+late final _sel_setDelegate_ = objc.registerName("setDelegate:");
 late final _sel_setPreservationPriority_forTags_ = objc.registerName(
   "setPreservationPriority:forTags:",
 );
 late final _sel_setProximityMonitoringEnabled_ = objc.registerName(
   "setProximityMonitoringEnabled:",
 );
+late final _sel_setUbiquitous_itemAtURL_destinationURL_error_ = objc
+    .registerName("setUbiquitous:itemAtURL:destinationURL:error:");
+late final _sel_startDownloadingUbiquitousItemAtURL_error_ = objc.registerName(
+  "startDownloadingUbiquitousItemAtURL:error:",
+);
+late final _sel_stringWithFileSystemRepresentation_length_ = objc.registerName(
+  "stringWithFileSystemRepresentation:length:",
+);
+late final _sel_subpathsAtPath_ = objc.registerName("subpathsAtPath:");
+late final _sel_subpathsOfDirectoryAtPath_error_ = objc.registerName(
+  "subpathsOfDirectoryAtPath:error:",
+);
 late final _sel_systemName = objc.registerName("systemName");
 late final _sel_systemVersion = objc.registerName("systemVersion");
+late final _sel_temporaryDirectory = objc.registerName("temporaryDirectory");
+late final _sel_trashItemAtURL_resultingItemURL_error_ = objc.registerName(
+  "trashItemAtURL:resultingItemURL:error:",
+);
+late final _sel_ubiquityIdentityToken = objc.registerName(
+  "ubiquityIdentityToken",
+);
+late final _sel_unmountVolumeAtURL_options_completionHandler_ = objc
+    .registerName("unmountVolumeAtURL:options:completionHandler:");
+late final _sel_uploadLocalVersionOfUbiquitousItemAtURL_withConflictResolutionPolicy_completionHandler_ =
+    objc.registerName(
+      "uploadLocalVersionOfUbiquitousItemAtURL:withConflictResolutionPolicy:completionHandler:",
+    );
 late final _sel_userInterfaceIdiom = objc.registerName("userInterfaceIdiom");
 typedef instancetype = ffi.Pointer<objc.ObjCObjectImpl>;
 typedef Dartinstancetype = objc.ObjCObject;

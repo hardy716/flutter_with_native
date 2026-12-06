@@ -36,12 +36,19 @@ def add(source: str, text: str) -> str:
 
     file_ref, build_file = new_id(), new_id()
 
+    file_type = {
+        ".swift": "sourcecode.swift",
+        ".m": "sourcecode.c.objc",
+        ".h": "sourcecode.c.h",
+        ".c": "sourcecode.c.c",
+    }[pathlib.Path(source).suffix]
+
     insertions = [
         # 1) PBXFileReference
         (
             rf"^\t\t[0-9A-F]{{24}} /\* {ANCHOR} \*/ = \{{isa = PBXFileReference.*$",
             f'\n\t\t{file_ref} /* {source} */ = {{isa = PBXFileReference; '
-            f"fileEncoding = 4; lastKnownFileType = sourcecode.swift; "
+            f"fileEncoding = 4; lastKnownFileType = {file_type}; "
             f'path = {source}; sourceTree = "<group>"; }};',
         ),
         # 2) PBXBuildFile
@@ -61,6 +68,10 @@ def add(source: str, text: str) -> str:
             f"\n\t\t\t\t{build_file} /* {source} in Sources */,",
         ),
     ]
+
+    if file_type == "sourcecode.c.h":
+        # 헤더는 컴파일 대상이 아니므로 Sources 빌드 페이즈에서 제외한다.
+        insertions = [i for i in insertions if "in Sources" not in i[1]]
 
     for pattern, addition in insertions:
         match = re.search(pattern, text, re.M)

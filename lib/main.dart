@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'features/f01_device_info/device_info_page.dart';
 import 'features/f02_package_info/package_info_page.dart';
+import 'features/f03_app_paths/app_paths_page.dart';
 
 void main() {
   runApp(const FlutterWithNativeApp());
@@ -38,6 +39,11 @@ class FeatureListPage extends StatelessWidget {
         title: PackageInfoPage.routeTitle,
         subtitle: 'Bottom-up · Context/PackageManager / NSBundle',
         build: (_) => const PackageInfoPage(),
+      ),
+      (
+        title: AppPathsPage.routeTitle,
+        subtitle: 'Bottom-up · java.io.File / NSFileManager',
+        build: (_) => const AppPathsPage(),
       ),
     ];
 

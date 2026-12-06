@@ -41,5 +41,36 @@
             <action android:name="android.intent.action.PROCESS_TEXT"/>
             <data android:mimeType="text/plain"/>
         </intent>
+
+        <!-- 기능 #4 URL 열기.
+
+             Android 11(API 30)부터 다른 앱의 존재는 기본적으로 보이지 않는다.
+             여기에 선언하지 않은 intent 는 resolveActivity() 가 항상 null 을
+             돌려주고, 브라우저가 설치돼 있어도 canOpen 이 false 가 된다.
+
+             이것은 MethodChannel 이냐 Direct Native Interop 이냐와 무관한
+             매니페스트 차원의 제약이다. url_launcher 도 같은 선언을 요구한다.
+             바인딩을 직접 생성해 플러그인을 대체하더라도 이런 설정은 그대로
+             옮겨와야 한다. -->
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="http"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="tel"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO"/>
+            <data android:scheme="mailto"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="mailto"/>
+        </intent>
     </queries>
 </manifest>

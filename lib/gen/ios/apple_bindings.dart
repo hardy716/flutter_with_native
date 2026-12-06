@@ -23,7 +23,7 @@ const _$objcVersionCheck = objc.ObjCVersionCheck(9, 6);
     >,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _1wn8gtq_wrapBlockingBlock_pfv6jd(
+external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapBlockingBlock_1pl9qdv(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
   ffi.Pointer<
@@ -43,7 +43,47 @@ external ffi.Pointer<objc.ObjCBlockImpl> _1wn8gtq_wrapBlockingBlock_pfv6jd(
     >,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _1wn8gtq_wrapBlockingBlock_xtuoz7(
+external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapBlockingBlock_1s56lr9(
+  int port,
+  ffi.Pointer<objc.DOBJC_Context> context,
+  ffi.Pointer<
+    ffi.NativeFunction<ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> args)>
+  >
+  directInvoke,
+);
+
+@ffi.Native<
+  ffi.Pointer<objc.ObjCBlockImpl> Function(
+    ffi.Int64,
+    ffi.Pointer<objc.DOBJC_Context>,
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> args)
+      >
+    >,
+  )
+>(isLeaf: true)
+external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapBlockingBlock_pfv6jd(
+  int port,
+  ffi.Pointer<objc.DOBJC_Context> context,
+  ffi.Pointer<
+    ffi.NativeFunction<ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> args)>
+  >
+  directInvoke,
+);
+
+@ffi.Native<
+  ffi.Pointer<objc.ObjCBlockImpl> Function(
+    ffi.Int64,
+    ffi.Pointer<objc.DOBJC_Context>,
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> args)
+      >
+    >,
+  )
+>(isLeaf: true)
+external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapBlockingBlock_xtuoz7(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
   ffi.Pointer<
@@ -58,7 +98,7 @@ external ffi.Pointer<objc.ObjCBlockImpl> _1wn8gtq_wrapBlockingBlock_xtuoz7(
     ffi.Pointer<objc.DOBJC_Context>,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _1wn8gtq_wrapListenerBlock_pfv6jd(
+external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapListenerBlock_1pl9qdv(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
 );
@@ -69,10 +109,155 @@ external ffi.Pointer<objc.ObjCBlockImpl> _1wn8gtq_wrapListenerBlock_pfv6jd(
     ffi.Pointer<objc.DOBJC_Context>,
   )
 >(isLeaf: true)
-external ffi.Pointer<objc.ObjCBlockImpl> _1wn8gtq_wrapListenerBlock_xtuoz7(
+external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapListenerBlock_1s56lr9(
   int port,
   ffi.Pointer<objc.DOBJC_Context> context,
 );
+
+@ffi.Native<
+  ffi.Pointer<objc.ObjCBlockImpl> Function(
+    ffi.Int64,
+    ffi.Pointer<objc.DOBJC_Context>,
+  )
+>(isLeaf: true)
+external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapListenerBlock_pfv6jd(
+  int port,
+  ffi.Pointer<objc.DOBJC_Context> context,
+);
+
+@ffi.Native<
+  ffi.Pointer<objc.ObjCBlockImpl> Function(
+    ffi.Int64,
+    ffi.Pointer<objc.DOBJC_Context>,
+  )
+>(isLeaf: true)
+external ffi.Pointer<objc.ObjCBlockImpl> _9847ka_wrapListenerBlock_xtuoz7(
+  int port,
+  ffi.Pointer<objc.DOBJC_Context> context,
+);
+
+/// ActivityContinuation
+extension ActivityContinuation on UIResponder {
+  /// restoreUserActivityState:
+  void restoreUserActivityState(NSUserActivity userActivity) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = userActivity.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.restoreUserActivityState:',
+      iOS: (false, (8, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_restoreUserActivityState_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// setUserActivity:
+  set userActivity(NSUserActivity? value) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = value?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.setUserActivity:',
+      iOS: (false, (8, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setUserActivity_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// updateUserActivityState:
+  void updateUserActivityState(NSUserActivity activity) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = activity.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.updateUserActivityState:',
+      iOS: (false, (8, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_updateUserActivityState_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// userActivity
+  NSUserActivity? get userActivity {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.userActivity',
+      iOS: (false, (8, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_userActivity);
+    return $ret.address == 0
+        ? null
+        : NSUserActivity.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+/// WARNING: CALayerDelegate is a stub. To generate bindings for this class, include
+/// CALayerDelegate in your config's objc-protocols list.
+///
+/// CALayerDelegate
+extension type CALayerDelegate._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [CALayerDelegate] that points to the same underlying object as [other].
+  CALayerDelegate.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [CALayerDelegate] that wraps the given raw object pointer.
+  CALayerDelegate.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+/// DefaultApplication
+extension DefaultApplication on UIApplication {
+  /// Determine whether the application is the current default app for some category of application.
+  ///
+  /// When this method returns `UIApplicationCategoryDefaultStatusIsDefault`, the application
+  /// is the default for the provided category.
+  ///
+  /// When this method returns `UIApplicationCategoryDefaultStatusNotDefault`, the application is
+  /// not the default for the provide category.
+  ///
+  /// Otherwise, this method returns `UIApplicationCategoryDefaultStatusUnavailable`, which is an error
+  /// condition (e.g., the application was rate-limited); the `NSError` object returned in the error
+  /// out-parameter has more information.
+  ///
+  /// The system reserves the right to aggressively rate-limit its response. If the application is
+  /// rate-limited, the method will fail, the error will be `UIApplicationCategoryDefaultErrorRateLimited`
+  /// in the `UIApplicationCategoryDefaultErrorDomain` domain, and two keys will be in the error userInfo
+  /// dictionary: `UIApplicationCategoryDefaultStatusLastProvidedDateErrorKey`, which is the date when
+  /// an answer was last provided to the app, and `UIApplicationCategoryDefaultRetryAvailabilityDateErrorKey`,
+  /// which is the date after which the application can expect to ask again (i.e., will not be
+  /// rate-limited any more).
+  UIApplicationCategoryDefaultStatus defaultStatusForCategory(
+    UIApplicationCategory category,
+  ) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.defaultStatusForCategory:error:',
+      iOS: (false, (18, 2, 0)),
+    );
+    final $err = pkg_ffi.calloc<ffi.Pointer<objc.ObjCObjectImpl>>();
+    try {
+      final $ret = _objc_msgSend_1yelsrr(
+        _$$ref.pointer,
+        _sel_defaultStatusForCategory_error_,
+        category.value,
+        $err,
+      );
+      objc.NSErrorException.checkErrorPointer($err.value);
+      return UIApplicationCategoryDefaultStatus.fromValue($ret);
+    } finally {
+      pkg_ffi.calloc.free($err);
+    }
+  }
+}
 
 /// NSBundleResourceRequestAdditions
 extension NSBundleResourceRequestAdditions on objc.NSBundle {
@@ -1911,6 +2096,64 @@ extension type NSUUID._(objc.ObjCObject object$)
   }
 }
 
+/// WARNING: NSUndoManager is a stub. To generate bindings for this class, include
+/// NSUndoManager in your config's objc-interfaces list.
+///
+/// NSUndoManager
+extension type NSUndoManager._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject {
+  /// Constructs a [NSUndoManager] that points to the same underlying object as [other].
+  NSUndoManager.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal(
+      'NSUndoManager',
+      iOS: (false, (3, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+  }
+
+  /// Constructs a [NSUndoManager] that wraps the given raw object pointer.
+  NSUndoManager.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal(
+      'NSUndoManager',
+      iOS: (false, (3, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+  }
+}
+
+/// WARNING: NSUserActivity is a stub. To generate bindings for this class, include
+/// NSUserActivity in your config's objc-interfaces list.
+///
+/// NSUserActivity
+extension type NSUserActivity._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject {
+  /// Constructs a [NSUserActivity] that points to the same underlying object as [other].
+  NSUserActivity.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal(
+      'NSUserActivity',
+      iOS: (false, (8, 0, 0)),
+      macOS: (false, (10, 10, 0)),
+    );
+  }
+
+  /// Constructs a [NSUserActivity] that wraps the given raw object pointer.
+  NSUserActivity.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal(
+      'NSUserActivity',
+      iOS: (false, (8, 0, 0)),
+      macOS: (false, (10, 10, 0)),
+    );
+  }
+}
+
 /// NSUserInformation
 extension NSUserInformation on NSFileManager {
   /// homeDirectoryForCurrentUser
@@ -1963,6 +2206,135 @@ extension NSUserInformation on NSFileManager {
 sealed class NSVolumeEnumerationOptions {
   static const NSVolumeEnumerationSkipHiddenVolumes = 2;
   static const NSVolumeEnumerationProduceFileReferenceURLs = 4;
+}
+
+/// Construction methods for `objc.ObjCBlock<objc.NSDictionary Function(objc.NSDictionary)>`.
+abstract final class ObjCBlock_NSDictionary_NSDictionary {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<objc.NSDictionary Function(objc.NSDictionary)>
+  fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<objc.NSDictionary Function(objc.NSDictionary)>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<objc.NSDictionary Function(objc.NSDictionary)>
+  fromFunctionPointer(
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl> arg0,
+        )
+      >
+    >
+    ptr,
+  ) => objc.ObjCBlock<objc.NSDictionary Function(objc.NSDictionary)>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<objc.NSDictionary Function(objc.NSDictionary)>
+  fromFunction(
+    objc.NSDictionary Function(objc.NSDictionary) fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<objc.NSDictionary Function(objc.NSDictionary)>(
+    objc.newClosureBlock(_closureCallable, (
+      ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ) {
+      final _$$ref = fn(
+        objc.NSDictionary.fromPointer(arg0, retain: true, release: true),
+      ).ref;
+      return _$$ref.retainAndAutorelease();
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  static ffi.Pointer<objc.ObjCObjectImpl> _fnPtrTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+  ) => block.ref.target
+      .cast<
+        ffi.NativeFunction<
+          ffi.Pointer<objc.ObjCObjectImpl> Function(
+            ffi.Pointer<objc.ObjCObjectImpl> arg0,
+          )
+        >
+      >()
+      .asFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >()(arg0);
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Pointer<objc.ObjCObjectImpl> Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_fnPtrTrampoline)
+          .cast();
+  static ffi.Pointer<objc.ObjCObjectImpl> _closureTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+  ) =>
+      (objc.getBlockClosure(block)
+          as ffi.Pointer<objc.ObjCObjectImpl> Function(
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          ))(arg0);
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Pointer<objc.ObjCObjectImpl> Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_closureTrampoline)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<objc.NSDictionary Function(objc.NSDictionary)>`.
+extension ObjCBlock_NSDictionary_NSDictionary$CallExtension
+    on objc.ObjCBlock<objc.NSDictionary Function(objc.NSDictionary)> {
+  objc.NSDictionary call(objc.NSDictionary arg0) {
+    final _$$ref$1 = arg0.ref;
+    return objc.NSDictionary.fromPointer(
+      ref.pointer.ref.invoke
+          .cast<
+            ffi.NativeFunction<
+              ffi.Pointer<objc.ObjCObjectImpl> Function(
+                ffi.Pointer<objc.ObjCBlockImpl> block,
+                ffi.Pointer<objc.ObjCObjectImpl> arg0,
+              )
+            >
+          >()
+          .asFunction<
+            ffi.Pointer<objc.ObjCObjectImpl> Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >()(ref.pointer, _$$ref$1.pointer),
+      retain: true,
+      release: true,
+    );
+  }
 }
 
 /// Construction methods for `objc.ObjCBlock<ffi.Bool Function(objc.NSURL, objc.NSError)>`.
@@ -2102,6 +2474,134 @@ extension ObjCBlock_bool_NSURL_NSError$CallExtension
   }
 }
 
+/// Construction methods for `objc.ObjCBlock<ffi.Void Function()>`.
+abstract final class ObjCBlock_ffiVoid {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<ffi.Void Function()> fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<ffi.Void Function()>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<ffi.Void Function()> fromFunctionPointer(
+    ffi.Pointer<ffi.NativeFunction<ffi.Void Function()>> ptr,
+  ) => objc.ObjCBlock<ffi.Void Function()>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function()> fromFunction(
+    void Function() fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<ffi.Void Function()>(
+    objc.newClosureBlock(_closureCallable, () {
+      return fn();
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a listener block from a Dart function.
+  ///
+  /// This block can be invoked from any thread, but only supports void
+  /// functions, and is not run synchronously. Async functions (ie returning
+  /// Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function()> listener(
+    void Function() fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function()>(
+      objc.newBlockPort(
+        _9847ka_wrapListenerBlock_1pl9qdv,
+        (ffi.Pointer<objc.ObjCObjectImpl> rawArgs) => fn(),
+        keepIsolateAlive,
+      ),
+      retain: false,
+      release: true,
+    );
+  }
+
+  /// Creates a blocking block from a Dart function.
+  ///
+  /// This callback can be invoked from any native thread, and will block the
+  /// caller until the callback is handled by the Dart isolate that created
+  /// the block. Async functions (ie returning Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC. If the owner isolate
+  /// has shut down, and the block is invoked by native code, it may block
+  /// indefinitely, or have other undefined behavior.
+  static objc.ObjCBlock<ffi.Void Function()> blocking(
+    void Function() fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function()>(
+      objc.newBlockingBlockPort(
+        _9847ka_wrapBlockingBlock_1pl9qdv,
+        (ffi.Pointer<objc.ObjCObjectImpl> rawArgs) => fn(),
+        keepIsolateAlive,
+      ),
+      retain: false,
+      release: true,
+    );
+  }
+
+  static void _fnPtrTrampoline(ffi.Pointer<objc.ObjCBlockImpl> block) => block
+      .ref
+      .target
+      .cast<ffi.NativeFunction<ffi.Void Function()>>()
+      .asFunction<void Function()>()();
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(ffi.Pointer<objc.ObjCBlockImpl>)
+          >(_fnPtrTrampoline)
+          .cast();
+  static void _closureTrampoline(ffi.Pointer<objc.ObjCBlockImpl> block) =>
+      (objc.getBlockClosure(block) as void Function())();
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(ffi.Pointer<objc.ObjCBlockImpl>)
+          >(_closureTrampoline)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<ffi.Void Function()>`.
+extension ObjCBlock_ffiVoid$CallExtension
+    on objc.ObjCBlock<ffi.Void Function()> {
+  void call() {
+    return ref.pointer.ref.invoke
+        .cast<
+          ffi.NativeFunction<
+            ffi.Void Function(ffi.Pointer<objc.ObjCBlockImpl> block)
+          >
+        >()
+        .asFunction<void Function(ffi.Pointer<objc.ObjCBlockImpl>)>()(
+      ref.pointer,
+    );
+  }
+}
+
 /// Construction methods for `objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>`.
 abstract final class ObjCBlock_ffiVoid_NSDictionary_NSError {
   /// Returns a block that wraps the given raw block pointer.
@@ -2182,7 +2682,7 @@ abstract final class ObjCBlock_ffiVoid_NSDictionary_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>(
-      objc.newBlockPort(_1wn8gtq_wrapListenerBlock_pfv6jd, (
+      objc.newBlockPort(_9847ka_wrapListenerBlock_pfv6jd, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_t18jcw.fromPointer(
@@ -2214,7 +2714,7 @@ abstract final class ObjCBlock_ffiVoid_NSDictionary_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSDictionary?, objc.NSError?)>(
-      objc.newBlockingBlockPort(_1wn8gtq_wrapBlockingBlock_pfv6jd, (
+      objc.newBlockingBlockPort(_9847ka_wrapBlockingBlock_pfv6jd, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_t18jcw.fromPointer(
@@ -2309,8 +2809,177 @@ extension ObjCBlock_ffiVoid_NSDictionary_NSError$CallExtension
   }
 }
 
-/// Construction methods for `objc.ObjCBlock<ffi.Void Function(objc.NSError?)>`.
+/// Construction methods for `objc.ObjCBlock<ffi.Void Function(objc.NSError)>`.
 abstract final class ObjCBlock_ffiVoid_NSError {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSError)> fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<ffi.Void Function(objc.NSError)>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSError)> fromFunctionPointer(
+    ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> arg0)
+      >
+    >
+    ptr,
+  ) => objc.ObjCBlock<ffi.Void Function(objc.NSError)>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSError)> fromFunction(
+    void Function(objc.NSError) fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<ffi.Void Function(objc.NSError)>(
+    objc.newClosureBlock(_closureCallable, (
+      ffi.Pointer<objc.ObjCObjectImpl> arg0,
+    ) {
+      return fn(objc.NSError.fromPointer(arg0, retain: true, release: true));
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a listener block from a Dart function.
+  ///
+  /// This block can be invoked from any thread, but only supports void
+  /// functions, and is not run synchronously. Async functions (ie returning
+  /// Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSError)> listener(
+    void Function(objc.NSError) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(objc.NSError)>(
+      objc.newBlockPort(_9847ka_wrapListenerBlock_xtuoz7, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_b9s2kt.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  /// Creates a blocking block from a Dart function.
+  ///
+  /// This callback can be invoked from any native thread, and will block the
+  /// caller until the callback is handled by the Dart isolate that created
+  /// the block. Async functions (ie returning Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC. If the owner isolate
+  /// has shut down, and the block is invoked by native code, it may block
+  /// indefinitely, or have other undefined behavior.
+  static objc.ObjCBlock<ffi.Void Function(objc.NSError)> blocking(
+    void Function(objc.NSError) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(objc.NSError)>(
+      objc.newBlockingBlockPort(_9847ka_wrapBlockingBlock_xtuoz7, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_b9s2kt.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  static void _fnPtrTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+  ) => block.ref.target
+      .cast<
+        ffi.NativeFunction<
+          ffi.Void Function(ffi.Pointer<objc.ObjCObjectImpl> arg0)
+        >
+      >()
+      .asFunction<void Function(ffi.Pointer<objc.ObjCObjectImpl>)>()(arg0);
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_fnPtrTrampoline)
+          .cast();
+  static void _closureTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    ffi.Pointer<objc.ObjCObjectImpl> arg0,
+  ) =>
+      (objc.getBlockClosure(block)
+          as void Function(ffi.Pointer<objc.ObjCObjectImpl>))(arg0);
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl>,
+              ffi.Pointer<objc.ObjCObjectImpl>,
+            )
+          >(_closureTrampoline)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<ffi.Void Function(objc.NSError)>`.
+extension ObjCBlock_ffiVoid_NSError$CallExtension
+    on objc.ObjCBlock<ffi.Void Function(objc.NSError)> {
+  void call(objc.NSError arg0) {
+    final _$$ref = arg0.ref;
+    return ref.pointer.ref.invoke
+        .cast<
+          ffi.NativeFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl> block,
+              ffi.Pointer<objc.ObjCObjectImpl> arg0,
+            )
+          >
+        >()
+        .asFunction<
+          void Function(
+            ffi.Pointer<objc.ObjCBlockImpl>,
+            ffi.Pointer<objc.ObjCObjectImpl>,
+          )
+        >()(ref.pointer, _$$ref.pointer);
+  }
+}
+
+/// Construction methods for `objc.ObjCBlock<ffi.Void Function(objc.NSError?)>`.
+abstract final class ObjCBlock_ffiVoid_NSError$1 {
   /// Returns a block that wraps the given raw block pointer.
   static objc.ObjCBlock<ffi.Void Function(objc.NSError?)> fromPointer(
     ffi.Pointer<objc.ObjCBlockImpl> pointer, {
@@ -2378,7 +3047,7 @@ abstract final class ObjCBlock_ffiVoid_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSError?)>(
-      objc.newBlockPort(_1wn8gtq_wrapListenerBlock_xtuoz7, (
+      objc.newBlockPort(_9847ka_wrapListenerBlock_xtuoz7, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_117e0ww.fromPointer(
@@ -2409,7 +3078,7 @@ abstract final class ObjCBlock_ffiVoid_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(objc.NSError?)>(
-      objc.newBlockingBlockPort(_1wn8gtq_wrapBlockingBlock_xtuoz7, (
+      objc.newBlockingBlockPort(_9847ka_wrapBlockingBlock_xtuoz7, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_117e0ww.fromPointer(
@@ -2460,7 +3129,7 @@ abstract final class ObjCBlock_ffiVoid_NSError {
 }
 
 /// Call operator for `objc.ObjCBlock<ffi.Void Function(objc.NSError?)>`.
-extension ObjCBlock_ffiVoid_NSError$CallExtension
+extension ObjCBlock_ffiVoid_NSError$1$CallExtension
     on objc.ObjCBlock<ffi.Void Function(objc.NSError?)> {
   void call(objc.NSError? arg0) {
     final _$$ref = arg0?.ref;
@@ -2562,7 +3231,7 @@ abstract final class ObjCBlock_ffiVoid_NSFileVersion_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>(
-      objc.newBlockPort(_1wn8gtq_wrapListenerBlock_pfv6jd, (
+      objc.newBlockPort(_9847ka_wrapListenerBlock_pfv6jd, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_iyog2s.fromPointer(
@@ -2594,7 +3263,7 @@ abstract final class ObjCBlock_ffiVoid_NSFileVersion_NSError {
     bool keepIsolateAlive = true,
   }) {
     return objc.ObjCBlock<ffi.Void Function(NSFileVersion?, objc.NSError?)>(
-      objc.newBlockingBlockPort(_1wn8gtq_wrapBlockingBlock_pfv6jd, (
+      objc.newBlockingBlockPort(_9847ka_wrapBlockingBlock_pfv6jd, (
         ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
       ) {
         final args = _BlockArgs_iyog2s.fromPointer(
@@ -2687,6 +3356,1366 @@ extension ObjCBlock_ffiVoid_NSFileVersion_NSError$CallExtension
       _$$ref$1?.pointer ?? ffi.nullptr,
     );
   }
+}
+
+/// Construction methods for `objc.ObjCBlock<ffi.Void Function(ffi.Bool)>`.
+abstract final class ObjCBlock_ffiVoid_bool {
+  /// Returns a block that wraps the given raw block pointer.
+  static objc.ObjCBlock<ffi.Void Function(ffi.Bool)> fromPointer(
+    ffi.Pointer<objc.ObjCBlockImpl> pointer, {
+    bool retain = false,
+    bool release = false,
+  }) => objc.ObjCBlock<ffi.Void Function(ffi.Bool)>(
+    pointer,
+    retain: retain,
+    release: release,
+  );
+
+  /// Creates a block from a C function pointer.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  static objc.ObjCBlock<ffi.Void Function(ffi.Bool)> fromFunctionPointer(
+    ffi.Pointer<ffi.NativeFunction<ffi.Void Function(ffi.Bool arg0)>> ptr,
+  ) => objc.ObjCBlock<ffi.Void Function(ffi.Bool)>(
+    objc.newPointerBlock(_fnPtrCallable, ptr.cast()),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a block from a Dart function.
+  ///
+  /// This block must be invoked by native code running on the same thread as
+  /// the isolate that registered it. Invoking the block on the wrong thread
+  /// will result in a crash.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(ffi.Bool)> fromFunction(
+    void Function(bool) fn, {
+    bool keepIsolateAlive = true,
+  }) => objc.ObjCBlock<ffi.Void Function(ffi.Bool)>(
+    objc.newClosureBlock(_closureCallable, (bool arg0) {
+      return fn(arg0);
+    }, keepIsolateAlive),
+    retain: false,
+    release: true,
+  );
+
+  /// Creates a listener block from a Dart function.
+  ///
+  /// This block can be invoked from any thread, but only supports void
+  /// functions, and is not run synchronously. Async functions (ie returning
+  /// Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC.
+  static objc.ObjCBlock<ffi.Void Function(ffi.Bool)> listener(
+    void Function(bool) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(ffi.Bool)>(
+      objc.newBlockPort(_9847ka_wrapListenerBlock_1s56lr9, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_k4je64.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  /// Creates a blocking block from a Dart function.
+  ///
+  /// This callback can be invoked from any native thread, and will block the
+  /// caller until the callback is handled by the Dart isolate that created
+  /// the block. Async functions (ie returning Future<void>) are not supported.
+  ///
+  /// If `keepIsolateAlive` is true, this block will keep this isolate alive
+  /// until it is garbage collected by both Dart and ObjC. If the owner isolate
+  /// has shut down, and the block is invoked by native code, it may block
+  /// indefinitely, or have other undefined behavior.
+  static objc.ObjCBlock<ffi.Void Function(ffi.Bool)> blocking(
+    void Function(bool) fn, {
+    bool keepIsolateAlive = true,
+  }) {
+    return objc.ObjCBlock<ffi.Void Function(ffi.Bool)>(
+      objc.newBlockingBlockPort(_9847ka_wrapBlockingBlock_1s56lr9, (
+        ffi.Pointer<objc.ObjCObjectImpl> rawArgs,
+      ) {
+        final args = _BlockArgs_k4je64.fromPointer(
+          rawArgs,
+          retain: false,
+          release: false,
+        );
+
+        fn(args.arg0);
+      }, keepIsolateAlive),
+      retain: false,
+      release: true,
+    );
+  }
+
+  static void _fnPtrTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    bool arg0,
+  ) => block.ref.target
+      .cast<ffi.NativeFunction<ffi.Void Function(ffi.Bool arg0)>>()
+      .asFunction<void Function(bool)>()(arg0);
+  static ffi.Pointer<ffi.Void> _fnPtrCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(ffi.Pointer<objc.ObjCBlockImpl>, ffi.Bool)
+          >(_fnPtrTrampoline)
+          .cast();
+  static void _closureTrampoline(
+    ffi.Pointer<objc.ObjCBlockImpl> block,
+    bool arg0,
+  ) => (objc.getBlockClosure(block) as void Function(bool))(arg0);
+  static ffi.Pointer<ffi.Void> _closureCallable =
+      ffi.Pointer.fromFunction<
+            ffi.Void Function(ffi.Pointer<objc.ObjCBlockImpl>, ffi.Bool)
+          >(_closureTrampoline)
+          .cast();
+}
+
+/// Call operator for `objc.ObjCBlock<ffi.Void Function(ffi.Bool)>`.
+extension ObjCBlock_ffiVoid_bool$CallExtension
+    on objc.ObjCBlock<ffi.Void Function(ffi.Bool)> {
+  void call(bool arg0) {
+    return ref.pointer.ref.invoke
+        .cast<
+          ffi.NativeFunction<
+            ffi.Void Function(
+              ffi.Pointer<objc.ObjCBlockImpl> block,
+              ffi.Bool arg0,
+            )
+          >
+        >()
+        .asFunction<void Function(ffi.Pointer<objc.ObjCBlockImpl>, bool)>()(
+      ref.pointer,
+      arg0,
+    );
+  }
+}
+
+/// UIAlternateApplicationIcons
+extension UIAlternateApplicationIcons on UIApplication {
+  /// alternateIconName
+  objc.NSString? get alternateIconName {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.alternateIconName',
+      iOS: (false, (10, 3, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_alternateIconName);
+    return $ret.address == 0
+        ? null
+        : objc.NSString.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// setAlternateIconName:completionHandler:
+  void setAlternateIconName(
+    objc.NSString? alternateIconName, {
+    objc.ObjCBlock<ffi.Void Function(objc.NSError?)>? completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = alternateIconName?.ref;
+    final _$$ref$2 = completionHandler?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setAlternateIconName:completionHandler:',
+      iOS: (false, (10, 3, 0)),
+    );
+    _objc_msgSend_o762yo(
+      _$$ref.pointer,
+      _sel_setAlternateIconName_completionHandler_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// supportsAlternateIcons
+  bool get supportsAlternateIcons {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.supportsAlternateIcons',
+      iOS: (false, (10, 3, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_supportsAlternateIcons);
+  }
+}
+
+/// WARNING: UIAppearance is a stub. To generate bindings for this class, include
+/// UIAppearance in your config's objc-protocols list.
+///
+/// UIAppearance
+extension type UIAppearance._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [UIAppearance] that points to the same underlying object as [other].
+  UIAppearance.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UIAppearance] that wraps the given raw object pointer.
+  UIAppearance.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+/// WARNING: UIAppearanceContainer is a stub. To generate bindings for this class, include
+/// UIAppearanceContainer in your config's objc-protocols list.
+///
+/// UIAppearanceContainer
+extension type UIAppearanceContainer._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [UIAppearanceContainer] that points to the same underlying object as [other].
+  UIAppearanceContainer.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UIAppearanceContainer] that wraps the given raw object pointer.
+  UIAppearanceContainer.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+/// UIApplication
+extension type UIApplication._(objc.ObjCObject object$)
+    implements objc.ObjCObject, UIResponder {
+  /// Constructs a [UIApplication] that points to the same underlying object as [other].
+  UIApplication.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal('UIApplication', iOS: (false, (2, 0, 0)));
+    assert(isA(object$));
+  }
+
+  /// Constructs a [UIApplication] that wraps the given raw object pointer.
+  UIApplication.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal('UIApplication', iOS: (false, (2, 0, 0)));
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [UIApplication].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class_UIApplication,
+        );
+
+  /// alloc
+  static UIApplication alloc() {
+    final $ret = _objc_msgSend_151sglz(_class_UIApplication, _sel_alloc);
+    return UIApplication.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// allocWithZone:
+  static UIApplication allocWithZone(ffi.Pointer<objc.NSZone> zone) {
+    final $ret = _objc_msgSend_1cwp428(
+      _class_UIApplication,
+      _sel_allocWithZone_,
+      zone,
+    );
+    return UIApplication.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// new
+  static UIApplication new$() {
+    final $ret = _objc_msgSend_151sglz(_class_UIApplication, _sel_new);
+    return UIApplication.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// sharedApplication
+  static UIApplication getSharedApplication() {
+    final $ret = _objc_msgSend_151sglz(
+      _class_UIApplication,
+      _sel_sharedApplication,
+    );
+    return UIApplication.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// Returns a new instance of UIApplication constructed with the default `new` method.
+  UIApplication() : this.as(new$().object$);
+}
+
+extension UIApplication$Methods on UIApplication {
+  /// Asks the system to activate an existing scene, or create a new scene and associate it with your app.
+  /// - Parameters:
+  /// - request: The activation request.
+  /// - errorHandler: A handler to be called if the request fails.
+  void activateSceneSessionForRequest(
+    UISceneSessionActivationRequest request, {
+    objc.ObjCBlock<ffi.Void Function(objc.NSError)>? errorHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = request.ref;
+    final _$$ref$2 = errorHandler?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.activateSceneSessionForRequest:errorHandler:',
+      iOS: (false, (17, 0, 0)),
+    );
+    _objc_msgSend_o762yo(
+      _$$ref.pointer,
+      _sel_activateSceneSessionForRequest_errorHandler_,
+      _$$ref$1.pointer,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// applicationIconBadgeNumber
+  @Deprecated(
+    'Use -[UNUserNotificationCenter setBadgeCount:withCompletionHandler:] instead.',
+  )
+  int get applicationIconBadgeNumber {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.applicationIconBadgeNumber',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_1hz7y9r(
+      _$$ref.pointer,
+      _sel_applicationIconBadgeNumber,
+    );
+  }
+
+  /// applicationState
+  UIApplicationState get applicationState {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.applicationState',
+      iOS: (false, (4, 0, 0)),
+    );
+    final $ret = _objc_msgSend_10g89zc(_$$ref.pointer, _sel_applicationState);
+    return UIApplicationState.fromValue($ret);
+  }
+
+  /// applicationSupportsShakeToEdit
+  bool get applicationSupportsShakeToEdit {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.applicationSupportsShakeToEdit',
+      iOS: (false, (3, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_applicationSupportsShakeToEdit,
+    );
+  }
+
+  /// ! When background refresh is available for an application, it may launched or resumed in the background to handle significant
+  /// location changes, remote notifications, background fetches, etc. Observe UIApplicationBackgroundRefreshStatusDidChangeNotification to
+  /// be notified of changes.
+  UIBackgroundRefreshStatus get backgroundRefreshStatus {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.backgroundRefreshStatus',
+      iOS: (false, (7, 0, 0)),
+    );
+    final $ret = _objc_msgSend_1499xyo(
+      _$$ref.pointer,
+      _sel_backgroundRefreshStatus,
+    );
+    return UIBackgroundRefreshStatus.fromValue($ret);
+  }
+
+  /// backgroundTimeRemaining
+  double get backgroundTimeRemaining {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.backgroundTimeRemaining',
+      iOS: (false, (4, 0, 0)),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_1ukqyt8Fpret(
+            _$$ref.pointer,
+            _sel_backgroundTimeRemaining,
+          )
+        : _objc_msgSend_1ukqyt8(_$$ref.pointer, _sel_backgroundTimeRemaining);
+  }
+
+  /// beginBackgroundTaskWithExpirationHandler:
+  int beginBackgroundTaskWithExpirationHandler(
+    objc.ObjCBlock<ffi.Void Function()>? handler,
+  ) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = handler?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.beginBackgroundTaskWithExpirationHandler:',
+      iOS: (false, (4, 0, 0)),
+    );
+    return _objc_msgSend_10mlopr(
+      _$$ref.pointer,
+      _sel_beginBackgroundTaskWithExpirationHandler_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// beginBackgroundTaskWithName:expirationHandler:
+  int beginBackgroundTaskWithName(
+    objc.NSString? taskName, {
+    objc.ObjCBlock<ffi.Void Function()>? expirationHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = taskName?.ref;
+    final _$$ref$2 = expirationHandler?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.beginBackgroundTaskWithName:expirationHandler:',
+      iOS: (false, (7, 0, 0)),
+    );
+    return _objc_msgSend_jkkt9d(
+      _$$ref.pointer,
+      _sel_beginBackgroundTaskWithName_expirationHandler_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// beginIgnoringInteractionEvents
+  @Deprecated('Use UIView\'s userInteractionEnabled property instead')
+  void beginIgnoringInteractionEvents() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.beginIgnoringInteractionEvents',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_beginIgnoringInteractionEvents);
+  }
+
+  /// canOpenURL:
+  bool canOpenURL(objc.NSURL url) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.canOpenURL:',
+      iOS: (false, (3, 0, 0)),
+    );
+    return _objc_msgSend_19nvye5(
+      _$$ref.pointer,
+      _sel_canOpenURL_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// connectedScenes
+  objc.NSSet get connectedScenes {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.connectedScenes',
+      iOS: (false, (13, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_connectedScenes);
+    return objc.NSSet.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// delegate
+  UIApplicationDelegate? get delegate {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.delegate',
+      iOS: (false, (2, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_delegate);
+    return $ret.address == 0
+        ? null
+        : UIApplicationDelegate.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// endBackgroundTask:
+  void endBackgroundTask(int identifier) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.endBackgroundTask:',
+      iOS: (false, (4, 0, 0)),
+    );
+    _objc_msgSend_1i9r4xy(_$$ref.pointer, _sel_endBackgroundTask_, identifier);
+  }
+
+  /// endIgnoringInteractionEvents
+  @Deprecated('Use UIView\'s userInteractionEnabled property instead')
+  void endIgnoringInteractionEvents() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.endIgnoringInteractionEvents',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_endIgnoringInteractionEvents);
+  }
+
+  /// init
+  UIApplication init() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.init',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.retainAndReturnPointer(),
+      _sel_init,
+    );
+    return UIApplication.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// isIdleTimerDisabled
+  bool get isIdleTimerDisabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.isIdleTimerDisabled',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isIdleTimerDisabled);
+  }
+
+  /// isIgnoringInteractionEvents
+  @Deprecated('Use UIView\'s userInteractionEnabled property instead')
+  bool get isIgnoringInteractionEvents {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.isIgnoringInteractionEvents',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isIgnoringInteractionEvents,
+    );
+  }
+
+  /// isNetworkActivityIndicatorVisible
+  @Deprecated('Provide a custom network activity UI in your app if desired.')
+  bool get isNetworkActivityIndicatorVisible {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.isNetworkActivityIndicatorVisible',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isNetworkActivityIndicatorVisible,
+    );
+  }
+
+  /// isProtectedDataAvailable
+  bool get isProtectedDataAvailable {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.isProtectedDataAvailable',
+      iOS: (false, (4, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isProtectedDataAvailable);
+  }
+
+  /// isStatusBarHidden
+  @Deprecated('Use the statusBarManager property of the window scene instead.')
+  bool get isStatusBarHidden {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.isStatusBarHidden',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isStatusBarHidden);
+  }
+
+  /// keyWindow
+  @Deprecated(
+    'Should not be used for applications that support multiple scenes as it returns a key window across all connected scenes',
+  )
+  UIWindow? get keyWindow {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.keyWindow',
+      iOS: (false, (2, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_keyWindow);
+    return $ret.address == 0
+        ? null
+        : UIWindow.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// openSessions
+  objc.NSSet get openSessions {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.openSessions',
+      iOS: (false, (13, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_openSessions);
+    return objc.NSSet.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// openURL:
+  @Deprecated('Deprecated')
+  bool openURL(objc.NSURL url) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.openURL:',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_19nvye5(
+      _$$ref.pointer,
+      _sel_openURL_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// openURL:options:completionHandler:
+  void openURL$1(
+    objc.NSURL url, {
+    required objc.NSDictionary options,
+    objc.ObjCBlock<ffi.Void Function(ffi.Bool)>? completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = url.ref;
+    final _$$ref$2 = options.ref;
+    final _$$ref$3 = completionHandler?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.openURL:options:completionHandler:',
+      iOS: (false, (10, 0, 0)),
+    );
+    _objc_msgSend_18qun1e(
+      _$$ref.pointer,
+      _sel_openURL_options_completionHandler_,
+      _$$ref$1.pointer,
+      _$$ref$2.pointer,
+      _$$ref$3?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// preferredContentSizeCategory
+  objc.NSString get preferredContentSizeCategory {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.preferredContentSizeCategory',
+      iOS: (false, (7, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_preferredContentSizeCategory,
+    );
+    return objc.NSString.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// requestSceneSessionActivation:userActivity:options:errorHandler:
+  @Deprecated('Please use activateSceneSessionForRequest:errorHandler:')
+  void requestSceneSessionActivation(
+    UISceneSession? sceneSession, {
+    NSUserActivity? userActivity,
+    UISceneActivationRequestOptions? options,
+    objc.ObjCBlock<ffi.Void Function(objc.NSError)>? errorHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sceneSession?.ref;
+    final _$$ref$2 = userActivity?.ref;
+    final _$$ref$3 = options?.ref;
+    final _$$ref$4 = errorHandler?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.requestSceneSessionActivation:userActivity:options:errorHandler:',
+      iOS: (false, (13, 0, 0)),
+    );
+    _objc_msgSend_m7tls4(
+      _$$ref.pointer,
+      _sel_requestSceneSessionActivation_userActivity_options_errorHandler_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+      _$$ref$3?.pointer ?? ffi.nullptr,
+      _$$ref$4?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// requestSceneSessionDestruction:options:errorHandler:
+  void requestSceneSessionDestruction(
+    UISceneSession sceneSession, {
+    UISceneDestructionRequestOptions? options,
+    objc.ObjCBlock<ffi.Void Function(objc.NSError)>? errorHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sceneSession.ref;
+    final _$$ref$2 = options?.ref;
+    final _$$ref$3 = errorHandler?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.requestSceneSessionDestruction:options:errorHandler:',
+      iOS: (false, (13, 0, 0)),
+    );
+    _objc_msgSend_18qun1e(
+      _$$ref.pointer,
+      _sel_requestSceneSessionDestruction_options_errorHandler_,
+      _$$ref$1.pointer,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+      _$$ref$3?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// requestSceneSessionRefresh:
+  void requestSceneSessionRefresh(UISceneSession sceneSession) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sceneSession.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.requestSceneSessionRefresh:',
+      iOS: (false, (13, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_requestSceneSessionRefresh_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// sendAction:to:from:forEvent:
+  bool sendAction(
+    ffi.Pointer<objc.ObjCSelector> action, {
+    objc.ObjCObject? to,
+    objc.ObjCObject? from,
+    UIEvent? forEvent,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = to?.ref;
+    final _$$ref$2 = from?.ref;
+    final _$$ref$3 = forEvent?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.sendAction:to:from:forEvent:',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_175fj4e(
+      _$$ref.pointer,
+      _sel_sendAction_to_from_forEvent_,
+      action,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+      _$$ref$3?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// sendEvent:
+  void sendEvent(UIEvent event) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = event.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.sendEvent:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(_$$ref.pointer, _sel_sendEvent_, _$$ref$1.pointer);
+  }
+
+  /// setApplicationIconBadgeNumber:
+  @Deprecated(
+    'Use -[UNUserNotificationCenter setBadgeCount:withCompletionHandler:] instead.',
+  )
+  set applicationIconBadgeNumber(int value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setApplicationIconBadgeNumber:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_4sp4xj(
+      _$$ref.pointer,
+      _sel_setApplicationIconBadgeNumber_,
+      value,
+    );
+  }
+
+  /// setApplicationSupportsShakeToEdit:
+  set applicationSupportsShakeToEdit(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setApplicationSupportsShakeToEdit:',
+      iOS: (false, (3, 0, 0)),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setApplicationSupportsShakeToEdit_,
+      value,
+    );
+  }
+
+  /// setDelegate:
+  set delegate(UIApplicationDelegate? value) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = value?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setDelegate:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setDelegate_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// setIdleTimerDisabled:
+  set isIdleTimerDisabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setIdleTimerDisabled:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_1s56lr9(_$$ref.pointer, _sel_setIdleTimerDisabled_, value);
+  }
+
+  /// ! The system guarantees that it will not wake up your application for a background fetch more
+  /// frequently than the interval provided. Set to UIApplicationBackgroundFetchIntervalMinimum to be
+  /// woken as frequently as the system desires, or to UIApplicationBackgroundFetchIntervalNever (the
+  /// default) to never be woken for a background fetch.
+  ///
+  /// This setter will have no effect unless your application has the "fetch"
+  /// UIBackgroundMode. See the UIApplicationDelegate method
+  /// `application:performFetchWithCompletionHandler:` for more.
+  @Deprecated('Use a BGAppRefreshTask in the BackgroundTasks framework instead')
+  void setMinimumBackgroundFetchInterval(
+    double minimumBackgroundFetchInterval,
+  ) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setMinimumBackgroundFetchInterval:',
+      iOS: (false, (7, 0, 0)),
+    );
+    _objc_msgSend_hwm8nu(
+      _$$ref.pointer,
+      _sel_setMinimumBackgroundFetchInterval_,
+      minimumBackgroundFetchInterval,
+    );
+  }
+
+  /// setNetworkActivityIndicatorVisible:
+  @Deprecated('Provide a custom network activity UI in your app if desired.')
+  set isNetworkActivityIndicatorVisible(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setNetworkActivityIndicatorVisible:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setNetworkActivityIndicatorVisible_,
+      value,
+    );
+  }
+
+  /// statusBarFrame
+  @Deprecated('Use the statusBarManager property of the window scene instead.')
+  objc.CGRect get statusBarFrame {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.statusBarFrame',
+      iOS: (false, (2, 0, 0)),
+    );
+    final $ptr = pkg_ffi.calloc<objc.CGRect>();
+    objc.useMsgSendVariants
+        ? _objc_msgSend_bu1hbwStret($ptr, _$$ref.pointer, _sel_statusBarFrame)
+        : $ptr.ref = _objc_msgSend_bu1hbw(_$$ref.pointer, _sel_statusBarFrame);
+    final $finalizable = $ptr.cast<ffi.Uint8>().asTypedList(
+      ffi.sizeOf<objc.CGRect>(),
+      finalizer: pkg_ffi.calloc.nativeFree,
+    );
+    return ffi.Struct.create<objc.CGRect>($finalizable);
+  }
+
+  /// statusBarOrientation
+  @Deprecated(
+    'Use the interfaceOrientation property of the window scene instead.',
+  )
+  UIInterfaceOrientation get statusBarOrientation {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.statusBarOrientation',
+      iOS: (false, (2, 0, 0)),
+    );
+    final $ret = _objc_msgSend_14s25dk(
+      _$$ref.pointer,
+      _sel_statusBarOrientation,
+    );
+    return UIInterfaceOrientation.fromValue($ret);
+  }
+
+  /// statusBarOrientationAnimationDuration
+  @Deprecated(
+    'Use viewWillTransitionToSize:withTransitionCoordinator: instead.',
+  )
+  double get statusBarOrientationAnimationDuration {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.statusBarOrientationAnimationDuration',
+      iOS: (false, (2, 0, 0)),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_1ukqyt8Fpret(
+            _$$ref.pointer,
+            _sel_statusBarOrientationAnimationDuration,
+          )
+        : _objc_msgSend_1ukqyt8(
+            _$$ref.pointer,
+            _sel_statusBarOrientationAnimationDuration,
+          );
+  }
+
+  /// statusBarStyle
+  @Deprecated('Use the statusBarManager property of the window scene instead.')
+  UIStatusBarStyle get statusBarStyle {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.statusBarStyle',
+      iOS: (false, (2, 0, 0)),
+    );
+    final $ret = _objc_msgSend_czyja3(_$$ref.pointer, _sel_statusBarStyle);
+    return UIStatusBarStyle.fromValue($ret);
+  }
+
+  /// supportedInterfaceOrientationsForWindow:
+  int supportedInterfaceOrientationsForWindow(UIWindow? window) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = window?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.supportedInterfaceOrientationsForWindow:',
+      iOS: (false, (6, 0, 0)),
+    );
+    return _objc_msgSend_1369ey(
+      _$$ref.pointer,
+      _sel_supportedInterfaceOrientationsForWindow_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// supportsMultipleScenes
+  bool get supportsMultipleScenes {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.supportsMultipleScenes',
+      iOS: (false, (13, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_supportsMultipleScenes);
+  }
+
+  /// userInterfaceLayoutDirection
+  UIUserInterfaceLayoutDirection get userInterfaceLayoutDirection {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.userInterfaceLayoutDirection',
+      iOS: (false, (5, 0, 0)),
+    );
+    final $ret = _objc_msgSend_qj4fey(
+      _$$ref.pointer,
+      _sel_userInterfaceLayoutDirection,
+    );
+    return UIUserInterfaceLayoutDirection.fromValue($ret);
+  }
+
+  /// windows
+  @Deprecated('Use UIWindowScene.windows on a relevant window scene instead')
+  objc.NSArray get windows {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.windows',
+      iOS: (false, (2, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_windows);
+    return objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+enum UIApplicationCategory {
+  UIApplicationCategoryWebBrowser(1);
+
+  final int value;
+  const UIApplicationCategory(this.value);
+
+  static UIApplicationCategory fromValue(int value) => switch (value) {
+    1 => UIApplicationCategoryWebBrowser,
+    _ => throw ArgumentError('Unknown value for UIApplicationCategory: $value'),
+  };
+}
+
+/// The default status of an application for some category.
+enum UIApplicationCategoryDefaultStatus {
+  /// The status was not available. This is an error condition and the returned error object has more information.
+  UIApplicationCategoryDefaultStatusUnavailable(0),
+
+  /// The application is the default for the category.
+  UIApplicationCategoryDefaultStatusIsDefault(1),
+
+  /// The application is not the default for the category.
+  UIApplicationCategoryDefaultStatusNotDefault(2);
+
+  final int value;
+  const UIApplicationCategoryDefaultStatus(this.value);
+
+  static UIApplicationCategoryDefaultStatus fromValue(int value) =>
+      switch (value) {
+        0 => UIApplicationCategoryDefaultStatusUnavailable,
+        1 => UIApplicationCategoryDefaultStatusIsDefault,
+        2 => UIApplicationCategoryDefaultStatusNotDefault,
+        _ => throw ArgumentError(
+          'Unknown value for UIApplicationCategoryDefaultStatus: $value',
+        ),
+      };
+}
+
+/// WARNING: UIApplicationDelegate is a stub. To generate bindings for this class, include
+/// UIApplicationDelegate in your config's objc-protocols list.
+///
+/// UIApplicationDelegate
+extension type UIApplicationDelegate._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [UIApplicationDelegate] that points to the same underlying object as [other].
+  UIApplicationDelegate.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UIApplicationDelegate] that wraps the given raw object pointer.
+  UIApplicationDelegate.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+/// UIApplicationDeprecated
+extension UIApplicationDeprecated on UIApplication {
+  /// clearKeepAliveTimeout
+  @Deprecated(
+    'Please use PushKit for VoIP applications instead of calling this method',
+  )
+  void clearKeepAliveTimeout() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.clearKeepAliveTimeout',
+      iOS: (false, (4, 0, 0)),
+    );
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_clearKeepAliveTimeout);
+  }
+
+  /// isProximitySensingEnabled
+  @Deprecated('Deprecated')
+  bool get isProximitySensingEnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.isProximitySensingEnabled',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isProximitySensingEnabled);
+  }
+
+  /// isStatusBarHidden
+  @Deprecated('Use -[UIViewController prefersStatusBarHidden]')
+  bool get isStatusBarHidden$1 {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.isStatusBarHidden',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isStatusBarHidden);
+  }
+
+  /// setKeepAliveTimeout:handler:
+  @Deprecated(
+    'Please use PushKit for VoIP applications instead of calling this method',
+  )
+  bool setKeepAliveTimeout(
+    double timeout, {
+    objc.ObjCBlock<ffi.Void Function()>? handler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = handler?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setKeepAliveTimeout:handler:',
+      iOS: (false, (4, 0, 0)),
+    );
+    return _objc_msgSend_170zngv(
+      _$$ref.pointer,
+      _sel_setKeepAliveTimeout_handler_,
+      timeout,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// setProximitySensingEnabled:
+  @Deprecated('Deprecated')
+  set isProximitySensingEnabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setProximitySensingEnabled:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setProximitySensingEnabled_,
+      value,
+    );
+  }
+
+  /// setStatusBarHidden:
+  @Deprecated('Use -[UIViewController prefersStatusBarHidden]')
+  set isStatusBarHidden$1(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setStatusBarHidden:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_1s56lr9(_$$ref.pointer, _sel_setStatusBarHidden_, value);
+  }
+
+  /// setStatusBarHidden:animated:
+  @Deprecated('Use -[UIViewController prefersStatusBarHidden]')
+  void setStatusBarHidden(bool hidden, {required bool animated}) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setStatusBarHidden:animated:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_14iqu8t(
+      _$$ref.pointer,
+      _sel_setStatusBarHidden_animated_,
+      hidden,
+      animated,
+    );
+  }
+
+  /// setStatusBarHidden:withAnimation:
+  @Deprecated('Use -[UIViewController prefersStatusBarHidden]')
+  void setStatusBarHidden$1(
+    bool hidden, {
+    required UIStatusBarAnimation withAnimation,
+  }) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setStatusBarHidden:withAnimation:',
+      iOS: (false, (3, 2, 0)),
+    );
+    _objc_msgSend_1huazme(
+      _$$ref.pointer,
+      _sel_setStatusBarHidden_withAnimation_,
+      hidden,
+      withAnimation.value,
+    );
+  }
+
+  /// setStatusBarOrientation:
+  @Deprecated(
+    'Explicit setting of the status bar orientation is more limited in iOS 6.0 and later',
+  )
+  set statusBarOrientation$1(UIInterfaceOrientation value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setStatusBarOrientation:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_13bsfjm(
+      _$$ref.pointer,
+      _sel_setStatusBarOrientation_,
+      value.value,
+    );
+  }
+
+  /// setStatusBarOrientation:animated:
+  @Deprecated(
+    'Explicit setting of the status bar orientation is more limited in iOS 6.0 and later',
+  )
+  void setStatusBarOrientation(
+    UIInterfaceOrientation interfaceOrientation, {
+    required bool animated,
+  }) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setStatusBarOrientation:animated:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_anbnk2(
+      _$$ref.pointer,
+      _sel_setStatusBarOrientation_animated_,
+      interfaceOrientation.value,
+      animated,
+    );
+  }
+
+  /// setStatusBarStyle:
+  @Deprecated('Use -[UIViewController preferredStatusBarStyle]')
+  set statusBarStyle$1(UIStatusBarStyle value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setStatusBarStyle:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_k8qzn7(_$$ref.pointer, _sel_setStatusBarStyle_, value.value);
+  }
+
+  /// setStatusBarStyle:animated:
+  @Deprecated('Use -[UIViewController preferredStatusBarStyle]')
+  void setStatusBarStyle(
+    UIStatusBarStyle statusBarStyle, {
+    required bool animated,
+  }) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setStatusBarStyle:animated:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_qpqgi7(
+      _$$ref.pointer,
+      _sel_setStatusBarStyle_animated_,
+      statusBarStyle.value,
+      animated,
+    );
+  }
+
+  /// statusBarOrientation
+  @Deprecated(
+    'Explicit setting of the status bar orientation is more limited in iOS 6.0 and later',
+  )
+  UIInterfaceOrientation get statusBarOrientation$1 {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.statusBarOrientation',
+      iOS: (false, (2, 0, 0)),
+    );
+    final $ret = _objc_msgSend_14s25dk(
+      _$$ref.pointer,
+      _sel_statusBarOrientation,
+    );
+    return UIInterfaceOrientation.fromValue($ret);
+  }
+
+  /// statusBarStyle
+  @Deprecated('Use -[UIViewController preferredStatusBarStyle]')
+  UIStatusBarStyle get statusBarStyle$1 {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.statusBarStyle',
+      iOS: (false, (2, 0, 0)),
+    );
+    final $ret = _objc_msgSend_czyja3(_$$ref.pointer, _sel_statusBarStyle);
+    return UIStatusBarStyle.fromValue($ret);
+  }
+}
+
+enum UIApplicationState {
+  UIApplicationStateActive(0),
+  UIApplicationStateInactive(1),
+  UIApplicationStateBackground(2);
+
+  final int value;
+  const UIApplicationState(this.value);
+
+  static UIApplicationState fromValue(int value) => switch (value) {
+    0 => UIApplicationStateActive,
+    1 => UIApplicationStateInactive,
+    2 => UIApplicationStateBackground,
+    _ => throw ArgumentError('Unknown value for UIApplicationState: $value'),
+  };
+}
+
+enum UIBackgroundRefreshStatus {
+  UIBackgroundRefreshStatusRestricted(0),
+  UIBackgroundRefreshStatusDenied(1),
+  UIBackgroundRefreshStatusAvailable(2);
+
+  final int value;
+  const UIBackgroundRefreshStatus(this.value);
+
+  static UIBackgroundRefreshStatus fromValue(int value) => switch (value) {
+    0 => UIBackgroundRefreshStatusRestricted,
+    1 => UIBackgroundRefreshStatusDenied,
+    2 => UIBackgroundRefreshStatusAvailable,
+    _ => throw ArgumentError(
+      'Unknown value for UIBackgroundRefreshStatus: $value',
+    ),
+  };
+}
+
+/// UICaptureTextFromCameraSupporting
+extension UICaptureTextFromCameraSupporting on UIResponder {
+  /// captureTextFromCamera:
+  void captureTextFromCamera(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.captureTextFromCamera:',
+      iOS: (false, (15, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_captureTextFromCamera_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+}
+
+/// WARNING: UICommand is a stub. To generate bindings for this class, include
+/// UICommand in your config's objc-interfaces list.
+///
+/// UICommand
+extension type UICommand._(objc.ObjCObject object$)
+    implements objc.ObjCObject, UIMenuElement, UIMenuLeaf {
+  /// Constructs a [UICommand] that points to the same underlying object as [other].
+  UICommand.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal('UICommand', iOS: (false, (13, 0, 0)));
+  }
+
+  /// Constructs a [UICommand] that wraps the given raw object pointer.
+  UICommand.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal('UICommand', iOS: (false, (13, 0, 0)));
+  }
+}
+
+/// WARNING: UICoordinateSpace is a stub. To generate bindings for this class, include
+/// UICoordinateSpace in your config's objc-protocols list.
+///
+/// UICoordinateSpace
+extension type UICoordinateSpace._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [UICoordinateSpace] that points to the same underlying object as [other].
+  UICoordinateSpace.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UICoordinateSpace] that wraps the given raw object pointer.
+  UICoordinateSpace.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+/// WARNING: UIDeferredMenuElement is a stub. To generate bindings for this class, include
+/// UIDeferredMenuElement in your config's objc-interfaces list.
+///
+/// UIDeferredMenuElement
+extension type UIDeferredMenuElement._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [UIDeferredMenuElement] that points to the same underlying object as [other].
+  UIDeferredMenuElement.as(objc.ObjCObject other) : object$ = other {}
+
+  /// Constructs a [UIDeferredMenuElement] that wraps the given raw object pointer.
+  UIDeferredMenuElement.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
+}
+
+/// WARNING: UIDeferredMenuElementProvider is a stub. To generate bindings for this class, include
+/// UIDeferredMenuElementProvider in your config's objc-interfaces list.
+///
+/// UIDeferredMenuElementProvider
+extension type UIDeferredMenuElementProvider._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [UIDeferredMenuElementProvider] that points to the same underlying object as [other].
+  UIDeferredMenuElementProvider.as(objc.ObjCObject other) : object$ = other {}
+
+  /// Constructs a [UIDeferredMenuElementProvider] that wraps the given raw object pointer.
+  UIDeferredMenuElementProvider.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
 }
 
 /// UIDevice
@@ -3026,6 +5055,2303 @@ enum UIDeviceOrientation {
   };
 }
 
+/// WARNING: UIDynamicItem is a stub. To generate bindings for this class, include
+/// UIDynamicItem in your config's objc-protocols list.
+///
+/// UIDynamicItem
+extension type UIDynamicItem._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [UIDynamicItem] that points to the same underlying object as [other].
+  UIDynamicItem.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UIDynamicItem] that wraps the given raw object pointer.
+  UIDynamicItem.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+enum UIEditingInteractionConfiguration {
+  UIEditingInteractionConfigurationNone(0),
+  UIEditingInteractionConfigurationDefault(1);
+
+  final int value;
+  const UIEditingInteractionConfiguration(this.value);
+
+  static UIEditingInteractionConfiguration fromValue(int value) =>
+      switch (value) {
+        0 => UIEditingInteractionConfigurationNone,
+        1 => UIEditingInteractionConfigurationDefault,
+        _ => throw ArgumentError(
+          'Unknown value for UIEditingInteractionConfiguration: $value',
+        ),
+      };
+}
+
+/// WARNING: UIEvent is a stub. To generate bindings for this class, include
+/// UIEvent in your config's objc-interfaces list.
+///
+/// UIEvent
+extension type UIEvent._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject {
+  /// Constructs a [UIEvent] that points to the same underlying object as [other].
+  UIEvent.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal('UIEvent', iOS: (false, (2, 0, 0)));
+  }
+
+  /// Constructs a [UIEvent] that wraps the given raw object pointer.
+  UIEvent.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal('UIEvent', iOS: (false, (2, 0, 0)));
+  }
+}
+
+enum UIEventSubtype {
+  UIEventSubtypeNone(0),
+  UIEventSubtypeMotionShake(1),
+  UIEventSubtypeRemoteControlPlay(100),
+  UIEventSubtypeRemoteControlPause(101),
+  UIEventSubtypeRemoteControlStop(102),
+  UIEventSubtypeRemoteControlTogglePlayPause(103),
+  UIEventSubtypeRemoteControlNextTrack(104),
+  UIEventSubtypeRemoteControlPreviousTrack(105),
+  UIEventSubtypeRemoteControlBeginSeekingBackward(106),
+  UIEventSubtypeRemoteControlEndSeekingBackward(107),
+  UIEventSubtypeRemoteControlBeginSeekingForward(108),
+  UIEventSubtypeRemoteControlEndSeekingForward(109);
+
+  final int value;
+  const UIEventSubtype(this.value);
+
+  static UIEventSubtype fromValue(int value) => switch (value) {
+    0 => UIEventSubtypeNone,
+    1 => UIEventSubtypeMotionShake,
+    100 => UIEventSubtypeRemoteControlPlay,
+    101 => UIEventSubtypeRemoteControlPause,
+    102 => UIEventSubtypeRemoteControlStop,
+    103 => UIEventSubtypeRemoteControlTogglePlayPause,
+    104 => UIEventSubtypeRemoteControlNextTrack,
+    105 => UIEventSubtypeRemoteControlPreviousTrack,
+    106 => UIEventSubtypeRemoteControlBeginSeekingBackward,
+    107 => UIEventSubtypeRemoteControlEndSeekingBackward,
+    108 => UIEventSubtypeRemoteControlBeginSeekingForward,
+    109 => UIEventSubtypeRemoteControlEndSeekingForward,
+    _ => throw ArgumentError('Unknown value for UIEventSubtype: $value'),
+  };
+}
+
+/// WARNING: UIFocusEnvironment is a stub. To generate bindings for this class, include
+/// UIFocusEnvironment in your config's objc-protocols list.
+///
+/// UIFocusEnvironment
+extension type UIFocusEnvironment._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [UIFocusEnvironment] that points to the same underlying object as [other].
+  UIFocusEnvironment.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UIFocusEnvironment] that wraps the given raw object pointer.
+  UIFocusEnvironment.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+/// WARNING: UIFocusItem is a stub. To generate bindings for this class, include
+/// UIFocusItem in your config's objc-protocols list.
+///
+/// UIFocusItem
+extension type UIFocusItem._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, UIFocusEnvironment {
+  /// Constructs a [UIFocusItem] that points to the same underlying object as [other].
+  UIFocusItem.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UIFocusItem] that wraps the given raw object pointer.
+  UIFocusItem.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+/// WARNING: UIFocusItemContainer is a stub. To generate bindings for this class, include
+/// UIFocusItemContainer in your config's objc-protocols list.
+///
+/// UIFocusItemContainer
+extension type UIFocusItemContainer._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [UIFocusItemContainer] that points to the same underlying object as [other].
+  UIFocusItemContainer.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UIFocusItemContainer] that wraps the given raw object pointer.
+  UIFocusItemContainer.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+/// WARNING: UIImage is a stub. To generate bindings for this class, include
+/// UIImage in your config's objc-interfaces list.
+///
+/// UIImage
+extension type UIImage._(objc.ObjCObject object$) implements objc.ObjCObject {
+  /// Constructs a [UIImage] that points to the same underlying object as [other].
+  UIImage.as(objc.ObjCObject other) : object$ = other {}
+
+  /// Constructs a [UIImage] that wraps the given raw object pointer.
+  UIImage.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
+}
+
+/// WARNING: UIInputViewController is a stub. To generate bindings for this class, include
+/// UIInputViewController in your config's objc-interfaces list.
+///
+/// UIInputViewController
+extension type UIInputViewController._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [UIInputViewController] that points to the same underlying object as [other].
+  UIInputViewController.as(objc.ObjCObject other) : object$ = other {}
+
+  /// Constructs a [UIInputViewController] that wraps the given raw object pointer.
+  UIInputViewController.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
+}
+
+enum UIInterfaceOrientation {
+  UIInterfaceOrientationUnknown(0),
+  UIInterfaceOrientationPortrait(1),
+  UIInterfaceOrientationPortraitUpsideDown(2),
+  UIInterfaceOrientationLandscapeLeft(4),
+  UIInterfaceOrientationLandscapeRight(3);
+
+  final int value;
+  const UIInterfaceOrientation(this.value);
+
+  static UIInterfaceOrientation fromValue(int value) => switch (value) {
+    0 => UIInterfaceOrientationUnknown,
+    1 => UIInterfaceOrientationPortrait,
+    2 => UIInterfaceOrientationPortraitUpsideDown,
+    4 => UIInterfaceOrientationLandscapeLeft,
+    3 => UIInterfaceOrientationLandscapeRight,
+    _ => throw ArgumentError(
+      'Unknown value for UIInterfaceOrientation: $value',
+    ),
+  };
+}
+
+sealed class UIInterfaceOrientationMask {
+  static const UIInterfaceOrientationMaskPortrait = 2;
+  static const UIInterfaceOrientationMaskLandscapeLeft = 16;
+  static const UIInterfaceOrientationMaskLandscapeRight = 8;
+  static const UIInterfaceOrientationMaskPortraitUpsideDown = 4;
+  static const UIInterfaceOrientationMaskLandscape = 24;
+  static const UIInterfaceOrientationMaskAll = 30;
+  static const UIInterfaceOrientationMaskAllButUpsideDown = 26;
+}
+
+/// WARNING: UILocalNotification is a stub. To generate bindings for this class, include
+/// UILocalNotification in your config's objc-interfaces list.
+///
+/// UILocalNotification
+extension type UILocalNotification._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [UILocalNotification] that points to the same underlying object as [other].
+  UILocalNotification.as(objc.ObjCObject other) : object$ = other {}
+
+  /// Constructs a [UILocalNotification] that wraps the given raw object pointer.
+  UILocalNotification.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
+}
+
+/// UILocalNotifications
+extension UILocalNotifications on UIApplication {
+  /// cancelAllLocalNotifications
+  @Deprecated(
+    'Use UserNotifications Framework\'s -[UNUserNotificationCenter removeAllPendingNotificationRequests]',
+  )
+  void cancelAllLocalNotifications() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.cancelAllLocalNotifications',
+      iOS: (false, (4, 0, 0)),
+    );
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_cancelAllLocalNotifications);
+  }
+
+  /// cancelLocalNotification:
+  @Deprecated(
+    'Use UserNotifications Framework\'s -[UNUserNotificationCenter removePendingNotificationRequestsWithIdentifiers:]',
+  )
+  void cancelLocalNotification(UILocalNotification notification) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = notification.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.cancelLocalNotification:',
+      iOS: (false, (4, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_cancelLocalNotification_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// presentLocalNotificationNow:
+  @Deprecated(
+    'Use UserNotifications Framework\'s -[UNUserNotificationCenter addNotificationRequest:withCompletionHandler:]',
+  )
+  void presentLocalNotificationNow(UILocalNotification notification) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = notification.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.presentLocalNotificationNow:',
+      iOS: (false, (4, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_presentLocalNotificationNow_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// scheduleLocalNotification:
+  @Deprecated(
+    'Use UserNotifications Framework\'s -[UNUserNotificationCenter addNotificationRequest:withCompletionHandler:]',
+  )
+  void scheduleLocalNotification(UILocalNotification notification) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = notification.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.scheduleLocalNotification:',
+      iOS: (false, (4, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_scheduleLocalNotification_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// scheduledLocalNotifications
+  @Deprecated(
+    'Use UserNotifications Framework\'s -[UNUserNotificationCenter getPendingNotificationRequestsWithCompletionHandler:]',
+  )
+  objc.NSArray? get scheduledLocalNotifications {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.scheduledLocalNotifications',
+      iOS: (false, (4, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_scheduledLocalNotifications,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// setScheduledLocalNotifications:
+  @Deprecated(
+    'Use UserNotifications Framework\'s -[UNUserNotificationCenter getPendingNotificationRequestsWithCompletionHandler:]',
+  )
+  set scheduledLocalNotifications(objc.NSArray? value) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = value?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setScheduledLocalNotifications:',
+      iOS: (false, (4, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setScheduledLocalNotifications_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+}
+
+/// WARNING: UIMenuBuilder is a stub. To generate bindings for this class, include
+/// UIMenuBuilder in your config's objc-protocols list.
+///
+/// UIMenuBuilder
+extension type UIMenuBuilder._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol {
+  /// Constructs a [UIMenuBuilder] that points to the same underlying object as [other].
+  UIMenuBuilder.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UIMenuBuilder] that wraps the given raw object pointer.
+  UIMenuBuilder.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+/// WARNING: UIMenuElement is a stub. To generate bindings for this class, include
+/// UIMenuElement in your config's objc-interfaces list.
+///
+/// UIMenuElement
+extension type UIMenuElement._(objc.ObjCObject object$)
+    implements
+        objc.ObjCObject,
+        objc.NSObject,
+        objc.NSCopying,
+        objc.NSSecureCoding {
+  /// Constructs a [UIMenuElement] that points to the same underlying object as [other].
+  UIMenuElement.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal('UIMenuElement', iOS: (false, (13, 0, 0)));
+  }
+
+  /// Constructs a [UIMenuElement] that wraps the given raw object pointer.
+  UIMenuElement.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal('UIMenuElement', iOS: (false, (13, 0, 0)));
+  }
+}
+
+/// WARNING: UIMenuLeaf is a stub. To generate bindings for this class, include
+/// UIMenuLeaf in your config's objc-protocols list.
+///
+/// UIMenuLeaf
+extension type UIMenuLeaf._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [UIMenuLeaf] that points to the same underlying object as [other].
+  UIMenuLeaf.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UIMenuLeaf] that wraps the given raw object pointer.
+  UIMenuLeaf.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+/// UINewsstand
+extension UINewsstand on UIApplication {
+  /// setNewsstandIconImage:
+  @Deprecated('Newsstand apps now behave like normal apps on SpringBoard')
+  void setNewsstandIconImage(UIImage? image) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = image?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setNewsstandIconImage:',
+      iOS: (false, (5, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setNewsstandIconImage_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+}
+
+/// WARNING: UIPasteConfiguration is a stub. To generate bindings for this class, include
+/// UIPasteConfiguration in your config's objc-interfaces list.
+///
+/// UIPasteConfiguration
+extension type UIPasteConfiguration._(objc.ObjCObject object$)
+    implements
+        objc.ObjCObject,
+        objc.NSObject,
+        objc.NSSecureCoding,
+        objc.NSCopying {
+  /// Constructs a [UIPasteConfiguration] that points to the same underlying object as [other].
+  UIPasteConfiguration.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal(
+      'UIPasteConfiguration',
+      iOS: (false, (11, 0, 0)),
+    );
+  }
+
+  /// Constructs a [UIPasteConfiguration] that wraps the given raw object pointer.
+  UIPasteConfiguration.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal(
+      'UIPasteConfiguration',
+      iOS: (false, (11, 0, 0)),
+    );
+  }
+}
+
+/// UIPasteConfigurationSupporting
+extension UIPasteConfigurationSupporting on UIResponder {
+  /// canPasteItemProviders:
+  bool canPasteItemProviders(objc.NSArray itemProviders) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = itemProviders.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.canPasteItemProviders:',
+      iOS: (false, (11, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_canPasteItemProviders_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'canPasteItemProviders:',
+      );
+    }
+    return _objc_msgSend_19nvye5(
+      _$$ref.pointer,
+      _sel_canPasteItemProviders_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// pasteConfiguration
+  UIPasteConfiguration? get pasteConfiguration {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.pasteConfiguration',
+      iOS: (false, (11, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_pasteConfiguration);
+    return $ret.address == 0
+        ? null
+        : UIPasteConfiguration.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// pasteItemProviders:
+  void pasteItemProviders(objc.NSArray itemProviders) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = itemProviders.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.pasteItemProviders:',
+      iOS: (false, (11, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_pasteItemProviders_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'pasteItemProviders:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_pasteItemProviders_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// setPasteConfiguration:
+  set pasteConfiguration(UIPasteConfiguration? value) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = value?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.setPasteConfiguration:',
+      iOS: (false, (11, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setPasteConfiguration_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+}
+
+/// WARNING: UIPasteConfigurationSupporting$1 is a stub. To generate bindings for this class, include
+/// UIPasteConfigurationSupporting in your config's objc-protocols list.
+///
+/// UIPasteConfigurationSupporting
+extension type UIPasteConfigurationSupporting$1._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [UIPasteConfigurationSupporting$1] that points to the same underlying object as [other].
+  UIPasteConfigurationSupporting$1.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UIPasteConfigurationSupporting$1] that wraps the given raw object pointer.
+  UIPasteConfigurationSupporting$1.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+/// WARNING: UIPressesEvent is a stub. To generate bindings for this class, include
+/// UIPressesEvent in your config's objc-interfaces list.
+///
+/// UIPressesEvent
+extension type UIPressesEvent._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [UIPressesEvent] that points to the same underlying object as [other].
+  UIPressesEvent.as(objc.ObjCObject other) : object$ = other {}
+
+  /// Constructs a [UIPressesEvent] that wraps the given raw object pointer.
+  UIPressesEvent.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
+}
+
+/// UIRemoteControlEvents
+extension UIRemoteControlEvents on UIApplication {
+  /// beginReceivingRemoteControlEvents
+  void beginReceivingRemoteControlEvents() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.beginReceivingRemoteControlEvents',
+      iOS: (false, (4, 0, 0)),
+    );
+    _objc_msgSend_1pl9qdv(
+      _$$ref.pointer,
+      _sel_beginReceivingRemoteControlEvents,
+    );
+  }
+
+  /// endReceivingRemoteControlEvents
+  void endReceivingRemoteControlEvents() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.endReceivingRemoteControlEvents',
+      iOS: (false, (4, 0, 0)),
+    );
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_endReceivingRemoteControlEvents);
+  }
+}
+
+@Deprecated(
+  'Use UserNotifications Framework\'s UNAuthorizationOptions for user notifications and registerForRemoteNotifications for receiving remote notifications instead.',
+)
+sealed class UIRemoteNotificationType {
+  static const UIRemoteNotificationTypeNone = 0;
+  static const UIRemoteNotificationTypeBadge = 1;
+  static const UIRemoteNotificationTypeSound = 2;
+  static const UIRemoteNotificationTypeAlert = 4;
+  static const UIRemoteNotificationTypeNewsstandContentAvailability = 8;
+}
+
+/// UIRemoteNotifications
+extension UIRemoteNotifications on UIApplication {
+  /// enabledRemoteNotificationTypes
+  @Deprecated(
+    'Use -[UIApplication isRegisteredForRemoteNotifications] and UserNotifications Framework\'s -[UNUserNotificationCenter getNotificationSettingsWithCompletionHandler:] to retrieve user-enabled remote notification and user notification settings',
+  )
+  int enabledRemoteNotificationTypes() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.enabledRemoteNotificationTypes',
+      iOS: (false, (3, 0, 0)),
+    );
+    return _objc_msgSend_z1zqgm(
+      _$$ref.pointer,
+      _sel_enabledRemoteNotificationTypes,
+    );
+  }
+
+  /// isRegisteredForRemoteNotifications
+  bool get isRegisteredForRemoteNotifications {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.isRegisteredForRemoteNotifications',
+      iOS: (false, (8, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isRegisteredForRemoteNotifications,
+    );
+  }
+
+  /// registerForRemoteNotificationTypes:
+  @Deprecated(
+    'Use -[UIApplication registerForRemoteNotifications] and UserNotifications Framework\'s -[UNUserNotificationCenter requestAuthorizationWithOptions:completionHandler:]',
+  )
+  void registerForRemoteNotificationTypes(int types) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.registerForRemoteNotificationTypes:',
+      iOS: (false, (3, 0, 0)),
+    );
+    _objc_msgSend_46qpcw(
+      _$$ref.pointer,
+      _sel_registerForRemoteNotificationTypes_,
+      types,
+    );
+  }
+
+  /// registerForRemoteNotifications
+  void registerForRemoteNotifications() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.registerForRemoteNotifications',
+      iOS: (false, (8, 0, 0)),
+    );
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_registerForRemoteNotifications);
+  }
+
+  /// unregisterForRemoteNotifications
+  void unregisterForRemoteNotifications() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.unregisterForRemoteNotifications',
+      iOS: (false, (3, 0, 0)),
+    );
+    _objc_msgSend_1pl9qdv(
+      _$$ref.pointer,
+      _sel_unregisterForRemoteNotifications,
+    );
+  }
+}
+
+/// UIResponder
+extension type UIResponder._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject, UIResponderStandardEditActions {
+  /// Constructs a [UIResponder] that points to the same underlying object as [other].
+  UIResponder.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal('UIResponder', iOS: (false, (2, 0, 0)));
+    assert(isA(object$));
+  }
+
+  /// Constructs a [UIResponder] that wraps the given raw object pointer.
+  UIResponder.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal('UIResponder', iOS: (false, (2, 0, 0)));
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [UIResponder].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class_UIResponder,
+        );
+
+  /// alloc
+  static UIResponder alloc() {
+    final $ret = _objc_msgSend_151sglz(_class_UIResponder, _sel_alloc);
+    return UIResponder.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// allocWithZone:
+  static UIResponder allocWithZone(ffi.Pointer<objc.NSZone> zone) {
+    final $ret = _objc_msgSend_1cwp428(
+      _class_UIResponder,
+      _sel_allocWithZone_,
+      zone,
+    );
+    return UIResponder.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// new
+  static UIResponder new$() {
+    final $ret = _objc_msgSend_151sglz(_class_UIResponder, _sel_new);
+    return UIResponder.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// Returns a new instance of UIResponder constructed with the default `new` method.
+  UIResponder() : this.as(new$().object$);
+}
+
+extension UIResponder$Methods on UIResponder {
+  /// alignCenter:
+  void alignCenter(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.alignCenter:',
+      iOS: (false, (26, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_alignCenter_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'alignCenter:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_alignCenter_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// alignJustified:
+  void alignJustified(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.alignJustified:',
+      iOS: (false, (26, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_alignJustified_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'alignJustified:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_alignJustified_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// alignLeft:
+  void alignLeft(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.alignLeft:',
+      iOS: (false, (26, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_alignLeft_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'alignLeft:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_alignLeft_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// alignRight:
+  void alignRight(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.alignRight:',
+      iOS: (false, (26, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_alignRight_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'alignRight:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_alignRight_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// becomeFirstResponder
+  bool becomeFirstResponder() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.becomeFirstResponder',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_becomeFirstResponder);
+  }
+
+  /// buildMenuWithBuilder:
+  void buildMenuWithBuilder(UIMenuBuilder builder) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = builder.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.buildMenuWithBuilder:',
+      iOS: (false, (13, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_buildMenuWithBuilder_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// canBecomeFirstResponder
+  bool get canBecomeFirstResponder {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.canBecomeFirstResponder',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_canBecomeFirstResponder);
+  }
+
+  /// canPerformAction:withSender:
+  bool canPerformAction(
+    ffi.Pointer<objc.ObjCSelector> action, {
+    objc.ObjCObject? withSender,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = withSender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.canPerformAction:withSender:',
+      iOS: (false, (3, 0, 0)),
+    );
+    return _objc_msgSend_1f04296(
+      _$$ref.pointer,
+      _sel_canPerformAction_withSender_,
+      action,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// canResignFirstResponder
+  bool get canResignFirstResponder {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.canResignFirstResponder',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_canResignFirstResponder);
+  }
+
+  /// copy:
+  void copy$1(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal('UIResponder.copy:', iOS: (false, (3, 0, 0)));
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_copy_)) {
+      throw objc.UnimplementedOptionalMethodException('UIResponder', 'copy:');
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_copy_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// cut:
+  void cut(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal('UIResponder.cut:', iOS: (false, (3, 0, 0)));
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_cut_)) {
+      throw objc.UnimplementedOptionalMethodException('UIResponder', 'cut:');
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_cut_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// decreaseSize:
+  void decreaseSize(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.decreaseSize:',
+      iOS: (false, (7, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_decreaseSize_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'decreaseSize:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_decreaseSize_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// delete:
+  void delete(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal('UIResponder.delete:', iOS: (false, (3, 2, 0)));
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_delete_)) {
+      throw objc.UnimplementedOptionalMethodException('UIResponder', 'delete:');
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_delete_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// duplicate:
+  void duplicate(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.duplicate:',
+      iOS: (false, (16, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_duplicate_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'duplicate:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_duplicate_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// editingInteractionConfiguration
+  UIEditingInteractionConfiguration get editingInteractionConfiguration {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.editingInteractionConfiguration',
+      iOS: (false, (13, 0, 0)),
+    );
+    final $ret = _objc_msgSend_15pfzxv(
+      _$$ref.pointer,
+      _sel_editingInteractionConfiguration,
+    );
+    return UIEditingInteractionConfiguration.fromValue($ret);
+  }
+
+  /// export:
+  void export(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.export:',
+      iOS: (false, (16, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_export_)) {
+      throw objc.UnimplementedOptionalMethodException('UIResponder', 'export:');
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_export_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// find:
+  void find(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal('UIResponder.find:', iOS: (false, (16, 0, 0)));
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_find_)) {
+      throw objc.UnimplementedOptionalMethodException('UIResponder', 'find:');
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_find_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// findAndReplace:
+  void findAndReplace(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.findAndReplace:',
+      iOS: (false, (16, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_findAndReplace_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'findAndReplace:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_findAndReplace_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// findNext:
+  void findNext(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.findNext:',
+      iOS: (false, (16, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_findNext_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'findNext:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_findNext_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// findPrevious:
+  void findPrevious(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.findPrevious:',
+      iOS: (false, (16, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_findPrevious_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'findPrevious:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_findPrevious_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// increaseSize:
+  void increaseSize(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.increaseSize:',
+      iOS: (false, (7, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_increaseSize_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'increaseSize:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_increaseSize_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// init
+  UIResponder init() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.init',
+      iOS: (false, (2, 0, 0)),
+      macOS: (false, (10, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.retainAndReturnPointer(),
+      _sel_init,
+    );
+    return UIResponder.fromPointer($ret, retain: false, release: true);
+  }
+
+  /// isFirstResponder
+  bool get isFirstResponder {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.isFirstResponder',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_isFirstResponder);
+  }
+
+  /// makeTextWritingDirectionLeftToRight:
+  void makeTextWritingDirectionLeftToRight(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.makeTextWritingDirectionLeftToRight:',
+      iOS: (false, (5, 0, 0)),
+    );
+    if (!objc.respondsToSelector(
+      _$$ref.pointer,
+      _sel_makeTextWritingDirectionLeftToRight_,
+    )) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'makeTextWritingDirectionLeftToRight:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_makeTextWritingDirectionLeftToRight_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// makeTextWritingDirectionRightToLeft:
+  void makeTextWritingDirectionRightToLeft(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.makeTextWritingDirectionRightToLeft:',
+      iOS: (false, (5, 0, 0)),
+    );
+    if (!objc.respondsToSelector(
+      _$$ref.pointer,
+      _sel_makeTextWritingDirectionRightToLeft_,
+    )) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'makeTextWritingDirectionRightToLeft:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_makeTextWritingDirectionRightToLeft_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// motionBegan:withEvent:
+  void motionBegan(UIEventSubtype motion, {UIEvent? withEvent}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = withEvent?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.motionBegan:withEvent:',
+      iOS: (false, (3, 0, 0)),
+    );
+    _objc_msgSend_pov02z(
+      _$$ref.pointer,
+      _sel_motionBegan_withEvent_,
+      motion.value,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// motionCancelled:withEvent:
+  void motionCancelled(UIEventSubtype motion, {UIEvent? withEvent}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = withEvent?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.motionCancelled:withEvent:',
+      iOS: (false, (3, 0, 0)),
+    );
+    _objc_msgSend_pov02z(
+      _$$ref.pointer,
+      _sel_motionCancelled_withEvent_,
+      motion.value,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// motionEnded:withEvent:
+  void motionEnded(UIEventSubtype motion, {UIEvent? withEvent}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = withEvent?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.motionEnded:withEvent:',
+      iOS: (false, (3, 0, 0)),
+    );
+    _objc_msgSend_pov02z(
+      _$$ref.pointer,
+      _sel_motionEnded_withEvent_,
+      motion.value,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// move:
+  void move(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal('UIResponder.move:', iOS: (false, (16, 0, 0)));
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_move_)) {
+      throw objc.UnimplementedOptionalMethodException('UIResponder', 'move:');
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_move_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// newFromPasteboard:
+  void newFromPasteboard(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.newFromPasteboard:',
+      iOS: (false, (26, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_newFromPasteboard_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'newFromPasteboard:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_newFromPasteboard_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// nextResponder
+  UIResponder? get nextResponder {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.nextResponder',
+      iOS: (false, (2, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_nextResponder);
+    return $ret.address == 0
+        ? null
+        : UIResponder.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// paste:
+  void paste(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal('UIResponder.paste:', iOS: (false, (3, 0, 0)));
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_paste_)) {
+      throw objc.UnimplementedOptionalMethodException('UIResponder', 'paste:');
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_paste_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// pasteAndGo:
+  void pasteAndGo(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.pasteAndGo:',
+      iOS: (false, (15, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_pasteAndGo_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'pasteAndGo:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_pasteAndGo_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// pasteAndMatchStyle:
+  void pasteAndMatchStyle(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.pasteAndMatchStyle:',
+      iOS: (false, (15, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_pasteAndMatchStyle_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'pasteAndMatchStyle:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_pasteAndMatchStyle_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// pasteAndSearch:
+  void pasteAndSearch(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.pasteAndSearch:',
+      iOS: (false, (15, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_pasteAndSearch_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'pasteAndSearch:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_pasteAndSearch_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// performClose:
+  void performClose(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.performClose:',
+      iOS: (false, (26, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_performClose_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'performClose:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_performClose_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// pressesBegan:withEvent:
+  void pressesBegan(objc.NSSet presses, {UIPressesEvent? withEvent}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = presses.ref;
+    final _$$ref$2 = withEvent?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.pressesBegan:withEvent:',
+      iOS: (false, (9, 0, 0)),
+    );
+    _objc_msgSend_pfv6jd(
+      _$$ref.pointer,
+      _sel_pressesBegan_withEvent_,
+      _$$ref$1.pointer,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// pressesCancelled:withEvent:
+  void pressesCancelled(objc.NSSet presses, {UIPressesEvent? withEvent}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = presses.ref;
+    final _$$ref$2 = withEvent?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.pressesCancelled:withEvent:',
+      iOS: (false, (9, 0, 0)),
+    );
+    _objc_msgSend_pfv6jd(
+      _$$ref.pointer,
+      _sel_pressesCancelled_withEvent_,
+      _$$ref$1.pointer,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// pressesChanged:withEvent:
+  void pressesChanged(objc.NSSet presses, {UIPressesEvent? withEvent}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = presses.ref;
+    final _$$ref$2 = withEvent?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.pressesChanged:withEvent:',
+      iOS: (false, (9, 0, 0)),
+    );
+    _objc_msgSend_pfv6jd(
+      _$$ref.pointer,
+      _sel_pressesChanged_withEvent_,
+      _$$ref$1.pointer,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// pressesEnded:withEvent:
+  void pressesEnded(objc.NSSet presses, {UIPressesEvent? withEvent}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = presses.ref;
+    final _$$ref$2 = withEvent?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.pressesEnded:withEvent:',
+      iOS: (false, (9, 0, 0)),
+    );
+    _objc_msgSend_pfv6jd(
+      _$$ref.pointer,
+      _sel_pressesEnded_withEvent_,
+      _$$ref$1.pointer,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// print:
+  void print(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal('UIResponder.print:', iOS: (false, (15, 0, 0)));
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_print_)) {
+      throw objc.UnimplementedOptionalMethodException('UIResponder', 'print:');
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_print_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// providerForDeferredMenuElement:
+  UIDeferredMenuElementProvider? providerForDeferredMenuElement(
+    UIDeferredMenuElement deferredElement,
+  ) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = deferredElement.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.providerForDeferredMenuElement:',
+      iOS: (false, (26, 0, 0)),
+    );
+    final $ret = _objc_msgSend_1sotr3r(
+      _$$ref.pointer,
+      _sel_providerForDeferredMenuElement_,
+      _$$ref$1.pointer,
+    );
+    return $ret.address == 0
+        ? null
+        : UIDeferredMenuElementProvider.fromPointer(
+            $ret,
+            retain: true,
+            release: true,
+          );
+  }
+
+  /// remoteControlReceivedWithEvent:
+  void remoteControlReceivedWithEvent(UIEvent? event) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = event?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.remoteControlReceivedWithEvent:',
+      iOS: (false, (4, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_remoteControlReceivedWithEvent_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// rename:
+  void rename(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.rename:',
+      iOS: (false, (16, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_rename_)) {
+      throw objc.UnimplementedOptionalMethodException('UIResponder', 'rename:');
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_rename_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// resignFirstResponder
+  bool resignFirstResponder() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.resignFirstResponder',
+      iOS: (false, (2, 0, 0)),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_resignFirstResponder);
+  }
+
+  /// select:
+  void select(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal('UIResponder.select:', iOS: (false, (3, 0, 0)));
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_select_)) {
+      throw objc.UnimplementedOptionalMethodException('UIResponder', 'select:');
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_select_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// selectAll:
+  void selectAll(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.selectAll:',
+      iOS: (false, (3, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_selectAll_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'selectAll:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_selectAll_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// showWritingTools:
+  void showWritingTools(objc.ObjCObject sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.showWritingTools:',
+      iOS: (false, (18, 2, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_showWritingTools_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'showWritingTools:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_showWritingTools_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// targetForAction:withSender:
+  objc.ObjCObject? targetForAction(
+    ffi.Pointer<objc.ObjCSelector> action, {
+    objc.ObjCObject? withSender,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = withSender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.targetForAction:withSender:',
+      iOS: (false, (7, 0, 0)),
+    );
+    final $ret = _objc_msgSend_gx50so(
+      _$$ref.pointer,
+      _sel_targetForAction_withSender_,
+      action,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.ObjCObject($ret, retain: true, release: true);
+  }
+
+  /// toggleBoldface:
+  void toggleBoldface(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.toggleBoldface:',
+      iOS: (false, (6, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_toggleBoldface_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'toggleBoldface:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_toggleBoldface_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// toggleInspector:
+  void toggleInspector(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.toggleInspector:',
+      iOS: (false, (26, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_toggleInspector_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'toggleInspector:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_toggleInspector_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// toggleItalics:
+  void toggleItalics(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.toggleItalics:',
+      iOS: (false, (6, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_toggleItalics_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'toggleItalics:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_toggleItalics_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// toggleSidebar:
+  void toggleSidebar(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.toggleSidebar:',
+      iOS: (false, (15, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_toggleSidebar_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'toggleSidebar:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_toggleSidebar_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// toggleUnderline:
+  void toggleUnderline(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.toggleUnderline:',
+      iOS: (false, (6, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_toggleUnderline_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'toggleUnderline:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_toggleUnderline_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// touchesBegan:withEvent:
+  void touchesBegan(objc.NSSet touches, {UIEvent? withEvent}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = touches.ref;
+    final _$$ref$2 = withEvent?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.touchesBegan:withEvent:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_pfv6jd(
+      _$$ref.pointer,
+      _sel_touchesBegan_withEvent_,
+      _$$ref$1.pointer,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// touchesCancelled:withEvent:
+  void touchesCancelled(objc.NSSet touches, {UIEvent? withEvent}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = touches.ref;
+    final _$$ref$2 = withEvent?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.touchesCancelled:withEvent:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_pfv6jd(
+      _$$ref.pointer,
+      _sel_touchesCancelled_withEvent_,
+      _$$ref$1.pointer,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// touchesEnded:withEvent:
+  void touchesEnded(objc.NSSet touches, {UIEvent? withEvent}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = touches.ref;
+    final _$$ref$2 = withEvent?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.touchesEnded:withEvent:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_pfv6jd(
+      _$$ref.pointer,
+      _sel_touchesEnded_withEvent_,
+      _$$ref$1.pointer,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// touchesEstimatedPropertiesUpdated:
+  void touchesEstimatedPropertiesUpdated(objc.NSSet touches) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = touches.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.touchesEstimatedPropertiesUpdated:',
+      iOS: (false, (9, 1, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_touchesEstimatedPropertiesUpdated_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// touchesMoved:withEvent:
+  void touchesMoved(objc.NSSet touches, {UIEvent? withEvent}) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = touches.ref;
+    final _$$ref$2 = withEvent?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.touchesMoved:withEvent:',
+      iOS: (false, (2, 0, 0)),
+    );
+    _objc_msgSend_pfv6jd(
+      _$$ref.pointer,
+      _sel_touchesMoved_withEvent_,
+      _$$ref$1.pointer,
+      _$$ref$2?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// undoManager
+  NSUndoManager? get undoManager {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.undoManager',
+      iOS: (false, (3, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_undoManager);
+    return $ret.address == 0
+        ? null
+        : NSUndoManager.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// updateTextAttributesWithConversionHandler:
+  void updateTextAttributesWithConversionHandler(
+    objc.ObjCBlock<objc.NSDictionary Function(objc.NSDictionary)>
+    conversionHandler,
+  ) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = conversionHandler.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.updateTextAttributesWithConversionHandler:',
+      iOS: (false, (13, 0, 0)),
+    );
+    if (!objc.respondsToSelector(
+      _$$ref.pointer,
+      _sel_updateTextAttributesWithConversionHandler_,
+    )) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'updateTextAttributesWithConversionHandler:',
+      );
+    }
+    _objc_msgSend_f167m6(
+      _$$ref.pointer,
+      _sel_updateTextAttributesWithConversionHandler_,
+      _$$ref$1.pointer,
+    );
+  }
+
+  /// useSelectionForFind:
+  void useSelectionForFind(objc.ObjCObject? sender) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = sender?.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.useSelectionForFind:',
+      iOS: (false, (16, 0, 0)),
+    );
+    if (!objc.respondsToSelector(_$$ref.pointer, _sel_useSelectionForFind_)) {
+      throw objc.UnimplementedOptionalMethodException(
+        'UIResponder',
+        'useSelectionForFind:',
+      );
+    }
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_useSelectionForFind_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// validateCommand:
+  void validateCommand(UICommand command) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = command.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.validateCommand:',
+      iOS: (false, (13, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_validateCommand_,
+      _$$ref$1.pointer,
+    );
+  }
+}
+
+/// UIResponderInputViewAdditions
+extension UIResponderInputViewAdditions on UIResponder {
+  /// inputAccessoryView
+  UIView? get inputAccessoryView {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.inputAccessoryView',
+      iOS: (false, (3, 2, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_inputAccessoryView);
+    return $ret.address == 0
+        ? null
+        : UIView.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// inputAccessoryViewController
+  UIInputViewController? get inputAccessoryViewController {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.inputAccessoryViewController',
+      iOS: (false, (8, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_inputAccessoryViewController,
+    );
+    return $ret.address == 0
+        ? null
+        : UIInputViewController.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// inputAssistantItem
+  UITextInputAssistantItem get inputAssistantItem {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.inputAssistantItem',
+      iOS: (false, (9, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_inputAssistantItem);
+    return UITextInputAssistantItem.fromPointer(
+      $ret,
+      retain: true,
+      release: true,
+    );
+  }
+
+  /// inputView
+  UIView? get inputView {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.inputView',
+      iOS: (false, (3, 2, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_inputView);
+    return $ret.address == 0
+        ? null
+        : UIView.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// inputViewController
+  UIInputViewController? get inputViewController {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.inputViewController',
+      iOS: (false, (8, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_inputViewController,
+    );
+    return $ret.address == 0
+        ? null
+        : UIInputViewController.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// reloadInputViews
+  void reloadInputViews() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.reloadInputViews',
+      iOS: (false, (3, 2, 0)),
+    );
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_reloadInputViews);
+  }
+
+  /// textInputContextIdentifier
+  objc.NSString? get textInputContextIdentifier {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.textInputContextIdentifier',
+      iOS: (false, (7, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_textInputContextIdentifier,
+    );
+    return $ret.address == 0
+        ? null
+        : objc.NSString.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// textInputMode
+  UITextInputMode? get textInputMode {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.textInputMode',
+      iOS: (false, (7, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_textInputMode);
+    return $ret.address == 0
+        ? null
+        : UITextInputMode.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// clearTextInputContextIdentifier:
+  static void clearTextInputContextIdentifier(objc.NSString identifier) {
+    final _$$ref = identifier.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.clearTextInputContextIdentifier:',
+      iOS: (false, (7, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _class_UIResponder,
+      _sel_clearTextInputContextIdentifier_,
+      _$$ref.pointer,
+    );
+  }
+}
+
+/// UIResponderKeyCommands
+extension UIResponderKeyCommands on UIResponder {
+  /// keyCommands
+  objc.NSArray? get keyCommands {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIResponder.keyCommands',
+      iOS: (false, (7, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_keyCommands);
+    return $ret.address == 0
+        ? null
+        : objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+/// WARNING: UIResponderStandardEditActions is a stub. To generate bindings for this class, include
+/// UIResponderStandardEditActions in your config's objc-protocols list.
+///
+/// UIResponderStandardEditActions
+extension type UIResponderStandardEditActions._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [UIResponderStandardEditActions] that points to the same underlying object as [other].
+  UIResponderStandardEditActions.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UIResponderStandardEditActions] that wraps the given raw object pointer.
+  UIResponderStandardEditActions.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+/// WARNING: UISceneActivationRequestOptions is a stub. To generate bindings for this class, include
+/// UISceneActivationRequestOptions in your config's objc-interfaces list.
+///
+/// UISceneActivationRequestOptions
+extension type UISceneActivationRequestOptions._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [UISceneActivationRequestOptions] that points to the same underlying object as [other].
+  UISceneActivationRequestOptions.as(objc.ObjCObject other) : object$ = other {}
+
+  /// Constructs a [UISceneActivationRequestOptions] that wraps the given raw object pointer.
+  UISceneActivationRequestOptions.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
+}
+
+/// WARNING: UISceneDestructionRequestOptions is a stub. To generate bindings for this class, include
+/// UISceneDestructionRequestOptions in your config's objc-interfaces list.
+///
+/// UISceneDestructionRequestOptions
+extension type UISceneDestructionRequestOptions._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [UISceneDestructionRequestOptions] that points to the same underlying object as [other].
+  UISceneDestructionRequestOptions.as(objc.ObjCObject other)
+    : object$ = other {}
+
+  /// Constructs a [UISceneDestructionRequestOptions] that wraps the given raw object pointer.
+  UISceneDestructionRequestOptions.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
+}
+
+/// WARNING: UISceneSession is a stub. To generate bindings for this class, include
+/// UISceneSession in your config's objc-interfaces list.
+///
+/// UISceneSession
+extension type UISceneSession._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [UISceneSession] that points to the same underlying object as [other].
+  UISceneSession.as(objc.ObjCObject other) : object$ = other {}
+
+  /// Constructs a [UISceneSession] that wraps the given raw object pointer.
+  UISceneSession.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
+}
+
+/// WARNING: UISceneSessionActivationRequest is a stub. To generate bindings for this class, include
+/// UISceneSessionActivationRequest in your config's objc-interfaces list.
+///
+/// UISceneSessionActivationRequest
+extension type UISceneSessionActivationRequest._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [UISceneSessionActivationRequest] that points to the same underlying object as [other].
+  UISceneSessionActivationRequest.as(objc.ObjCObject other) : object$ = other {}
+
+  /// Constructs a [UISceneSessionActivationRequest] that wraps the given raw object pointer.
+  UISceneSessionActivationRequest.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
+}
+
+/// UIShortcutItems
+extension UIShortcutItems on UIApplication {
+  /// setShortcutItems:
+  set shortcutItems(objc.NSArray? value) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = value?.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.setShortcutItems:',
+      iOS: (false, (9, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setShortcutItems_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// shortcutItems
+  objc.NSArray? get shortcutItems {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.shortcutItems',
+      iOS: (false, (9, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_shortcutItems);
+    return $ret.address == 0
+        ? null
+        : objc.NSArray.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+/// UIStateRestoration
+extension UIStateRestoration on UIApplication {
+  /// completeStateRestoration
+  void completeStateRestoration() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.completeStateRestoration',
+      iOS: (false, (6, 0, 0)),
+    );
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_completeStateRestoration);
+  }
+
+  /// extendStateRestoration
+  void extendStateRestoration() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.extendStateRestoration',
+      iOS: (false, (6, 0, 0)),
+    );
+    _objc_msgSend_1pl9qdv(_$$ref.pointer, _sel_extendStateRestoration);
+  }
+
+  /// ignoreSnapshotOnNextApplicationLaunch
+  void ignoreSnapshotOnNextApplicationLaunch() {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.ignoreSnapshotOnNextApplicationLaunch',
+      iOS: (false, (7, 0, 0)),
+    );
+    _objc_msgSend_1pl9qdv(
+      _$$ref.pointer,
+      _sel_ignoreSnapshotOnNextApplicationLaunch,
+    );
+  }
+
+  /// registerObjectForStateRestoration:restorationIdentifier:
+  static void registerObjectForStateRestoration(
+    UIStateRestoring object, {
+    required objc.NSString restorationIdentifier,
+  }) {
+    final _$$ref = object.ref;
+    final _$$ref$1 = restorationIdentifier.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.registerObjectForStateRestoration:restorationIdentifier:',
+      iOS: (false, (7, 0, 0)),
+    );
+    _objc_msgSend_pfv6jd(
+      _class_UIApplication,
+      _sel_registerObjectForStateRestoration_restorationIdentifier_,
+      _$$ref.pointer,
+      _$$ref$1.pointer,
+    );
+  }
+}
+
+/// WARNING: UIStateRestoring is a stub. To generate bindings for this class, include
+/// UIStateRestoring in your config's objc-protocols list.
+///
+/// UIStateRestoring
+extension type UIStateRestoring._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol {
+  /// Constructs a [UIStateRestoring] that points to the same underlying object as [other].
+  UIStateRestoring.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UIStateRestoring] that wraps the given raw object pointer.
+  UIStateRestoring.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+enum UIStatusBarAnimation {
+  UIStatusBarAnimationNone(0),
+  UIStatusBarAnimationFade(1),
+  UIStatusBarAnimationSlide(2);
+
+  final int value;
+  const UIStatusBarAnimation(this.value);
+
+  static UIStatusBarAnimation fromValue(int value) => switch (value) {
+    0 => UIStatusBarAnimationNone,
+    1 => UIStatusBarAnimationFade,
+    2 => UIStatusBarAnimationSlide,
+    _ => throw ArgumentError('Unknown value for UIStatusBarAnimation: $value'),
+  };
+}
+
+enum UIStatusBarStyle {
+  UIStatusBarStyleDefault(0),
+  UIStatusBarStyleLightContent(1),
+  UIStatusBarStyleDarkContent(3),
+  UIStatusBarStyleBlackOpaque(2);
+
+  static const UIStatusBarStyleBlackTranslucent = UIStatusBarStyleLightContent;
+
+  final int value;
+  const UIStatusBarStyle(this.value);
+
+  static UIStatusBarStyle fromValue(int value) => switch (value) {
+    0 => UIStatusBarStyleDefault,
+    1 => UIStatusBarStyleLightContent,
+    3 => UIStatusBarStyleDarkContent,
+    2 => UIStatusBarStyleBlackOpaque,
+    _ => throw ArgumentError('Unknown value for UIStatusBarStyle: $value'),
+  };
+
+  @override
+  String toString() {
+    if (this == UIStatusBarStyleLightContent)
+      return "UIStatusBarStyle.UIStatusBarStyleLightContent, UIStatusBarStyle.UIStatusBarStyleBlackTranslucent";
+    return super.toString();
+  }
+}
+
+/// WARNING: UITextInputAssistantItem is a stub. To generate bindings for this class, include
+/// UITextInputAssistantItem in your config's objc-interfaces list.
+///
+/// UITextInputAssistantItem
+extension type UITextInputAssistantItem._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject {
+  /// Constructs a [UITextInputAssistantItem] that points to the same underlying object as [other].
+  UITextInputAssistantItem.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal(
+      'UITextInputAssistantItem',
+      iOS: (false, (9, 0, 0)),
+    );
+  }
+
+  /// Constructs a [UITextInputAssistantItem] that wraps the given raw object pointer.
+  UITextInputAssistantItem.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal(
+      'UITextInputAssistantItem',
+      iOS: (false, (9, 0, 0)),
+    );
+  }
+}
+
+/// WARNING: UITextInputMode is a stub. To generate bindings for this class, include
+/// UITextInputMode in your config's objc-interfaces list.
+///
+/// UITextInputMode
+extension type UITextInputMode._(objc.ObjCObject object$)
+    implements objc.ObjCObject, objc.NSObject, objc.NSSecureCoding {
+  /// Constructs a [UITextInputMode] that points to the same underlying object as [other].
+  UITextInputMode.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal('UITextInputMode', iOS: (false, (4, 2, 0)));
+  }
+
+  /// Constructs a [UITextInputMode] that wraps the given raw object pointer.
+  UITextInputMode.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal('UITextInputMode', iOS: (false, (4, 2, 0)));
+  }
+}
+
+/// WARNING: UITraitEnvironment is a stub. To generate bindings for this class, include
+/// UITraitEnvironment in your config's objc-protocols list.
+///
+/// UITraitEnvironment
+extension type UITraitEnvironment._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [UITraitEnvironment] that points to the same underlying object as [other].
+  UITraitEnvironment.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UITraitEnvironment] that wraps the given raw object pointer.
+  UITraitEnvironment.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
+/// WARNING: UIUserActivityRestoring is a stub. To generate bindings for this class, include
+/// UIUserActivityRestoring in your config's objc-protocols list.
+///
+/// UIUserActivityRestoring
+extension type UIUserActivityRestoring._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [UIUserActivityRestoring] that points to the same underlying object as [other].
+  UIUserActivityRestoring.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [UIUserActivityRestoring] that wraps the given raw object pointer.
+  UIUserActivityRestoring.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
 enum UIUserInterfaceIdiom {
   UIUserInterfaceIdiomUnspecified(-1),
   UIUserInterfaceIdiomPhone(0),
@@ -3048,6 +7374,133 @@ enum UIUserInterfaceIdiom {
     6 => UIUserInterfaceIdiomVision,
     _ => throw ArgumentError('Unknown value for UIUserInterfaceIdiom: $value'),
   };
+}
+
+enum UIUserInterfaceLayoutDirection {
+  UIUserInterfaceLayoutDirectionLeftToRight(0),
+  UIUserInterfaceLayoutDirectionRightToLeft(1);
+
+  final int value;
+  const UIUserInterfaceLayoutDirection(this.value);
+
+  static UIUserInterfaceLayoutDirection fromValue(int value) => switch (value) {
+    0 => UIUserInterfaceLayoutDirectionLeftToRight,
+    1 => UIUserInterfaceLayoutDirectionRightToLeft,
+    _ => throw ArgumentError(
+      'Unknown value for UIUserInterfaceLayoutDirection: $value',
+    ),
+  };
+}
+
+/// UIUserNotificationSettings
+extension UIUserNotificationSettings on UIApplication {
+  /// currentUserNotificationSettings
+  @Deprecated(
+    'Use UserNotifications Framework\'s -[UNUserNotificationCenter getNotificationSettingsWithCompletionHandler:] and -[UNUserNotificationCenter getNotificationCategoriesWithCompletionHandler:]',
+  )
+  UIUserNotificationSettings$1? get currentUserNotificationSettings {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.currentUserNotificationSettings',
+      iOS: (false, (8, 0, 0)),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_currentUserNotificationSettings,
+    );
+    return $ret.address == 0
+        ? null
+        : UIUserNotificationSettings$1.fromPointer(
+            $ret,
+            retain: true,
+            release: true,
+          );
+  }
+
+  /// registerUserNotificationSettings:
+  @Deprecated(
+    'Use UserNotifications Framework\'s -[UNUserNotificationCenter requestAuthorizationWithOptions:completionHandler:] and -[UNUserNotificationCenter setNotificationCategories:]',
+  )
+  void registerUserNotificationSettings(
+    UIUserNotificationSettings$1 notificationSettings,
+  ) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = notificationSettings.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.registerUserNotificationSettings:',
+      iOS: (false, (8, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_registerUserNotificationSettings_,
+      _$$ref$1.pointer,
+    );
+  }
+}
+
+/// WARNING: UIUserNotificationSettings$1 is a stub. To generate bindings for this class, include
+/// UIUserNotificationSettings in your config's objc-interfaces list.
+///
+/// UIUserNotificationSettings
+extension type UIUserNotificationSettings$1._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [UIUserNotificationSettings$1] that points to the same underlying object as [other].
+  UIUserNotificationSettings$1.as(objc.ObjCObject other) : object$ = other {}
+
+  /// Constructs a [UIUserNotificationSettings$1] that wraps the given raw object pointer.
+  UIUserNotificationSettings$1.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
+}
+
+/// WARNING: UIView is a stub. To generate bindings for this class, include
+/// UIView in your config's objc-interfaces list.
+///
+/// UIView
+extension type UIView._(objc.ObjCObject object$)
+    implements
+        objc.ObjCObject,
+        UIResponder,
+        objc.NSCoding,
+        UIAppearance,
+        UIAppearanceContainer,
+        UIDynamicItem,
+        UITraitEnvironment,
+        UICoordinateSpace,
+        UIFocusItem,
+        UIFocusItemContainer,
+        CALayerDelegate {
+  /// Constructs a [UIView] that points to the same underlying object as [other].
+  UIView.as(objc.ObjCObject other) : object$ = other {
+    objc.checkOsVersionInternal('UIView', iOS: (false, (2, 0, 0)));
+  }
+
+  /// Constructs a [UIView] that wraps the given raw object pointer.
+  UIView.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    objc.checkOsVersionInternal('UIView', iOS: (false, (2, 0, 0)));
+  }
+}
+
+/// WARNING: UIWindow is a stub. To generate bindings for this class, include
+/// UIWindow in your config's objc-interfaces list.
+///
+/// UIWindow
+extension type UIWindow._(objc.ObjCObject object$) implements objc.ObjCObject {
+  /// Constructs a [UIWindow] that points to the same underlying object as [other].
+  UIWindow.as(objc.ObjCObject other) : object$ = other {}
+
+  /// Constructs a [UIWindow] that wraps the given raw object pointer.
+  UIWindow.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {}
 }
 
 extension type _BlockArgs_117e0ww._(objc.ObjCObject object$)
@@ -3085,6 +7538,68 @@ extension _BlockArgs_117e0ww$Methods on _BlockArgs_117e0ww {
         : objc.NSError.fromPointer($ret, retain: true, release: true);
   }
 }
+
+extension type _BlockArgs_b9s2kt._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [_BlockArgs_b9s2kt] that points to the same underlying object as [other].
+  _BlockArgs_b9s2kt.as(objc.ObjCObject other) : object$ = other {
+    assert(isA(object$));
+  }
+
+  /// Constructs a [_BlockArgs_b9s2kt] that wraps the given raw object pointer.
+  _BlockArgs_b9s2kt.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [_BlockArgs_b9s2kt].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class__BlockArgs_b9s2kt,
+        );
+}
+
+extension _BlockArgs_b9s2kt$Methods on _BlockArgs_b9s2kt {
+  objc.NSError get arg0 {
+    final _$$ref = object$.ref;
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_arg0);
+    return objc.NSError.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+extension type _BlockArgs_ii17hk._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [_BlockArgs_ii17hk] that points to the same underlying object as [other].
+  _BlockArgs_ii17hk.as(objc.ObjCObject other) : object$ = other {
+    assert(isA(object$));
+  }
+
+  /// Constructs a [_BlockArgs_ii17hk] that wraps the given raw object pointer.
+  _BlockArgs_ii17hk.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [_BlockArgs_ii17hk].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class__BlockArgs_ii17hk,
+        );
+}
+
+extension _BlockArgs_ii17hk$Methods on _BlockArgs_ii17hk {}
 
 extension type _BlockArgs_iyog2s._(objc.ObjCObject object$)
     implements objc.ObjCObject {
@@ -3127,6 +7642,39 @@ extension _BlockArgs_iyog2s$Methods on _BlockArgs_iyog2s {
     return $ret.address == 0
         ? null
         : objc.NSError.fromPointer($ret, retain: true, release: true);
+  }
+}
+
+extension type _BlockArgs_k4je64._(objc.ObjCObject object$)
+    implements objc.ObjCObject {
+  /// Constructs a [_BlockArgs_k4je64] that points to the same underlying object as [other].
+  _BlockArgs_k4je64.as(objc.ObjCObject other) : object$ = other {
+    assert(isA(object$));
+  }
+
+  /// Constructs a [_BlockArgs_k4je64] that wraps the given raw object pointer.
+  _BlockArgs_k4je64.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCObject(other, retain: retain, release: release) {
+    assert(isA(object$));
+  }
+
+  /// Returns whether [obj] is an instance of [_BlockArgs_k4je64].
+  static bool isA(objc.ObjCObject? obj) => obj == null
+      ? false
+      : _objc_msgSend_19nvye5(
+          obj.ref.pointer,
+          _sel_isKindOfClass_,
+          _class__BlockArgs_k4je64,
+        );
+}
+
+extension _BlockArgs_k4je64$Methods on _BlockArgs_k4je64 {
+  bool get arg0 {
+    final _$$ref = object$.ref;
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_arg0);
   }
 }
 
@@ -3192,6 +7740,16 @@ final _class_NSFileManager = objc.getClass(
     _class_NSFileManager_raw,
   ).cast(),
 );
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$_UIApplication',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class_UIApplication_raw;
+final _class_UIApplication = objc.getClass(
+  "UIApplication",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class_UIApplication_raw,
+  ).cast(),
+);
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(symbol: 'OBJC_CLASS_\$_UIDevice')
 external ffi.Pointer<objc.ObjCObjectImpl> _class_UIDevice_raw;
 final _class_UIDevice = objc.getClass(
@@ -3201,35 +7759,107 @@ final _class_UIDevice = objc.getClass(
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__1wn8gtq_BlockArgs_xtuoz7',
+  symbol: 'OBJC_CLASS_\$_UIResponder',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class_UIResponder_raw;
+final _class_UIResponder = objc.getClass(
+  "UIResponder",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class_UIResponder_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$__9847ka_BlockArgs_xtuoz7',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_117e0ww_raw;
 final _class__BlockArgs_117e0ww = objc.getClass(
-  "_1wn8gtq_BlockArgs_xtuoz7",
+  "_9847ka_BlockArgs_xtuoz7",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_117e0ww_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__1wn8gtq_BlockArgs_pfv6jd',
+  symbol: 'OBJC_CLASS_\$__9847ka_BlockArgs_xtuoz7',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_b9s2kt_raw;
+final _class__BlockArgs_b9s2kt = objc.getClass(
+  "_9847ka_BlockArgs_xtuoz7",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class__BlockArgs_b9s2kt_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$__9847ka_BlockArgs_1pl9qdv',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_ii17hk_raw;
+final _class__BlockArgs_ii17hk = objc.getClass(
+  "_9847ka_BlockArgs_1pl9qdv",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class__BlockArgs_ii17hk_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$__9847ka_BlockArgs_pfv6jd',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_iyog2s_raw;
 final _class__BlockArgs_iyog2s = objc.getClass(
-  "_1wn8gtq_BlockArgs_pfv6jd",
+  "_9847ka_BlockArgs_pfv6jd",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_iyog2s_raw,
   ).cast(),
 );
 @ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
-  symbol: 'OBJC_CLASS_\$__1wn8gtq_BlockArgs_pfv6jd',
+  symbol: 'OBJC_CLASS_\$__9847ka_BlockArgs_1s56lr9',
+)
+external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_k4je64_raw;
+final _class__BlockArgs_k4je64 = objc.getClass(
+  "_9847ka_BlockArgs_1s56lr9",
+  () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
+    _class__BlockArgs_k4je64_raw,
+  ).cast(),
+);
+@ffi.Native<ffi.Pointer<objc.ObjCObjectImpl>>(
+  symbol: 'OBJC_CLASS_\$__9847ka_BlockArgs_pfv6jd',
 )
 external ffi.Pointer<objc.ObjCObjectImpl> _class__BlockArgs_t18jcw_raw;
 final _class__BlockArgs_t18jcw = objc.getClass(
-  "_1wn8gtq_BlockArgs_pfv6jd",
+  "_9847ka_BlockArgs_pfv6jd",
   () => ffi.Native.addressOf<ffi.Pointer<objc.ObjCObjectImpl>>(
     _class__BlockArgs_t18jcw_raw,
   ).cast(),
 );
+final _objc_msgSend_10g89zc = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_10mlopr = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.UnsignedLong Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
 final _objc_msgSend_10z0g14 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -3289,6 +7919,89 @@ final _objc_msgSend_130mcug = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
       )
     >();
+final _objc_msgSend_1369ey = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.UnsignedLong Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
+final _objc_msgSend_13bsfjm = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+      )
+    >();
+final _objc_msgSend_1499xyo = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_14iqu8t = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Bool,
+          ffi.Bool,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        bool,
+        bool,
+      )
+    >();
+final _objc_msgSend_14s25dk = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
 final _objc_msgSend_151sglz = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -3302,6 +8015,63 @@ final _objc_msgSend_151sglz = objc.msgSendPointer
       ffi.Pointer<objc.ObjCObjectImpl> Function(
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_15pfzxv = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_170zngv = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Double,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        double,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
+final _objc_msgSend_175fj4e = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
       )
     >();
 final _objc_msgSend_17amj0z = objc.msgSendPointer
@@ -3321,6 +8091,27 @@ final _objc_msgSend_17amj0z = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
         ffi.Pointer<objc.ObjCObjectImpl>,
         bool,
+      )
+    >();
+final _objc_msgSend_18qun1e = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCBlockImpl>,
       )
     >();
 final _objc_msgSend_19nvye5 = objc.msgSendPointer
@@ -3426,6 +8217,25 @@ final _objc_msgSend_1er12ey = objc.msgSendPointer
         ffi.Pointer<objc.ObjCBlockImpl>,
       )
     >();
+final _objc_msgSend_1f04296 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Bool Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      bool Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
 final _objc_msgSend_1fuj22f = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -3443,6 +8253,57 @@ final _objc_msgSend_1fuj22f = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<ffi.Bool>,
+      )
+    >();
+final _objc_msgSend_1huazme = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Bool,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        bool,
+        int,
+      )
+    >();
+final _objc_msgSend_1hz7y9r = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_1i9r4xy = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.UnsignedLong,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
       )
     >();
 final _objc_msgSend_1lhpu4m = objc.msgSendPointer
@@ -3562,6 +8423,55 @@ final _objc_msgSend_1ug6jk3 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
       )
     >();
+final _objc_msgSend_1ukqyt8 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Double Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      double Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_1ukqyt8Fpret = objc.msgSendFpretPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Double Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      double Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_1yelsrr = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+          ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+        ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
 final _objc_msgSend_2cgrxl = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -3590,6 +8500,40 @@ final _objc_msgSend_2cgrxlFpret = objc.msgSendFpretPointer
       double Function(
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_46qpcw = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.UnsignedLong,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+      )
+    >();
+final _objc_msgSend_4sp4xj = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
       )
     >();
 final _objc_msgSend_4w6uxs = objc.msgSendPointer
@@ -3718,6 +8662,25 @@ final _objc_msgSend_91o635 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
       )
     >();
+final _objc_msgSend_anbnk2 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+          ffi.Bool,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+        bool,
+      )
+    >();
 final _objc_msgSend_b99g2z = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -3739,6 +8702,53 @@ final _objc_msgSend_b99g2z = objc.msgSendPointer
         ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
       )
     >();
+final _objc_msgSend_bu1hbw = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        objc.CGRect Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      objc.CGRect Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_bu1hbwStret = objc.msgSendStretPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.CGRect>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.CGRect>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_czyja3 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
 final _objc_msgSend_erqryg = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -3756,6 +8766,23 @@ final _objc_msgSend_erqryg = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
         ffi.Pointer<ffi.Char>,
         int,
+      )
+    >();
+final _objc_msgSend_f167m6 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCBlockImpl>,
       )
     >();
 final _objc_msgSend_fx4ekv = objc.msgSendPointer
@@ -3825,6 +8852,61 @@ final _objc_msgSend_gvucxc = objc.msgSendPointer
         ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
       )
     >();
+final _objc_msgSend_gx50so = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Pointer<objc.ObjCObjectImpl> Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      ffi.Pointer<objc.ObjCObjectImpl> Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
+final _objc_msgSend_hwm8nu = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Double,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        double,
+      )
+    >();
+final _objc_msgSend_jkkt9d = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.UnsignedLong Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
 final _objc_msgSend_k3avh6 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -3848,6 +8930,23 @@ final _objc_msgSend_k3avh6 = objc.msgSendPointer
         ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
       )
     >();
+final _objc_msgSend_k8qzn7 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+      )
+    >();
 final _objc_msgSend_l9p60w = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -3865,6 +8964,29 @@ final _objc_msgSend_l9p60w = objc.msgSendPointer
         ffi.Pointer<objc.ObjCSelector>,
         ffi.Pointer<objc.ObjCObjectImpl>,
         ffi.Pointer<ffi.Pointer<objc.ObjCObjectImpl>>,
+      )
+    >();
+final _objc_msgSend_m7tls4 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCBlockImpl>,
       )
     >();
 final _objc_msgSend_mabicu = objc.msgSendPointer
@@ -3945,6 +9067,78 @@ final _objc_msgSend_o762yo = objc.msgSendPointer
         ffi.Pointer<objc.ObjCBlockImpl>,
       )
     >();
+final _objc_msgSend_pfv6jd = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
+final _objc_msgSend_pov02z = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+          ffi.Pointer<objc.ObjCObjectImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+        ffi.Pointer<objc.ObjCObjectImpl>,
+      )
+    >();
+final _objc_msgSend_qj4fey = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
+final _objc_msgSend_qpqgi7 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Long,
+          ffi.Bool,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        int,
+        bool,
+      )
+    >();
 final _objc_msgSend_rtovu5 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -4015,6 +9209,21 @@ final _objc_msgSend_xtuoz7 = objc.msgSendPointer
         ffi.Pointer<objc.ObjCObjectImpl>,
       )
     >();
+final _objc_msgSend_z1zqgm = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.UnsignedLong Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
 late final _sel_URLForDirectory_inDomain_appropriateForURL_create_error_ = objc
     .registerName("URLForDirectory:inDomain:appropriateForURL:create:error:");
 late final _sel_URLForPublishingUbiquitousItemAtURL_expirationDate_error_ = objc
@@ -4025,8 +9234,22 @@ late final _sel_URLForUbiquityContainerIdentifier_ = objc.registerName(
 late final _sel_URLsForDirectory_inDomains_ = objc.registerName(
   "URLsForDirectory:inDomains:",
 );
+late final _sel_activateSceneSessionForRequest_errorHandler_ = objc
+    .registerName("activateSceneSessionForRequest:errorHandler:");
+late final _sel_alignCenter_ = objc.registerName("alignCenter:");
+late final _sel_alignJustified_ = objc.registerName("alignJustified:");
+late final _sel_alignLeft_ = objc.registerName("alignLeft:");
+late final _sel_alignRight_ = objc.registerName("alignRight:");
 late final _sel_alloc = objc.registerName("alloc");
 late final _sel_allocWithZone_ = objc.registerName("allocWithZone:");
+late final _sel_alternateIconName = objc.registerName("alternateIconName");
+late final _sel_applicationIconBadgeNumber = objc.registerName(
+  "applicationIconBadgeNumber",
+);
+late final _sel_applicationState = objc.registerName("applicationState");
+late final _sel_applicationSupportsShakeToEdit = objc.registerName(
+  "applicationSupportsShakeToEdit",
+);
 late final _sel_arg0 = objc.registerName("arg0");
 late final _sel_arg1 = objc.registerName("arg1");
 late final _sel_attributesOfFileSystemForPath_error_ = objc.registerName(
@@ -4035,19 +9258,74 @@ late final _sel_attributesOfFileSystemForPath_error_ = objc.registerName(
 late final _sel_attributesOfItemAtPath_error_ = objc.registerName(
   "attributesOfItemAtPath:error:",
 );
+late final _sel_backgroundRefreshStatus = objc.registerName(
+  "backgroundRefreshStatus",
+);
+late final _sel_backgroundTimeRemaining = objc.registerName(
+  "backgroundTimeRemaining",
+);
 late final _sel_batteryLevel = objc.registerName("batteryLevel");
 late final _sel_batteryState = objc.registerName("batteryState");
+late final _sel_becomeFirstResponder = objc.registerName(
+  "becomeFirstResponder",
+);
+late final _sel_beginBackgroundTaskWithExpirationHandler_ = objc.registerName(
+  "beginBackgroundTaskWithExpirationHandler:",
+);
+late final _sel_beginBackgroundTaskWithName_expirationHandler_ = objc
+    .registerName("beginBackgroundTaskWithName:expirationHandler:");
 late final _sel_beginGeneratingDeviceOrientationNotifications = objc
     .registerName("beginGeneratingDeviceOrientationNotifications");
+late final _sel_beginIgnoringInteractionEvents = objc.registerName(
+  "beginIgnoringInteractionEvents",
+);
+late final _sel_beginReceivingRemoteControlEvents = objc.registerName(
+  "beginReceivingRemoteControlEvents",
+);
+late final _sel_buildMenuWithBuilder_ = objc.registerName(
+  "buildMenuWithBuilder:",
+);
+late final _sel_canBecomeFirstResponder = objc.registerName(
+  "canBecomeFirstResponder",
+);
+late final _sel_canOpenURL_ = objc.registerName("canOpenURL:");
+late final _sel_canPasteItemProviders_ = objc.registerName(
+  "canPasteItemProviders:",
+);
+late final _sel_canPerformAction_withSender_ = objc.registerName(
+  "canPerformAction:withSender:",
+);
+late final _sel_canResignFirstResponder = objc.registerName(
+  "canResignFirstResponder",
+);
+late final _sel_cancelAllLocalNotifications = objc.registerName(
+  "cancelAllLocalNotifications",
+);
+late final _sel_cancelLocalNotification_ = objc.registerName(
+  "cancelLocalNotification:",
+);
+late final _sel_captureTextFromCamera_ = objc.registerName(
+  "captureTextFromCamera:",
+);
 late final _sel_changeCurrentDirectoryPath_ = objc.registerName(
   "changeCurrentDirectoryPath:",
 );
 late final _sel_changeFileAttributes_atPath_ = objc.registerName(
   "changeFileAttributes:atPath:",
 );
+late final _sel_clearKeepAliveTimeout = objc.registerName(
+  "clearKeepAliveTimeout",
+);
+late final _sel_clearTextInputContextIdentifier_ = objc.registerName(
+  "clearTextInputContextIdentifier:",
+);
+late final _sel_completeStateRestoration = objc.registerName(
+  "completeStateRestoration",
+);
 late final _sel_componentsToDisplayForPath_ = objc.registerName(
   "componentsToDisplayForPath:",
 );
+late final _sel_connectedScenes = objc.registerName("connectedScenes");
 late final _sel_containerURLForSecurityApplicationGroupIdentifier_ = objc
     .registerName("containerURLForSecurityApplicationGroupIdentifier:");
 late final _sel_contentsAtPath_ = objc.registerName("contentsAtPath:");
@@ -4067,6 +9345,7 @@ late final _sel_copyItemAtPath_toPath_error_ = objc.registerName(
 late final _sel_copyItemAtURL_toURL_error_ = objc.registerName(
   "copyItemAtURL:toURL:error:",
 );
+late final _sel_copy_ = objc.registerName("copy:");
 late final _sel_createDirectoryAtPath_attributes_ = objc.registerName(
   "createDirectoryAtPath:attributes:",
 );
@@ -4092,8 +9371,17 @@ late final _sel_currentDevice = objc.registerName("currentDevice");
 late final _sel_currentDirectoryPath = objc.registerName(
   "currentDirectoryPath",
 );
+late final _sel_currentUserNotificationSettings = objc.registerName(
+  "currentUserNotificationSettings",
+);
+late final _sel_cut_ = objc.registerName("cut:");
+late final _sel_decreaseSize_ = objc.registerName("decreaseSize:");
 late final _sel_defaultManager = objc.registerName("defaultManager");
+late final _sel_defaultStatusForCategory_error_ = objc.registerName(
+  "defaultStatusForCategory:error:",
+);
 late final _sel_delegate = objc.registerName("delegate");
+late final _sel_delete_ = objc.registerName("delete:");
 late final _sel_destinationOfSymbolicLinkAtPath_error_ = objc.registerName(
   "destinationOfSymbolicLinkAtPath:error:",
 );
@@ -4101,8 +9389,22 @@ late final _sel_directoryContentsAtPath_ = objc.registerName(
   "directoryContentsAtPath:",
 );
 late final _sel_displayNameAtPath_ = objc.registerName("displayNameAtPath:");
+late final _sel_duplicate_ = objc.registerName("duplicate:");
+late final _sel_editingInteractionConfiguration = objc.registerName(
+  "editingInteractionConfiguration",
+);
+late final _sel_enabledRemoteNotificationTypes = objc.registerName(
+  "enabledRemoteNotificationTypes",
+);
+late final _sel_endBackgroundTask_ = objc.registerName("endBackgroundTask:");
 late final _sel_endGeneratingDeviceOrientationNotifications = objc.registerName(
   "endGeneratingDeviceOrientationNotifications",
+);
+late final _sel_endIgnoringInteractionEvents = objc.registerName(
+  "endIgnoringInteractionEvents",
+);
+late final _sel_endReceivingRemoteControlEvents = objc.registerName(
+  "endReceivingRemoteControlEvents",
 );
 late final _sel_enumeratorAtPath_ = objc.registerName("enumeratorAtPath:");
 late final _sel_enumeratorAtURL_includingPropertiesForKeys_options_errorHandler_ =
@@ -4111,6 +9413,10 @@ late final _sel_enumeratorAtURL_includingPropertiesForKeys_options_errorHandler_
     );
 late final _sel_evictUbiquitousItemAtURL_error_ = objc.registerName(
   "evictUbiquitousItemAtURL:error:",
+);
+late final _sel_export_ = objc.registerName("export:");
+late final _sel_extendStateRestoration = objc.registerName(
+  "extendStateRestoration",
 );
 late final _sel_fetchLatestRemoteVersionOfItemAtURL_completionHandler_ = objc
     .registerName("fetchLatestRemoteVersionOfItemAtURL:completionHandler:");
@@ -4127,6 +9433,10 @@ late final _sel_fileSystemAttributesAtPath_ = objc.registerName(
 late final _sel_fileSystemRepresentationWithPath_ = objc.registerName(
   "fileSystemRepresentationWithPath:",
 );
+late final _sel_findAndReplace_ = objc.registerName("findAndReplace:");
+late final _sel_findNext_ = objc.registerName("findNext:");
+late final _sel_findPrevious_ = objc.registerName("findPrevious:");
+late final _sel_find_ = objc.registerName("find:");
 late final _sel_getFileProviderServicesForItemAtURL_completionHandler_ = objc
     .registerName("getFileProviderServicesForItemAtURL:completionHandler:");
 late final _sel_getRelationship_ofDirectoryAtURL_toItemAtURL_error_ = objc
@@ -4140,7 +9450,18 @@ late final _sel_homeDirectoryForUser_ = objc.registerName(
   "homeDirectoryForUser:",
 );
 late final _sel_identifierForVendor = objc.registerName("identifierForVendor");
+late final _sel_ignoreSnapshotOnNextApplicationLaunch = objc.registerName(
+  "ignoreSnapshotOnNextApplicationLaunch",
+);
+late final _sel_increaseSize_ = objc.registerName("increaseSize:");
 late final _sel_init = objc.registerName("init");
+late final _sel_inputAccessoryView = objc.registerName("inputAccessoryView");
+late final _sel_inputAccessoryViewController = objc.registerName(
+  "inputAccessoryViewController",
+);
+late final _sel_inputAssistantItem = objc.registerName("inputAssistantItem");
+late final _sel_inputView = objc.registerName("inputView");
+late final _sel_inputViewController = objc.registerName("inputViewController");
 late final _sel_isBatteryMonitoringEnabled = objc.registerName(
   "isBatteryMonitoringEnabled",
 );
@@ -4150,25 +9471,45 @@ late final _sel_isDeletableFileAtPath_ = objc.registerName(
 late final _sel_isExecutableFileAtPath_ = objc.registerName(
   "isExecutableFileAtPath:",
 );
+late final _sel_isFirstResponder = objc.registerName("isFirstResponder");
 late final _sel_isGeneratingDeviceOrientationNotifications = objc.registerName(
   "isGeneratingDeviceOrientationNotifications",
+);
+late final _sel_isIdleTimerDisabled = objc.registerName("isIdleTimerDisabled");
+late final _sel_isIgnoringInteractionEvents = objc.registerName(
+  "isIgnoringInteractionEvents",
 );
 late final _sel_isKindOfClass_ = objc.registerName("isKindOfClass:");
 late final _sel_isMultitaskingSupported = objc.registerName(
   "isMultitaskingSupported",
 );
+late final _sel_isNetworkActivityIndicatorVisible = objc.registerName(
+  "isNetworkActivityIndicatorVisible",
+);
+late final _sel_isProtectedDataAvailable = objc.registerName(
+  "isProtectedDataAvailable",
+);
 late final _sel_isProximityMonitoringEnabled = objc.registerName(
   "isProximityMonitoringEnabled",
+);
+late final _sel_isProximitySensingEnabled = objc.registerName(
+  "isProximitySensingEnabled",
 );
 late final _sel_isReadableFileAtPath_ = objc.registerName(
   "isReadableFileAtPath:",
 );
+late final _sel_isRegisteredForRemoteNotifications = objc.registerName(
+  "isRegisteredForRemoteNotifications",
+);
+late final _sel_isStatusBarHidden = objc.registerName("isStatusBarHidden");
 late final _sel_isUbiquitousItemAtURL_ = objc.registerName(
   "isUbiquitousItemAtURL:",
 );
 late final _sel_isWritableFileAtPath_ = objc.registerName(
   "isWritableFileAtPath:",
 );
+late final _sel_keyCommands = objc.registerName("keyCommands");
+late final _sel_keyWindow = objc.registerName("keyWindow");
 late final _sel_linkItemAtPath_toPath_error_ = objc.registerName(
   "linkItemAtPath:toPath:error:",
 );
@@ -4176,7 +9517,22 @@ late final _sel_linkItemAtURL_toURL_error_ = objc.registerName(
   "linkItemAtURL:toURL:error:",
 );
 late final _sel_localizedModel = objc.registerName("localizedModel");
+late final _sel_makeTextWritingDirectionLeftToRight_ = objc.registerName(
+  "makeTextWritingDirectionLeftToRight:",
+);
+late final _sel_makeTextWritingDirectionRightToLeft_ = objc.registerName(
+  "makeTextWritingDirectionRightToLeft:",
+);
 late final _sel_model = objc.registerName("model");
+late final _sel_motionBegan_withEvent_ = objc.registerName(
+  "motionBegan:withEvent:",
+);
+late final _sel_motionCancelled_withEvent_ = objc.registerName(
+  "motionCancelled:withEvent:",
+);
+late final _sel_motionEnded_withEvent_ = objc.registerName(
+  "motionEnded:withEvent:",
+);
 late final _sel_mountedVolumeURLsIncludingResourceValuesForKeys_options_ = objc
     .registerName("mountedVolumeURLsIncludingResourceValuesForKeys:options:");
 late final _sel_moveItemAtPath_toPath_error_ = objc.registerName(
@@ -4185,33 +9541,122 @@ late final _sel_moveItemAtPath_toPath_error_ = objc.registerName(
 late final _sel_moveItemAtURL_toURL_error_ = objc.registerName(
   "moveItemAtURL:toURL:error:",
 );
+late final _sel_move_ = objc.registerName("move:");
 late final _sel_name = objc.registerName("name");
 late final _sel_new = objc.registerName("new");
+late final _sel_newFromPasteboard_ = objc.registerName("newFromPasteboard:");
+late final _sel_nextResponder = objc.registerName("nextResponder");
+late final _sel_openSessions = objc.registerName("openSessions");
+late final _sel_openURL_ = objc.registerName("openURL:");
+late final _sel_openURL_options_completionHandler_ = objc.registerName(
+  "openURL:options:completionHandler:",
+);
 late final _sel_orientation = objc.registerName("orientation");
+late final _sel_pasteAndGo_ = objc.registerName("pasteAndGo:");
+late final _sel_pasteAndMatchStyle_ = objc.registerName("pasteAndMatchStyle:");
+late final _sel_pasteAndSearch_ = objc.registerName("pasteAndSearch:");
+late final _sel_pasteConfiguration = objc.registerName("pasteConfiguration");
+late final _sel_pasteItemProviders_ = objc.registerName("pasteItemProviders:");
+late final _sel_paste_ = objc.registerName("paste:");
 late final _sel_pathContentOfSymbolicLinkAtPath_ = objc.registerName(
   "pathContentOfSymbolicLinkAtPath:",
 );
 late final _sel_pauseSyncForUbiquitousItemAtURL_completionHandler_ = objc
     .registerName("pauseSyncForUbiquitousItemAtURL:completionHandler:");
+late final _sel_performClose_ = objc.registerName("performClose:");
 late final _sel_playInputClick = objc.registerName("playInputClick");
+late final _sel_preferredContentSizeCategory = objc.registerName(
+  "preferredContentSizeCategory",
+);
+late final _sel_presentLocalNotificationNow_ = objc.registerName(
+  "presentLocalNotificationNow:",
+);
 late final _sel_preservationPriorityForTag_ = objc.registerName(
   "preservationPriorityForTag:",
 );
+late final _sel_pressesBegan_withEvent_ = objc.registerName(
+  "pressesBegan:withEvent:",
+);
+late final _sel_pressesCancelled_withEvent_ = objc.registerName(
+  "pressesCancelled:withEvent:",
+);
+late final _sel_pressesChanged_withEvent_ = objc.registerName(
+  "pressesChanged:withEvent:",
+);
+late final _sel_pressesEnded_withEvent_ = objc.registerName(
+  "pressesEnded:withEvent:",
+);
+late final _sel_print_ = objc.registerName("print:");
+late final _sel_providerForDeferredMenuElement_ = objc.registerName(
+  "providerForDeferredMenuElement:",
+);
 late final _sel_proximityState = objc.registerName("proximityState");
+late final _sel_registerForRemoteNotificationTypes_ = objc.registerName(
+  "registerForRemoteNotificationTypes:",
+);
+late final _sel_registerForRemoteNotifications = objc.registerName(
+  "registerForRemoteNotifications",
+);
+late final _sel_registerObjectForStateRestoration_restorationIdentifier_ = objc
+    .registerName("registerObjectForStateRestoration:restorationIdentifier:");
+late final _sel_registerUserNotificationSettings_ = objc.registerName(
+  "registerUserNotificationSettings:",
+);
+late final _sel_reloadInputViews = objc.registerName("reloadInputViews");
+late final _sel_remoteControlReceivedWithEvent_ = objc.registerName(
+  "remoteControlReceivedWithEvent:",
+);
 late final _sel_removeItemAtPath_error_ = objc.registerName(
   "removeItemAtPath:error:",
 );
 late final _sel_removeItemAtURL_error_ = objc.registerName(
   "removeItemAtURL:error:",
 );
+late final _sel_rename_ = objc.registerName("rename:");
 late final _sel_replaceItemAtURL_withItemAtURL_backupItemName_options_resultingItemURL_error_ =
     objc.registerName(
       "replaceItemAtURL:withItemAtURL:backupItemName:options:resultingItemURL:error:",
     );
+late final _sel_requestSceneSessionActivation_userActivity_options_errorHandler_ =
+    objc.registerName(
+      "requestSceneSessionActivation:userActivity:options:errorHandler:",
+    );
+late final _sel_requestSceneSessionDestruction_options_errorHandler_ = objc
+    .registerName("requestSceneSessionDestruction:options:errorHandler:");
+late final _sel_requestSceneSessionRefresh_ = objc.registerName(
+  "requestSceneSessionRefresh:",
+);
+late final _sel_resignFirstResponder = objc.registerName(
+  "resignFirstResponder",
+);
+late final _sel_restoreUserActivityState_ = objc.registerName(
+  "restoreUserActivityState:",
+);
 late final _sel_resumeSyncForUbiquitousItemAtURL_withBehavior_completionHandler_ =
     objc.registerName(
       "resumeSyncForUbiquitousItemAtURL:withBehavior:completionHandler:",
     );
+late final _sel_scheduleLocalNotification_ = objc.registerName(
+  "scheduleLocalNotification:",
+);
+late final _sel_scheduledLocalNotifications = objc.registerName(
+  "scheduledLocalNotifications",
+);
+late final _sel_selectAll_ = objc.registerName("selectAll:");
+late final _sel_select_ = objc.registerName("select:");
+late final _sel_sendAction_to_from_forEvent_ = objc.registerName(
+  "sendAction:to:from:forEvent:",
+);
+late final _sel_sendEvent_ = objc.registerName("sendEvent:");
+late final _sel_setAlternateIconName_completionHandler_ = objc.registerName(
+  "setAlternateIconName:completionHandler:",
+);
+late final _sel_setApplicationIconBadgeNumber_ = objc.registerName(
+  "setApplicationIconBadgeNumber:",
+);
+late final _sel_setApplicationSupportsShakeToEdit_ = objc.registerName(
+  "setApplicationSupportsShakeToEdit:",
+);
 late final _sel_setAttributes_ofItemAtPath_error_ = objc.registerName(
   "setAttributes:ofItemAtPath:error:",
 );
@@ -4219,17 +9664,71 @@ late final _sel_setBatteryMonitoringEnabled_ = objc.registerName(
   "setBatteryMonitoringEnabled:",
 );
 late final _sel_setDelegate_ = objc.registerName("setDelegate:");
+late final _sel_setIdleTimerDisabled_ = objc.registerName(
+  "setIdleTimerDisabled:",
+);
+late final _sel_setKeepAliveTimeout_handler_ = objc.registerName(
+  "setKeepAliveTimeout:handler:",
+);
+late final _sel_setMinimumBackgroundFetchInterval_ = objc.registerName(
+  "setMinimumBackgroundFetchInterval:",
+);
+late final _sel_setNetworkActivityIndicatorVisible_ = objc.registerName(
+  "setNetworkActivityIndicatorVisible:",
+);
+late final _sel_setNewsstandIconImage_ = objc.registerName(
+  "setNewsstandIconImage:",
+);
+late final _sel_setPasteConfiguration_ = objc.registerName(
+  "setPasteConfiguration:",
+);
 late final _sel_setPreservationPriority_forTags_ = objc.registerName(
   "setPreservationPriority:forTags:",
 );
 late final _sel_setProximityMonitoringEnabled_ = objc.registerName(
   "setProximityMonitoringEnabled:",
 );
+late final _sel_setProximitySensingEnabled_ = objc.registerName(
+  "setProximitySensingEnabled:",
+);
+late final _sel_setScheduledLocalNotifications_ = objc.registerName(
+  "setScheduledLocalNotifications:",
+);
+late final _sel_setShortcutItems_ = objc.registerName("setShortcutItems:");
+late final _sel_setStatusBarHidden_ = objc.registerName("setStatusBarHidden:");
+late final _sel_setStatusBarHidden_animated_ = objc.registerName(
+  "setStatusBarHidden:animated:",
+);
+late final _sel_setStatusBarHidden_withAnimation_ = objc.registerName(
+  "setStatusBarHidden:withAnimation:",
+);
+late final _sel_setStatusBarOrientation_ = objc.registerName(
+  "setStatusBarOrientation:",
+);
+late final _sel_setStatusBarOrientation_animated_ = objc.registerName(
+  "setStatusBarOrientation:animated:",
+);
+late final _sel_setStatusBarStyle_ = objc.registerName("setStatusBarStyle:");
+late final _sel_setStatusBarStyle_animated_ = objc.registerName(
+  "setStatusBarStyle:animated:",
+);
 late final _sel_setUbiquitous_itemAtURL_destinationURL_error_ = objc
     .registerName("setUbiquitous:itemAtURL:destinationURL:error:");
+late final _sel_setUserActivity_ = objc.registerName("setUserActivity:");
+late final _sel_sharedApplication = objc.registerName("sharedApplication");
+late final _sel_shortcutItems = objc.registerName("shortcutItems");
+late final _sel_showWritingTools_ = objc.registerName("showWritingTools:");
 late final _sel_startDownloadingUbiquitousItemAtURL_error_ = objc.registerName(
   "startDownloadingUbiquitousItemAtURL:error:",
 );
+late final _sel_statusBarFrame = objc.registerName("statusBarFrame");
+late final _sel_statusBarOrientation = objc.registerName(
+  "statusBarOrientation",
+);
+late final _sel_statusBarOrientationAnimationDuration = objc.registerName(
+  "statusBarOrientationAnimationDuration",
+);
+late final _sel_statusBarStyle = objc.registerName("statusBarStyle");
 late final _sel_stringWithFileSystemRepresentation_length_ = objc.registerName(
   "stringWithFileSystemRepresentation:length:",
 );
@@ -4237,21 +9736,76 @@ late final _sel_subpathsAtPath_ = objc.registerName("subpathsAtPath:");
 late final _sel_subpathsOfDirectoryAtPath_error_ = objc.registerName(
   "subpathsOfDirectoryAtPath:error:",
 );
+late final _sel_supportedInterfaceOrientationsForWindow_ = objc.registerName(
+  "supportedInterfaceOrientationsForWindow:",
+);
+late final _sel_supportsAlternateIcons = objc.registerName(
+  "supportsAlternateIcons",
+);
+late final _sel_supportsMultipleScenes = objc.registerName(
+  "supportsMultipleScenes",
+);
 late final _sel_systemName = objc.registerName("systemName");
 late final _sel_systemVersion = objc.registerName("systemVersion");
+late final _sel_targetForAction_withSender_ = objc.registerName(
+  "targetForAction:withSender:",
+);
 late final _sel_temporaryDirectory = objc.registerName("temporaryDirectory");
+late final _sel_textInputContextIdentifier = objc.registerName(
+  "textInputContextIdentifier",
+);
+late final _sel_textInputMode = objc.registerName("textInputMode");
+late final _sel_toggleBoldface_ = objc.registerName("toggleBoldface:");
+late final _sel_toggleInspector_ = objc.registerName("toggleInspector:");
+late final _sel_toggleItalics_ = objc.registerName("toggleItalics:");
+late final _sel_toggleSidebar_ = objc.registerName("toggleSidebar:");
+late final _sel_toggleUnderline_ = objc.registerName("toggleUnderline:");
+late final _sel_touchesBegan_withEvent_ = objc.registerName(
+  "touchesBegan:withEvent:",
+);
+late final _sel_touchesCancelled_withEvent_ = objc.registerName(
+  "touchesCancelled:withEvent:",
+);
+late final _sel_touchesEnded_withEvent_ = objc.registerName(
+  "touchesEnded:withEvent:",
+);
+late final _sel_touchesEstimatedPropertiesUpdated_ = objc.registerName(
+  "touchesEstimatedPropertiesUpdated:",
+);
+late final _sel_touchesMoved_withEvent_ = objc.registerName(
+  "touchesMoved:withEvent:",
+);
 late final _sel_trashItemAtURL_resultingItemURL_error_ = objc.registerName(
   "trashItemAtURL:resultingItemURL:error:",
 );
 late final _sel_ubiquityIdentityToken = objc.registerName(
   "ubiquityIdentityToken",
 );
+late final _sel_undoManager = objc.registerName("undoManager");
 late final _sel_unmountVolumeAtURL_options_completionHandler_ = objc
     .registerName("unmountVolumeAtURL:options:completionHandler:");
+late final _sel_unregisterForRemoteNotifications = objc.registerName(
+  "unregisterForRemoteNotifications",
+);
+late final _sel_updateTextAttributesWithConversionHandler_ = objc.registerName(
+  "updateTextAttributesWithConversionHandler:",
+);
+late final _sel_updateUserActivityState_ = objc.registerName(
+  "updateUserActivityState:",
+);
 late final _sel_uploadLocalVersionOfUbiquitousItemAtURL_withConflictResolutionPolicy_completionHandler_ =
     objc.registerName(
       "uploadLocalVersionOfUbiquitousItemAtURL:withConflictResolutionPolicy:completionHandler:",
     );
+late final _sel_useSelectionForFind_ = objc.registerName(
+  "useSelectionForFind:",
+);
+late final _sel_userActivity = objc.registerName("userActivity");
 late final _sel_userInterfaceIdiom = objc.registerName("userInterfaceIdiom");
+late final _sel_userInterfaceLayoutDirection = objc.registerName(
+  "userInterfaceLayoutDirection",
+);
+late final _sel_validateCommand_ = objc.registerName("validateCommand:");
+late final _sel_windows = objc.registerName("windows");
 typedef instancetype = ffi.Pointer<objc.ObjCObjectImpl>;
 typedef Dartinstancetype = objc.ObjCObject;

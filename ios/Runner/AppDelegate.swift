@@ -17,5 +17,6 @@ import UIKit
     DeviceInfoMethodChannel.register(messenger: messenger)
     PackageInfoMethodChannel.register(messenger: messenger)
     AppPathsMethodChannel.register(messenger: messenger)
+    UrlLauncherMethodChannel.register(messenger: messenger)
   }
 }

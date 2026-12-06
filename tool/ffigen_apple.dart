@@ -30,6 +30,8 @@ const Map<String, String> _entryPoints = <String, String>{
   'NSBundle': '$_frameworks/Foundation.framework/Headers/NSBundle.h',
   // #3 파일 경로 — NSFileManager 는 package:objective_c 에 없어서 직접 생성한다
   'NSFileManager': '$_frameworks/Foundation.framework/Headers/NSFileManager.h',
+  // #4 URL 열기 — UIApplication 은 반드시 메인 스레드에서 써야 한다
+  'UIApplication': '$_frameworks/UIKit.framework/Headers/UIApplication.h',
 };
 
 /// Dart 바인딩을 생성할 Objective-C 인터페이스.
@@ -40,6 +42,7 @@ const Set<String> _includedInterfaces = <String>{
   'UIDevice', // #1
   'NSBundle', // #2
   'NSFileManager', // #3
+  'UIApplication', // #4
 };
 
 /// 값을 써야 하는 열거형.

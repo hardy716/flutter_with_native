@@ -42,6 +42,10 @@ Future<void> main(List<String> args) async {
 
         // #3 파일 경로 — Context 가 돌려주는 File 객체에서 경로를 꺼낸다
         'java.io.File',
+
+        // #4 URL 열기 — Intent 를 만들어 startActivity 로 던진다
+        'android.content.Intent',
+        'android.net.Uri',
       ],
     ),
   ).generate();

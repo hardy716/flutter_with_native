@@ -9,5 +9,6 @@ class MainActivity : FlutterActivity() {
     DeviceInfoMethodChannel.register(flutterEngine)
     PackageInfoMethodChannel.register(flutterEngine, applicationContext)
     AppPathsMethodChannel.register(flutterEngine, applicationContext)
+    UrlLauncherMethodChannel.register(flutterEngine, applicationContext)
   }
 }

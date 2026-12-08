@@ -1,0 +1,6 @@
+flowchart TD
+    F["features/fNN_기능/"] --> I["기능.dart<br/>공통 인터페이스 + 결과 모델"]
+    I -- "구현" --> M["method_channel/<br/>기존 방식"]
+    I -- "구현" --> N["native_interop/<br/>새 방식"]
+    M --> P["기능_page.dart<br/>두 방식을 나란히 실행 · 측정"]
+    N --> P

@@ -1,0 +1,12 @@
+flowchart TB
+    subgraph ni["Direct Native Interop"]
+        direction LR
+        d2["Dart"] -- "JNI / FFI call" --> n2["native implementation"]
+        n2 -. "return value" .-> d2
+    end
+    subgraph mc["MethodChannel"]
+        direction LR
+        d1["Dart"] -- "encode" --> q1["engine queue"]
+        q1 -- "decode" --> n1["native handler"]
+        n1 -. "encode / decode" .-> d1
+    end

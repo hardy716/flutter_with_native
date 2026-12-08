@@ -1,0 +1,13 @@
+sequenceDiagram
+    participant D as Dart
+    participant Q as Engine message queue
+    participant N as Kotlin / Swift
+    D->>D: 1. 인자 직렬화
+    D->>Q: 2. 메시지 적재
+    Q->>N: 3. 디스패치
+    N->>N: 4. 메서드 이름 문자열로 분기
+    N->>N: 5. 핸들러 실행
+    N->>Q: 6. 결과 직렬화 후 적재
+    Q->>D: 7. 전달
+    D->>D: 8. 역직렬화
+    Note over D: Future 완료

@@ -24,21 +24,10 @@ Flutter 3.50에서 **Pigeon Native Interop**이 Preview로 공개됐다. Dart와
 
 `MethodChannel`로 네이티브를 부르면, 함수 호출이 **메시지로 변환되어 엔진의 큐를 거친다.**
 
-```mermaid
-sequenceDiagram
-    participant D as Dart
-    participant Q as Engine message queue
-    participant N as Kotlin / Swift
-    D->>D: 1. 인자 직렬화
-    D->>Q: 2. 메시지 적재
-    Q->>N: 3. 디스패치
-    N->>N: 4. 메서드 이름 문자열로 분기
-    N->>N: 5. 핸들러 실행
-    N->>Q: 6. 결과 직렬화 후 적재
-    Q->>D: 7. 전달
-    D->>D: 8. 역직렬화
-    Note over D: Future 완료
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/01-platform-channel-dark.png">
+  <img alt="MethodChannel 호출이 엔진 큐를 왕복하는 과정" src="assets/diagrams/01-platform-channel-light.png" width="640">
+</picture>
 
 인자를 직렬화해 큐에 넣고, 네이티브가 꺼내서 **메서드 이름 문자열로 분기**해 처리한 뒤, 결과를 다시 직렬화해 돌려보낸다.
 
@@ -80,20 +69,10 @@ String getDeviceModel() {              // Future 아님
 
 ### 실행 경로
 
-```mermaid
-flowchart LR
-    subgraph mc["MethodChannel"]
-        direction LR
-        d1["Dart"] -- "encode" --> q1["engine queue"]
-        q1 -- "decode" --> n1["native handler"]
-        n1 -. "encode / decode" .-> d1
-    end
-    subgraph ni["Direct Native Interop"]
-        direction LR
-        d2["Dart"] -- "JNI / FFI call" --> n2["native implementation"]
-        n2 -. "return value" .-> d2
-    end
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/02-execution-path-dark.png">
+  <img alt="MethodChannel 과 Direct Native Interop 의 실행 경로 비교" src="assets/diagrams/02-execution-path-light.png">
+</picture>
 
 ### "새로운 방식"은 하나가 아니다
 
@@ -321,18 +300,10 @@ JNIgen은 요청한 클래스가 참조하는 타입까지 stub으로 끌고 온
 
 기능마다 **공통 인터페이스 1개 + 구현체 2개**를 두고, 비교 페이지가 둘을 같은 조건으로 실행한다.
 
-```mermaid
-flowchart TD
-    F["features/fNN_기능/"]
-    F --> I["기능.dart<br/>공통 인터페이스 + 결과 모델"]
-    F --> M["method_channel/<br/>기존 방식 구현"]
-    F --> N["native_interop/<br/>새 방식 구현"]
-    F --> P["기능_page.dart<br/>두 방식을 나란히 실행 · 측정"]
-    I -.->|구현| M
-    I -.->|구현| N
-    M --> P
-    N --> P
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/03-feature-layout-dark.png">
+  <img alt="공통 인터페이스가 두 구현체로 갈라져 비교 페이지로 모이는 구조" src="assets/diagrams/03-feature-layout-light.png" width="420">
+</picture>
 
 기능 바깥은 이렇게 나뉜다.
 
@@ -342,6 +313,7 @@ flowchart TD
 | `lib/gen/` | 생성물(`android` · `ios` · `pigeon`). 커밋하되 분석 대상에서 제외 |
 | `lib/shared/measurement.dart` | 반복 호출 + p50/p95/p99 측정 |
 | `tool/generate.sh` | 생성 순서를 고정하는 스크립트 |
+| `docs-src/diagrams/` · `tool/render_diagrams.sh` | README 다이어그램 소스(`.mmd`)와 렌더 스크립트 |
 | `tool/jnigen_android.dart` · `tool/ffigen_apple.dart` | 플랫폼당 생성기 설정 하나씩 |
 | `integration_test/` | 76개 테스트, `all_tests.dart` 가 진입점 |
 

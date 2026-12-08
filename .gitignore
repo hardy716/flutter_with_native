@@ -55,5 +55,6 @@ app.*.map.json
 # committed to version control."
 ios/Runner_objc_gen/*.o
 
-# 기능별 상세 조사 기록 — 내부 관리용, 공개 대상 아님
+# 내부 관리용 문서 — 공개 대상 아님
 docs/findings/
+docs/superpowers/

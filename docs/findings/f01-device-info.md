@@ -151,6 +151,42 @@ Flutter 의 iOS 템플릿은 아직 `PBXFileSystemSynchronizedRootGroup` 을 쓰
 JNIgen 은 Flutter 의 `jdk-dir`(`flutter config --machine`)를 쓴다. 이 환경에서는
 Android Studio 번들 JBR(javac 21.0.10)이 잡혀 있어 별도 설정이 필요 없었다.
 
+## 생성물은 SDK 버전에 묶인다
+
+Xcode 를 26.2 에서 27.2 로 올린 뒤 `tool/ffigen_apple.dart` 를 다시 돌렸더니
+`apple_bindings.dart` 가 **726줄 늘었다.** 코드를 한 줄도 바꾸지 않았는데도
+그렇다.
+
+```
+lib/gen/ios/apple_bindings.dart | 726 insertions(+), 55 deletions(-)
+```
+
+늘어난 것은 iOS 27 SDK 가 추가한 API 다.
+
+```dart
+/// Whether adjusting the signal compensation delay ... is supported
+bool get isAdjustingSignalCompensationDelayWhileRunningSupported {
+  objc.checkOsVersionInternal(
+    'AVCaptureDevice.isAdjustingSignalCompensationDelayWhileRunningSupported',
+    iOS: (false, (27, 0, 0)),
+    ...
+```
+
+FFIgen 은 설치된 SDK 헤더를 파싱하므로, **생성물이 그 머신의 Xcode 버전을
+반영한다.** JNIgen 도 마찬가지로 `compileSdkVersion` 과 Android SDK 버전에
+묶인다.
+
+실질적인 영향:
+
+- 팀원마다 Xcode 버전이 다르면 **같은 커밋에서 생성물 diff 가 난다.** 생성물을
+  커밋하는 전략(이 프로젝트의 선택)에서는 특히 눈에 띈다.
+- 생성된 바인딩은 OS 버전 가드(`checkOsVersionInternal`)를 포함하므로
+  **낮은 OS 에서 호출하면 런타임에 걸린다.** 컴파일은 통과한다.
+- 따라서 CI 나 팀 규칙으로 **생성 환경을 고정**하는 편이 낫다. 공식
+  `native_interop_guide.md` 가 툴체인 버전을 명시하라고 하는 이유이기도 하다.
+
+MethodChannel 에는 없는 문제다. 손으로 쓴 핸들러는 SDK 가 올라가도 그대로다.
+
 ## 다음 기능으로 넘길 숙제
 
 - 실기기 release 빌드에서 지연을 다시 측정한다.

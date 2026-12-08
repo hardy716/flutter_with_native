@@ -790,6 +790,22 @@ extension AVCaptureDevice$Methods on AVCaptureDevice {
     return objc.NSArray.fromPointer($ret, retain: true, release: true);
   }
 
+  /// Whether adjusting the signal compensation delay property of an external sync device is supported while the session is running.
+  ///
+  /// This property returns `true` if the ``signalCompensationDelay`` of an ``AVExternalSyncDevice`` being followed by this device's ``AVCaptureDeviceInput`` can be adjusted while the ``AVCaptureSession`` is running.
+  bool get isAdjustingSignalCompensationDelayWhileRunningSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isAdjustingSignalCompensationDelayWhileRunningSupported',
+      iOS: (false, (27, 0, 0)),
+      macOS: (false, (27, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isAdjustingSignalCompensationDelayWhileRunningSupported,
+    );
+  }
+
   /// Indicates whether the receiver should enable auto video frame rate.
   ///
   /// When you enable this property, the device automatically adjusts the active frame rate, depending on light level. Under low light conditions, it decreases the frame rate to properly expose the scene. For formats with a maximum frame rate of 30 fps, the device switches the frame rate between 30 - 24. For formats with a maximum frame rate of 60 fps, the device switches the frame rate between 60 - 30 - 24.
@@ -1706,6 +1722,122 @@ extension AVCaptureDeviceContinuityCamera on AVCaptureDevice {
   }
 }
 
+/// AVCaptureDeviceContinuousAutoFocusTracking
+extension AVCaptureDeviceContinuousAutoFocusTracking on AVCaptureDevice {
+  /// Bias applied to the lens position during continuous autofocus tracking, normalized between -1 and 1.
+  ///
+  /// While the device is actively tracking a subject to keep in focus, this property may be used to specify a bias applied to the lens position so that different portions of the subject are in focus. This property's default value is 0 which aims to keep the median of the subject's depth profile in focus. Values approaching -1 bias the lens position towards the closest portion of the depth profile while values approaching 1 bias the lens position towards the furthest portion of the profile. As the subject moves, the bias continues to apply to the subject's new depth profile.
+  ///
+  /// To apply bias updates, set the device's focus mode to ``AVCaptureFocusModeContinuousAutoFocus`` after each change. The bias value has no effect otherwise. The value will only be automatically reset to 0 if cinematic video capture is enabled.
+  ///
+  /// - Throws: `NSInvalidArgumentException` if this property is set to a value other than 0 when the device's ``continuousAutoFocusTrackingEnabled`` is `false`.
+  /// - Throws: `NSInvalidArgumentException` if this property is set to a value less than -1 or greater than 1.
+  /// - Throws: `NSInvalidArgumentException` if this property is set to a non-zero value when the device is configured for cinematic video capture.
+  /// - Throws: `NSGenericException` if the device is not locked for configuration using ``lockForConfiguration:``.
+  double get continuousAutoFocusTrackingLensPositionBias {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.continuousAutoFocusTrackingLensPositionBias',
+      iOS: (false, (27, 0, 0)),
+      macOS: (false, (27, 0, 0)),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_2cgrxlFpret(
+            _$$ref.pointer,
+            _sel_continuousAutoFocusTrackingLensPositionBias,
+          )
+        : _objc_msgSend_2cgrxl(
+            _$$ref.pointer,
+            _sel_continuousAutoFocusTrackingLensPositionBias,
+          );
+  }
+
+  /// Indicates whether the device should use continuous autofocus tracking.
+  ///
+  /// The default value for this property is `false`. On a device with an active format where ``isContinuousAutoFocusTrackingSupported`` returns `true` and ``continuousAutoFocusTrackingEnabled`` is set to `true`, continuous autofocus tracking will be engaged when the device's focus mode is set to ``AVCaptureFocusModeContinuousAutoFocus``. When engaged, the subject at the current ``focusPointOfInterest`` will be tracked as it moves within the scene and will be kept in focus automatically. The device's ``isContinuousAutoFocusTrackingSubjectAcquired`` property will return `true` while any tracked subject remains in the scene. However, the device's ``focusPointOfInterest`` and ``focusRectOfInterest`` are not updated while continuous autofocus tracking is active. Continuous autofocus tracking can be made inactive by setting ``continuousAutoFocusTrackingEnabled`` to `false` and then setting the device's focus mode to ``AVCaptureFocusModeContinuousAutoFocus`` or by setting the focus mode to a value other than ``AVCaptureFocusModeContinuousAutoFocus``. When made inactive, ``isContinuousAutoFocusTrackingSubjectAcquired`` changes to `false`, as no subject is being tracked. For virtual cameras, continuous autofocus tracking only works on the ``activePrimaryConstituentDevice``.
+  ///
+  /// To receive continuous autofocus tracking updates, it is required to connect this device to an ``AVCaptureMetadataOutput`` that is configured to deliver ``AVMetadataObjectTypeFocusTrackedObject``. If ``AVMetadataObjectTypeFocusTrackedObject`` is not subscribed, no updates will be provided for continuous autofocus tracking and the device's ``isContinuousAutoFocusTrackingSubjectAcquired`` property remains to be `false`.
+  ///
+  /// - Throws: `NSInvalidArgumentException` if this property is set to `true` when the active format's ``isContinuousAutoFocusTrackingSupported`` returns `false`.
+  /// - Throws: `NSInvalidArgumentException` if this property is set to `true` when the device is configured for cinematic video capture.
+  /// - Throws: `NSGenericException` if the device is not locked for configuration using ``lockForConfiguration:``.
+  bool get isContinuousAutoFocusTrackingEnabled {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isContinuousAutoFocusTrackingEnabled',
+      iOS: (false, (27, 0, 0)),
+      macOS: (false, (27, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isContinuousAutoFocusTrackingEnabled,
+    );
+  }
+
+  /// Indicates whether the device is actively tracking a subject in the scene to maintain focus.
+  ///
+  /// Returns `true` when the capture device is actively tracking a subject in the scene, and `false` otherwise. The subject is initially identified by ``focusPointOfInterest`` when focus mode is set to ``AVCaptureFocusModeContinuousAutoFocus`` with ``continuousAutoFocusTrackingEnabled`` set to `true`. This property is key-value observable and reflects only whether a subject is actively tracked, not which one. To identify the tracked subject, include ``AVMetadataObjectTypeFocusTrackedObject`` in the ``metadataObjectTypes`` of ``AVCaptureMetadataOutput``. The ``AVMetadataFocusTrackedObject`` delivered by the metadata output represents the subject currently tracked for continuous autofocus.
+  bool get isContinuousAutoFocusTrackingSubjectAcquired {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isContinuousAutoFocusTrackingSubjectAcquired',
+      iOS: (false, (27, 0, 0)),
+      macOS: (false, (27, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isContinuousAutoFocusTrackingSubjectAcquired,
+    );
+  }
+
+  /// Indicates whether the device should use continuous autofocus tracking.
+  ///
+  /// The default value for this property is `false`. On a device with an active format where ``isContinuousAutoFocusTrackingSupported`` returns `true` and ``continuousAutoFocusTrackingEnabled`` is set to `true`, continuous autofocus tracking will be engaged when the device's focus mode is set to ``AVCaptureFocusModeContinuousAutoFocus``. When engaged, the subject at the current ``focusPointOfInterest`` will be tracked as it moves within the scene and will be kept in focus automatically. The device's ``isContinuousAutoFocusTrackingSubjectAcquired`` property will return `true` while any tracked subject remains in the scene. However, the device's ``focusPointOfInterest`` and ``focusRectOfInterest`` are not updated while continuous autofocus tracking is active. Continuous autofocus tracking can be made inactive by setting ``continuousAutoFocusTrackingEnabled`` to `false` and then setting the device's focus mode to ``AVCaptureFocusModeContinuousAutoFocus`` or by setting the focus mode to a value other than ``AVCaptureFocusModeContinuousAutoFocus``. When made inactive, ``isContinuousAutoFocusTrackingSubjectAcquired`` changes to `false`, as no subject is being tracked. For virtual cameras, continuous autofocus tracking only works on the ``activePrimaryConstituentDevice``.
+  ///
+  /// To receive continuous autofocus tracking updates, it is required to connect this device to an ``AVCaptureMetadataOutput`` that is configured to deliver ``AVMetadataObjectTypeFocusTrackedObject``. If ``AVMetadataObjectTypeFocusTrackedObject`` is not subscribed, no updates will be provided for continuous autofocus tracking and the device's ``isContinuousAutoFocusTrackingSubjectAcquired`` property remains to be `false`.
+  ///
+  /// - Throws: `NSInvalidArgumentException` if this property is set to `true` when the active format's ``isContinuousAutoFocusTrackingSupported`` returns `false`.
+  /// - Throws: `NSInvalidArgumentException` if this property is set to `true` when the device is configured for cinematic video capture.
+  /// - Throws: `NSGenericException` if the device is not locked for configuration using ``lockForConfiguration:``.
+  set isContinuousAutoFocusTrackingEnabled(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setContinuousAutoFocusTrackingEnabled:',
+      iOS: (false, (27, 0, 0)),
+      macOS: (false, (27, 0, 0)),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setContinuousAutoFocusTrackingEnabled_,
+      value,
+    );
+  }
+
+  /// Bias applied to the lens position during continuous autofocus tracking, normalized between -1 and 1.
+  ///
+  /// While the device is actively tracking a subject to keep in focus, this property may be used to specify a bias applied to the lens position so that different portions of the subject are in focus. This property's default value is 0 which aims to keep the median of the subject's depth profile in focus. Values approaching -1 bias the lens position towards the closest portion of the depth profile while values approaching 1 bias the lens position towards the furthest portion of the profile. As the subject moves, the bias continues to apply to the subject's new depth profile.
+  ///
+  /// To apply bias updates, set the device's focus mode to ``AVCaptureFocusModeContinuousAutoFocus`` after each change. The bias value has no effect otherwise. The value will only be automatically reset to 0 if cinematic video capture is enabled.
+  ///
+  /// - Throws: `NSInvalidArgumentException` if this property is set to a value other than 0 when the device's ``continuousAutoFocusTrackingEnabled`` is `false`.
+  /// - Throws: `NSInvalidArgumentException` if this property is set to a value less than -1 or greater than 1.
+  /// - Throws: `NSInvalidArgumentException` if this property is set to a non-zero value when the device is configured for cinematic video capture.
+  /// - Throws: `NSGenericException` if the device is not locked for configuration using ``lockForConfiguration:``.
+  set continuousAutoFocusTrackingLensPositionBias(double value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setContinuousAutoFocusTrackingLensPositionBias:',
+      iOS: (false, (27, 0, 0)),
+      macOS: (false, (27, 0, 0)),
+    );
+    _objc_msgSend_v5hmet(
+      _$$ref.pointer,
+      _sel_setContinuousAutoFocusTrackingLensPositionBias_,
+      value,
+    );
+  }
+}
+
 /// AVCaptureDeviceDepthSupport
 extension AVCaptureDeviceDepthSupport on AVCaptureDevice {
   /// !
@@ -1925,7 +2057,9 @@ extension AVCaptureDeviceEdgeLight on AVCaptureDevice {
 
   /// A class property indicating whether the Edge Light feature is currently enabled in Control Center.
   ///
-  /// This readonly property changes to reflect the Edge Light state in Control Center. It is key-value observable.
+  /// This readonly property changes to reflect the Edge Light state in Control Center. It is key-value observable. On iOS, Edge Light only applies to video conferencing apps by default (apps that use "voip" as one of their UIBackgroundModes). Non video conferencing apps may opt in for Edge Light by adding the following key to their Info.plist:
+  /// <key>NSCameraEdgeLightEnabled</key>
+  /// <true/>
   static bool getIsEdgeLightEnabled() {
     objc.checkOsVersionInternal(
       'AVCaptureDevice.isEdgeLightEnabled',
@@ -1941,13 +2075,9 @@ extension AVCaptureDeviceEdgeLight on AVCaptureDevice {
 
 /// AVCaptureDeviceExposure
 extension AVCaptureDeviceExposure on AVCaptureDevice {
-  /// !
-  /// @property ISO
-  /// @abstract
   /// The current exposure ISO value.
   ///
-  /// @discussion
-  /// This property controls the sensor's sensitivity to light by means of a gain value applied to the signal. Only ISO values between activeFormat.minISO and activeFormat.maxISO are supported. Higher values will result in noisier images. This property is key-value observable. It can be read at any time, regardless of exposure mode, but can only be set via setExposureModeCustomWithDuration:ISO:completionHandler:.
+  /// This property indicates the sensor's sensitivity to light by means of a gain value applied to the signal.  Higher values correspond to brighter but noisier images. This property is key-value observable. It can be read at any time, regardless of exposure mode, but can only be set by either ``AVCaptureDevice/setExposureModeCustomWithDuration:ISO:completionHandler:`` or ``AVCaptureDevice/setExposureModeCustomWithLensAperture:duration:ISO:completionHandler:``.
   double get ISO {
     final _$$ref = object$.ref;
     objc.checkOsVersionInternal(
@@ -1960,15 +2090,34 @@ extension AVCaptureDeviceExposure on AVCaptureDevice {
         : _objc_msgSend_2cgrxl(_$$ref.pointer, _sel_ISO);
   }
 
-  /// !
-  /// @constant activeMaxExposureDuration
-  /// @abstract
+  /// Reports which characteristics the auto exposure system associates with the current scene. Auto exposure may adjust properties such as lens aperture size based on these factors. This property is key-value observable.
+  objc.NSSet get activeExposureSignals {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.activeExposureSignals',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_activeExposureSignals,
+    );
+    return objc.NSSet.fromPointer($ret, retain: true, release: true);
+  }
+
   /// The maximum exposure (integration) time that may be used by the auto exposure algorithm.
   ///
-  /// @discussion
-  /// When an AVCaptureDevice's exposureMode is set to AVCaptureExposureModeAutoExpose or AVCaptureExposureModeContinuousAutoExposure, the auto exposure algorithm picks a default max exposure duration that is tuned for the current configuration, balancing low light image quality with motion preservation. By querying or key-value observing this property, you may find out the current max exposure duration in use. You may also override the default value by setting this property to a value between activeFormat.maxExposureDuration and activeFormat.minExposureDuration. An NSRangeException is thrown if you pass an out-of-bounds exposure duration. Setting the property to the special value of kCMTimeInvalid resets the auto exposure max duration to the device's default for your current configuration. When the device's activeFormat or the AVCaptureSession's sessionPreset changes, this property resets to the default max exposure duration for the new format or session preset.
+  /// When ``automaticallyAdjustsExposureDuration`` is true, the auto exposure algorithm picks an exposure duration that is tuned for the current scene, balancing low light image quality with motion preservation, up to the maximum specified by this property.
+  /// When custom exposure durations are specified via ``setExposureModeCustomWithLensAperture:duration:ISO:completionHandler:``, if the duration exceeds `activeMaxExposureDuration`, the behavior depends on whether any of the other custom parameters are set to Auto:
+  /// - If either aperture or ISO are set to Auto, then the applied exposure duration will be capped to `activeMaxExposureDuration` for streaming frames, but the full exposure duration may be applied during still capture.
+  /// - If no parameters are set to Auto, then activeMaxExposureDuration is ignored, the custom exposure duration is applied as specified.
   ///
-  /// On some devices, the auto exposure algorithm picks a different max exposure duration for a given format depending whether you used the -[AVCaptureSession setSessionPreset:] API or the -[AVCaptureDevice setActiveFormat:] API to set the format. To ensure uniform default handling of max exposure duration, you can set your AVCaptureDeviceInput's unifiedAutoExposureDefaultsEnabled property to YES.
+  /// By querying or key-value observing this property, you may find out the current max exposure duration. You may also override the default value by setting this property. Setting the property to the special value of kCMTimeInvalid resets the auto exposure max duration to the device's default for your current configuration. When the device's activeFormat or the AVCaptureSession's sessionPreset changes, this property resets to the default max exposure duration for the new format or session preset.
+  ///
+  /// On some devices, the auto exposure algorithm picks a different max exposure duration for a given format depending whether you set the ``AVCaptureSession/sessionPreset`` property or the ``AVCaptureDevice/activeFormat`` property to set the format. To ensure ``activeMaxExposureDuration`` stays consistent between preset or format changes, you can set your AVCaptureDeviceInput's ``AVCaptureDeviceInput/unifiedAutoExposureDefaultsEnabled`` property to true.
+  ///
+  /// - Throws: `NSRangeException` if the assigned value is not between activeFormat's ``AVCaptureDeviceFormat/minExposureDuration`` and ``AVCaptureDeviceFormat/maxExposureDuration``
+  /// - Throws: `NSGenericException` if called without first obtaining exclusive access to the receiver using ``lockForConfiguration:``.
   CMTime get activeMaxExposureDuration {
     final _$$ref = object$.ref;
     objc.checkOsVersionInternal(
@@ -1994,6 +2143,49 @@ extension AVCaptureDeviceExposure on AVCaptureDevice {
     return ffi.Struct.create<CMTime>($finalizable);
   }
 
+  /// Specifies a rate limit for aperture motion, whenever auto-exposure is active.
+  ///
+  /// This rate limit is enforced whenever the auto-exposure system has control of one or more exposure parameters, to ensure smooth transitions between target values with coordinated management of the automatically adjusted parameters to maintain image brightness.
+  /// However, if a full set of explicit (not "auto") positions are passed to `setExposureModeCustomWithLensAperture:duration:ISO:completionHandler:`, any change to aperture is immediately applied without rate limit.
+  /// In this case, the client has full control of the exposure parameters, and can implement arbitrary exposure transitions by repeated calls to the setter.
+  ///
+  /// This value limits the maximum frame-to-frame change of aperture size, as the ratio of aperture area between consecutive frames.
+  /// For example, a value of 1.1 limits the aperture to accepting 10% additional light on each consecutive frame (or reducing by 10% when closing). A value of 1.0 does not allow any aperture motion.
+  /// A special value of 0 (the default) allows the system to adjust the aperture speed automatically, such as faster motion in preview and slower when recording. When assigned to a value other than 0, the value must be greater than or equal to 1.0.
+  ///
+  /// - Throws: `NSGenericException` if assigned without first obtaining exclusive access to the receiver using ``lockForConfiguration:``.
+  double get autoExposureLensApertureRateLimit {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.autoExposureLensApertureRateLimit',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    return objc.useMsgSendVariants
+        ? _objc_msgSend_2cgrxlFpret(
+            _$$ref.pointer,
+            _sel_autoExposureLensApertureRateLimit,
+          )
+        : _objc_msgSend_2cgrxl(
+            _$$ref.pointer,
+            _sel_autoExposureLensApertureRateLimit,
+          );
+  }
+
+  /// This property reports true whenever exposureDuration is unlocked, either by setting exposureMode to one of the automatic modes, or by passing `AVCaptureExposureDurationAuto` to the duration parameter of ``AVCaptureDevice/setExposureModeCustomWithDuration:ISO:completionHandler:`` or ``AVCaptureDevice/setExposureModeCustomWithLensAperture:duration:ISO:completionHandler:``.
+  bool get automaticallyAdjustsExposureDuration {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.automaticallyAdjustsExposureDuration',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_automaticallyAdjustsExposureDuration,
+    );
+  }
+
   /// !
   /// @property automaticallyAdjustsFaceDrivenAutoExposureEnabled
   /// @abstract
@@ -2011,6 +2203,49 @@ extension AVCaptureDeviceExposure on AVCaptureDevice {
     return _objc_msgSend_91o635(
       _$$ref.pointer,
       _sel_automaticallyAdjustsFaceDrivenAutoExposureEnabled,
+    );
+  }
+
+  /// This property reports true whenever ISO is unlocked, either by setting exposureMode to one of the automatic modes, or by passing `AVCaptureISOAuto` to the ISO parameter of ``AVCaptureDevice/setExposureModeCustomWithDuration:ISO:completionHandler:`` or ``AVCaptureDevice/setExposureModeCustomWithLensAperture:duration:ISO:completionHandler:``.
+  bool get automaticallyAdjustsISO {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.automaticallyAdjustsISO',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(_$$ref.pointer, _sel_automaticallyAdjustsISO);
+  }
+
+  /// This property reports true whenever lensAperture is unlocked, either by setting exposureMode to one of the automatic modes, or by passing `AVCaptureLensApertureAuto` to the aperture parameter of ``AVCaptureDevice/setExposureModeCustomWithLensAperture:duration:ISO:completionHandler:``.
+  bool get automaticallyAdjustsLensAperture {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.automaticallyAdjustsLensAperture',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_automaticallyAdjustsLensAperture,
+    );
+  }
+
+  /// When true (the default), capture sessions may automatically modify `enabledExposureSignals` based on changes to other device or session properties.
+  ///
+  /// The `enabledExposureSignals` property can only be assigned when `automaticallyEnablesExposureSignals` is false, otherwise assignments to `enabledExposureSignals` will throw an exception.
+  ///
+  /// - Throws: `NSGenericException` if assigned without first obtaining exclusive access to the receiver using ``lockForConfiguration:``.
+  bool get automaticallyEnablesExposureSignals {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.automaticallyEnablesExposureSignals',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_automaticallyEnablesExposureSignals,
     );
   }
 
@@ -2050,13 +2285,29 @@ extension AVCaptureDeviceExposure on AVCaptureDevice {
     return ffi.Struct.create<objc.CGRect>($finalizable);
   }
 
-  /// !
-  /// @property exposureDuration
-  /// @abstract
+  /// Can be assigned to control which characteristics AE should use in its decision making, must be a subset of supportedExposureSignals.
+  ///
+  /// When `automaticallyEnablesExposureSignals` is true, the system may automatically change the enabled signals based on other enabled device properties. When `automaticallyEnablesExposureSignals` is false, you may assign a custom set of exposure signals to this property. This property is key-value observable.
+  ///
+  /// - Throws: `NSInvalidArgumentException` if assigned while `automaticallyEnablesExposureSignals` is true
+  /// - Throws: `NSGenericException` if assigned without first obtaining exclusive access to the receiver using ``lockForConfiguration:``.
+  objc.NSSet get enabledExposureSignals {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.enabledExposureSignals',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_enabledExposureSignals,
+    );
+    return objc.NSSet.fromPointer($ret, retain: true, release: true);
+  }
+
   /// The length of time over which exposure takes place.
   ///
-  /// @discussion
-  /// Only exposure duration values between activeFormat.minExposureDuration and activeFormat.maxExposureDuration are supported. This property is key-value observable. It can be read at any time, regardless of exposure mode, but can only be set via setExposureModeCustomWithDuration:ISO:completionHandler:.
+  /// Lower values increases the sharpness of objects in motion, but darkens the image unless the aperture is opened or ISO is increased. Exposure duration may be less than the frame duration, providing an anagolue to the shutter angle of film video cameras. This property is key-value observable. It can be read at any time, regardless of exposure mode, but can only be set by either ``AVCaptureDevice/setExposureModeCustomWithDuration:ISO:completionHandler:`` or ``AVCaptureDevice/setExposureModeCustomWithLensAperture:duration:ISO:completionHandler:``.
   CMTime get exposureDuration {
     final _$$ref = object$.ref;
     objc.checkOsVersionInternal(
@@ -2147,13 +2398,11 @@ extension AVCaptureDeviceExposure on AVCaptureDevice {
     return ffi.Struct.create<objc.CGRect>($finalizable);
   }
 
-  /// !
-  /// @property exposureTargetBias
-  /// @abstract
   /// Bias applied to the target exposure value, in EV units.
   ///
-  /// @discussion
-  /// When exposureMode is AVCaptureExposureModeContinuousAutoExposure or AVCaptureExposureModeLocked, the bias will affect both metering (exposureTargetOffset), and the actual exposure level (exposureDuration and ISO). When the exposure mode is AVCaptureExposureModeCustom, it will only affect metering. This property is key-value observable. It can be read at any time, but can only be set via setExposureTargetBias:completionHandler:.
+  /// When exposureMode is AVCaptureExposureModeContinuousAutoExposure or AVCaptureExposureModeLocked, the bias will affect both metering (`exposureTargetOffset`), and the actual exposure level (`lensAperture`, `exposureDuration` and `ISO`).
+  /// When the exposure mode is AVCaptureExposureModeCustom and none of the custom parameters are "Auto", bias is disabled and will only affect metering.  In custom modes with "Auto" parameters, those parameters will be adjusted to apply the requested bias.
+  /// This property is key-value observable. It can be read at any time, but can only be set via setExposureTargetBias:completionHandler:.
   double get exposureTargetBias {
     final _$$ref = object$.ref;
     objc.checkOsVersionInternal(
@@ -2284,13 +2533,9 @@ extension AVCaptureDeviceExposure on AVCaptureDevice {
     );
   }
 
-  /// !
-  /// @property lensAperture
-  /// @abstract
-  /// The size of the lens diaphragm.
+  /// The current 𝑓 number (𝑓-stop) of the lens diaphragm.
   ///
-  /// @discussion
-  /// The value of this property is a float indicating the size (f number) of the lens diaphragm. This property does not change.
+  /// The aperture's 𝑓 number is the ratio of the focal length to the diameter of the aperture opening. Higher values correspond to closing the aperture, which increases depth of field, but darkens the image unless exposure duration or ISO are increased as well. This property is key-value observable. It can be read at any time, regardless of exposure mode, but can only be set by ``setExposureModeCustomWithLensAperture:duration:ISO:completionHandler:``. This value reports the physical aperture position and may not exactly match the target value passed to the setter.
   double get lensAperture {
     final _$$ref = object$.ref;
     objc.checkOsVersionInternal(
@@ -2357,15 +2602,19 @@ extension AVCaptureDeviceExposure on AVCaptureDevice {
         : _objc_msgSend_2cgrxl(_$$ref.pointer, _sel_minExposureTargetBias);
   }
 
-  /// !
-  /// @constant activeMaxExposureDuration
-  /// @abstract
   /// The maximum exposure (integration) time that may be used by the auto exposure algorithm.
   ///
-  /// @discussion
-  /// When an AVCaptureDevice's exposureMode is set to AVCaptureExposureModeAutoExpose or AVCaptureExposureModeContinuousAutoExposure, the auto exposure algorithm picks a default max exposure duration that is tuned for the current configuration, balancing low light image quality with motion preservation. By querying or key-value observing this property, you may find out the current max exposure duration in use. You may also override the default value by setting this property to a value between activeFormat.maxExposureDuration and activeFormat.minExposureDuration. An NSRangeException is thrown if you pass an out-of-bounds exposure duration. Setting the property to the special value of kCMTimeInvalid resets the auto exposure max duration to the device's default for your current configuration. When the device's activeFormat or the AVCaptureSession's sessionPreset changes, this property resets to the default max exposure duration for the new format or session preset.
+  /// When ``automaticallyAdjustsExposureDuration`` is true, the auto exposure algorithm picks an exposure duration that is tuned for the current scene, balancing low light image quality with motion preservation, up to the maximum specified by this property.
+  /// When custom exposure durations are specified via ``setExposureModeCustomWithLensAperture:duration:ISO:completionHandler:``, if the duration exceeds `activeMaxExposureDuration`, the behavior depends on whether any of the other custom parameters are set to Auto:
+  /// - If either aperture or ISO are set to Auto, then the applied exposure duration will be capped to `activeMaxExposureDuration` for streaming frames, but the full exposure duration may be applied during still capture.
+  /// - If no parameters are set to Auto, then activeMaxExposureDuration is ignored, the custom exposure duration is applied as specified.
   ///
-  /// On some devices, the auto exposure algorithm picks a different max exposure duration for a given format depending whether you used the -[AVCaptureSession setSessionPreset:] API or the -[AVCaptureDevice setActiveFormat:] API to set the format. To ensure uniform default handling of max exposure duration, you can set your AVCaptureDeviceInput's unifiedAutoExposureDefaultsEnabled property to YES.
+  /// By querying or key-value observing this property, you may find out the current max exposure duration. You may also override the default value by setting this property. Setting the property to the special value of kCMTimeInvalid resets the auto exposure max duration to the device's default for your current configuration. When the device's activeFormat or the AVCaptureSession's sessionPreset changes, this property resets to the default max exposure duration for the new format or session preset.
+  ///
+  /// On some devices, the auto exposure algorithm picks a different max exposure duration for a given format depending whether you set the ``AVCaptureSession/sessionPreset`` property or the ``AVCaptureDevice/activeFormat`` property to set the format. To ensure ``activeMaxExposureDuration`` stays consistent between preset or format changes, you can set your AVCaptureDeviceInput's ``AVCaptureDeviceInput/unifiedAutoExposureDefaultsEnabled`` property to true.
+  ///
+  /// - Throws: `NSRangeException` if the assigned value is not between activeFormat's ``AVCaptureDeviceFormat/minExposureDuration`` and ``AVCaptureDeviceFormat/maxExposureDuration``
+  /// - Throws: `NSGenericException` if called without first obtaining exclusive access to the receiver using ``lockForConfiguration:``.
   set activeMaxExposureDuration(CMTime value) {
     final _$$ref = object$.ref;
     objc.checkOsVersionInternal(
@@ -2376,6 +2625,31 @@ extension AVCaptureDeviceExposure on AVCaptureDevice {
     _objc_msgSend_1hznzoi(
       _$$ref.pointer,
       _sel_setActiveMaxExposureDuration_,
+      value,
+    );
+  }
+
+  /// Specifies a rate limit for aperture motion, whenever auto-exposure is active.
+  ///
+  /// This rate limit is enforced whenever the auto-exposure system has control of one or more exposure parameters, to ensure smooth transitions between target values with coordinated management of the automatically adjusted parameters to maintain image brightness.
+  /// However, if a full set of explicit (not "auto") positions are passed to `setExposureModeCustomWithLensAperture:duration:ISO:completionHandler:`, any change to aperture is immediately applied without rate limit.
+  /// In this case, the client has full control of the exposure parameters, and can implement arbitrary exposure transitions by repeated calls to the setter.
+  ///
+  /// This value limits the maximum frame-to-frame change of aperture size, as the ratio of aperture area between consecutive frames.
+  /// For example, a value of 1.1 limits the aperture to accepting 10% additional light on each consecutive frame (or reducing by 10% when closing). A value of 1.0 does not allow any aperture motion.
+  /// A special value of 0 (the default) allows the system to adjust the aperture speed automatically, such as faster motion in preview and slower when recording. When assigned to a value other than 0, the value must be greater than or equal to 1.0.
+  ///
+  /// - Throws: `NSGenericException` if assigned without first obtaining exclusive access to the receiver using ``lockForConfiguration:``.
+  set autoExposureLensApertureRateLimit(double value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setAutoExposureLensApertureRateLimit:',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_v5hmet(
+      _$$ref.pointer,
+      _sel_setAutoExposureLensApertureRateLimit_,
       value,
     );
   }
@@ -2401,6 +2675,46 @@ extension AVCaptureDeviceExposure on AVCaptureDevice {
     );
   }
 
+  /// When true (the default), capture sessions may automatically modify `enabledExposureSignals` based on changes to other device or session properties.
+  ///
+  /// The `enabledExposureSignals` property can only be assigned when `automaticallyEnablesExposureSignals` is false, otherwise assignments to `enabledExposureSignals` will throw an exception.
+  ///
+  /// - Throws: `NSGenericException` if assigned without first obtaining exclusive access to the receiver using ``lockForConfiguration:``.
+  set automaticallyEnablesExposureSignals(bool value) {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setAutomaticallyEnablesExposureSignals:',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_1s56lr9(
+      _$$ref.pointer,
+      _sel_setAutomaticallyEnablesExposureSignals_,
+      value,
+    );
+  }
+
+  /// Can be assigned to control which characteristics AE should use in its decision making, must be a subset of supportedExposureSignals.
+  ///
+  /// When `automaticallyEnablesExposureSignals` is true, the system may automatically change the enabled signals based on other enabled device properties. When `automaticallyEnablesExposureSignals` is false, you may assign a custom set of exposure signals to this property. This property is key-value observable.
+  ///
+  /// - Throws: `NSInvalidArgumentException` if assigned while `automaticallyEnablesExposureSignals` is true
+  /// - Throws: `NSGenericException` if assigned without first obtaining exclusive access to the receiver using ``lockForConfiguration:``.
+  set enabledExposureSignals(objc.NSSet value) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = value.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setEnabledExposureSignals:',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setEnabledExposureSignals_,
+      _$$ref$1.pointer,
+    );
+  }
+
   /// !
   /// @property exposureMode
   /// @abstract
@@ -2418,20 +2732,35 @@ extension AVCaptureDeviceExposure on AVCaptureDevice {
     _objc_msgSend_2i1opo(_$$ref.pointer, _sel_setExposureMode_, value.value);
   }
 
-  /// !
-  /// @method setExposureModeCustomWithDuration:ISO:completionHandler:
-  /// @abstract
-  /// Sets exposureMode to AVCaptureExposureModeCustom and locks exposureDuration and ISO at explicit values.
+  /// Sets a custom exposure mode with the specified lens exposure duration and ISO values.
   ///
-  /// @param duration
-  /// The exposure duration, as described in the documentation for the exposureDuration property. A value of AVCaptureExposureDurationCurrent can be used to indicate that the caller does not wish to specify a value for exposureDuration. Note that changes to this property may result in changes to activeVideoMinFrameDuration and/or activeVideoMaxFrameDuration.
-  /// @param ISO
-  /// The exposure ISO value, as described in the documentation for the ISO property. A value of AVCaptureISOCurrent can be used to indicate that the caller does not wish to specify a value for ISO.
-  /// @param handler
-  /// A block to be called when both exposureDuration and ISO have been set to the values specified and exposureMode is set to AVCaptureExposureModeCustom. If setExposureModeCustomWithDuration:ISO:completionHandler: is called multiple times, the completion handlers will be called in FIFO order. The block receives a timestamp which matches that of the first buffer to which all settings have been applied. Note that the timestamp is synchronized to the device clock, and thus must be converted to the `AVCaptureSession/synchronizationClock` prior to comparison with the timestamps of buffers delivered via an AVCaptureVideoDataOutput. The client may pass nil for the handler parameter if knowledge of the operation's completion is not required.
+  /// - Parameter duration: The exposure duration, as described in the documentation for the ``exposureDuration`` property. You may specify one of the special Current or Auto constants listed in the discussion section below, or values between the ``AVCaptureDeviceFormat/minExposureDuration`` and ``AVCaptureDeviceFormat/maxExposureDuration`` of the ``activeFormat``.
   ///
-  /// @discussion
-  /// This is the only way of setting exposureDuration and ISO. This method throws an NSRangeException if either exposureDuration or ISO is set to an unsupported level. This method throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:. When using AVCapturePhotoOutput to capture photos, note that the photoQualityPrioritization property of AVCapturePhotoSettings defaults to AVCapturePhotoQualityPrioritizationBalanced, which allows photo capture to temporarily override the capture device's ISO and exposureDuration values if the scene is dark enough to warrant some form of multi-image fusion to improve quality. To ensure that the receiver's ISO and exposureDuration values are honored while in AVCaptureExposureModeCustom or AVCaptureExposureModeLocked, you must set your AVCapturePhotoSettings.photoQualityPrioritization property to AVCapturePhotoQualityPrioritizationSpeed. The same rule applies if you use the deprecated AVCapturePhotoSettings.autoStillImageStabilizationEnabled property or AVCaptureStillImageOutput.automaticallyEnablesStillImageStabilizationWhenAvailable property. You must set them to NO to preserve your custom or locked exposure settings.
+  /// - Parameter ISO: The exposure ISO value, as described in the documentation for the ``ISO`` property. You may specify one of the special Current or Auto constants listed in the discussion section below, or values between the ``AVCaptureDeviceFormat/minISO`` and ``AVCaptureDeviceFormat/maxISO`` of the ``activeFormat``.
+  ///
+  /// - Parameter handler: A block to be called when all parameters have been set to the values specified and ``exposureMode`` is set to ``AVCaptureExposureMode/AVCaptureExposureModeCustom``. If the `setExposureModeCustom...` methods are called multiple times, their completion handlers are always called in FIFO order. The block receives a timestamp which matches that of the first buffer to which all settings have been applied. Note that the timestamp is synchronized to the device clock, and thus must be converted to the ``AVCaptureSession/synchronizationClock`` prior to comparison with the timestamps of buffers delivered via an ``AVCaptureVideoDataOutput``. The client may pass nil for the handler parameter if knowledge of the operation's completion is not required.
+  ///
+  /// Besides a numeric value, each of the exposure parameters can be set to either of these special constants:
+  ///
+  /// > Lock To Current Value:
+  /// > A value of ``AVFCapture/AVCaptureExposureDurationCurrent`` can be passed for `duration`, or ``AVFCapture/AVCaptureISOCurrent`` for `ISO`, to indicate the caller does not wish to modify the current value. When auto-exposure is active, it is preferable to use these constants rather than querying the property getter, as auto-exposure system may be asynchronously changing the value as the command is processed.
+  ///
+  /// > Priority Modes:
+  /// > A value of ``AVFCapture/AVCaptureExposureDurationAuto`` can be passed for `duration`, or ``AVFCapture/AVCaptureISOAuto`` for `ISO`, to indicate the auto-exposure system should continue to manage that parameter to produce balanced image brightness. This allows you to lock one of the exposure parameters (the "priority") while the system will automatically adjust the other.
+  /// >
+  /// > Not all priority mode combinations may be supported. Use ``AVCaptureDeviceFormat/supportsExposureModeCustomWithLensAperture:duration:ISO:`` to validate whether a given configuration will be accepted.
+  ///
+  /// The applied exposure duration of streaming frames are limited to ``activeMaxExposureDuration`` when ISO is set to "Auto", but the full exposure duration may be applied during still capture.  Auto parameter(s) will attempt to simulate how a still capture will appear, while maintaining the current frame rate for responsive preview.  If none of the parameters are "Auto", changes to the exposure duration may result in changes to ``activeVideoMaxFrameDuration``.
+  ///
+  /// If you wish to use the custom locked values for ``AVCapturePhotoOutput`` captures, you must set the ``AVCapturePhotoSettings/photoQualityPrioritization`` property to ``AVCapturePhotoQualityPrioritization/AVCapturePhotoQualityPrioritizationSpeed``. The default value of ``AVCapturePhotoQualityPrioritization/AVCapturePhotoQualityPrioritizationBalanced`` allows photo capture to temporarily override the capture device's ISO and exposureDuration values if the scene is dark enough to warrant some form of multi-image fusion to improve quality.
+  ///
+  /// Note selecting speed prioritization disables image stabilization. If you then re-enable image stabilization via the deprecated ``AVCapturePhotoSettings/autoStillImageStabilizationEnabled`` property or ``AVCaptureStillImageOutput/automaticallyEnablesStillImageStabilizationWhenAvailable`` property, this counteracts speed prioritization and can result in image capture adopting different exposure settings.
+  ///
+  /// Calling this method equivalent to passing ``AVFCapture/AVCaptureLensApertureCurrent`` to ``setExposureModeCustomWithLensAperture:duration:ISO:completionHandler:``.
+  ///
+  /// - Throws: `NSRangeException` if any parameter is set to an unsupported level.
+  /// - Throws: `NSInvalidArgumentException` if the custom mode is not supported.  (See ``AVCaptureDeviceFormat/supportsExposureModeCustomWithLensAperture:duration:ISO:``)
+  /// - Throws: `NSGenericException` if called without first obtaining exclusive access to the receiver using ``lockForConfiguration:``.
   void setExposureModeCustomWithDuration(
     CMTime duration, {
     required double ISO,
@@ -2447,6 +2776,60 @@ extension AVCaptureDeviceExposure on AVCaptureDevice {
     _objc_msgSend_1bdgr(
       _$$ref.pointer,
       _sel_setExposureModeCustomWithDuration_ISO_completionHandler_,
+      duration,
+      ISO,
+      _$$ref$1?.pointer ?? ffi.nullptr,
+    );
+  }
+
+  /// Sets a custom exposure mode with the specified lens aperture, exposure duration, and ISO values.
+  ///
+  /// - Parameter lensAperture: The lens aperture, as described in the documentation for the ``lensAperture`` property. You may specify one of the special ``AVFCapture/AVCaptureLensApertureCurrent`` or ``AVFCapture/AVCaptureLensApertureAuto`` constants listed in the discussion section below, or values between the ``AVCaptureDeviceFormat/minLensAperture`` and ``AVCaptureDeviceFormat/maxLensAperture`` of the ``activeFormat``.
+  ///
+  /// - Parameter duration: The exposure duration, as described in the documentation for the ``exposureDuration`` property. You may specify one of the special ``AVFCapture/AVCaptureExposureDurationCurrent`` or ``AVFCapture/AVCaptureExposureDurationAuto`` constants listed in the discussion section below, or values between the ``AVCaptureDeviceFormat/minExposureDuration`` and ``AVCaptureDeviceFormat/maxExposureDuration`` of the ``activeFormat``.
+  ///
+  /// - Parameter ISO: The exposure ISO value, as described in the documentation for the ``ISO`` property. You may specify one of the special ``AVFCapture/AVCaptureISOCurrent`` or ``AVFCapture/AVCaptureISOAuto`` constants listed in the discussion section below, or values between the ``AVCaptureDeviceFormat/minISO`` and ``AVCaptureDeviceFormat/maxISO`` of the ``activeFormat``.
+  ///
+  /// - Parameter handler: A block to be called when all parameters have been set to the values specified and ``exposureMode`` is set to ``AVCaptureExposureMode/AVCaptureExposureModeCustom``. If the `setExposureModeCustom...` methods are called multiple times, their completion handlers are always called in FIFO order. The block receives a timestamp which matches that of the first buffer to which all settings have been applied. Note that the timestamp is synchronized to the device clock, and thus must be converted to the ``AVCaptureSession/synchronizationClock`` prior to comparison with the timestamps of buffers delivered via an ``AVCaptureVideoDataOutput``. The client may pass nil for the handler parameter if knowledge of the operation's completion is not required.
+  ///
+  /// Besides a numeric value, each of the exposure parameters can be set to either of these special constants:
+  ///
+  /// > Lock To Current Value:
+  /// > A value of ``AVFCapture/AVCaptureLensApertureCurrent`` can be passed for `lensAperture`, or ``AVFCapture/AVCaptureExposureDurationCurrent`` for `duration`, or ``AVFCapture/AVCaptureISOCurrent`` for `ISO`, to indicate you wish to lock that parameter at the current value.  When auto-exposure is active, it is preferable to use these constants rather than querying the property getter, as auto-exposure system may be asynchronously changing the value as the command is processed.
+  /// >
+  /// > Passing ``AVFCapture/AVCaptureLensApertureCurrent`` is equivalent to calling ``setExposureModeCustomWithDuration:ISO:completionHandler:``.
+  ///
+  /// > Priority Modes:
+  /// > A value of ``AVFCapture/AVCaptureLensApertureAuto`` can be passed for `lensAperture`, or ``AVFCapture/AVCaptureExposureDurationAuto``  for `duration`, or ``AVFCapture/AVCaptureISOAuto`` for `ISO`, to indicate the auto-exposure system should continue to manage that parameter to produce balanced image brightness.  This allows you to lock one of the exposure parameters (the "priority") while the system will automatically adjust the other.
+  /// >
+  /// > Not all priority mode combinations may be supported. Use ``AVCaptureDeviceFormat/supportsExposureModeCustomWithLensAperture:duration:ISO:`` to validate whether a given configuration will be accepted.
+  ///
+  /// The applied exposure duration of streaming frames are limited to ``activeMaxExposureDuration`` when either lensAperture or ISO is set to "Auto", but the full exposure duration may be applied during still capture.  Auto parameter(s) will attempt to simulate how a still capture will appear, while maintaining the current frame rate for responsive preview.  If none of the parameters are "Auto", changes to the exposure duration may result in changes to ``activeVideoMaxFrameDuration``.
+  ///
+  /// If you wish to use the custom locked values for ``AVCapturePhotoOutput`` captures, you must set the ``AVCapturePhotoSettings/photoQualityPrioritization`` property to ``AVCapturePhotoQualityPrioritization/AVCapturePhotoQualityPrioritizationSpeed``. The default value of ``AVCapturePhotoQualityPrioritization/AVCapturePhotoQualityPrioritizationBalanced`` allows photo capture to temporarily override the capture device's ISO and exposureDuration values if the scene is dark enough to warrant some form of multi-image fusion to improve quality.
+  ///
+  /// Note selecting speed prioritization disables image stabilization. If you then re-enable image stabilization via the deprecated ``AVCapturePhotoSettings/autoStillImageStabilizationEnabled`` property or ``AVCaptureStillImageOutput/automaticallyEnablesStillImageStabilizationWhenAvailable`` property, this counteracts speed prioritization and can result in image capture adopting different exposure settings.
+  ///
+  /// - Throws: `NSRangeException` if any parameter is set to an unsupported level.
+  /// - Throws: `NSInvalidArgumentException` if the custom mode is not supported.  (See ``AVCaptureDeviceFormat/supportsExposureModeCustomWithLensAperture:duration:ISO:``)
+  /// - Throws: `NSGenericException` if called without first obtaining exclusive access to the receiver using ``lockForConfiguration:``.
+  void setExposureModeCustomWithLensAperture(
+    double lensAperture, {
+    required CMTime duration,
+    required double ISO,
+    objc.ObjCBlock<ffi.Void Function(CMTime)>? completionHandler,
+  }) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = completionHandler?.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setExposureModeCustomWithLensAperture:duration:ISO:completionHandler:',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_12peqkz(
+      _$$ref.pointer,
+      _sel_setExposureModeCustomWithLensAperture_duration_ISO_completionHandler_,
+      lensAperture,
       duration,
       ISO,
       _$$ref$1?.pointer ?? ffi.nullptr,
@@ -2543,6 +2926,21 @@ extension AVCaptureDeviceExposure on AVCaptureDevice {
       _sel_setFaceDrivenAutoExposureEnabled_,
       value,
     );
+  }
+
+  /// Indicates what values can be included in `enabledExposureSignals`. This property is key-value observable.
+  objc.NSSet get supportedExposureSignals {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.supportedExposureSignals',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(
+      _$$ref.pointer,
+      _sel_supportedExposureSignals,
+    );
+    return objc.NSSet.fromPointer($ret, retain: true, release: true);
   }
 }
 
@@ -3188,18 +3586,13 @@ extension AVCaptureDeviceFocus on AVCaptureDevice {
     _objc_msgSend_11mrr1j(_$$ref.pointer, _sel_setFocusMode_, value.value);
   }
 
-  /// !
-  /// @method setFocusModeLockedWithLensPosition:completionHandler:
-  /// @abstract
   /// Sets focusMode to AVCaptureFocusModeLocked and locks lensPosition at an explicit value.
   ///
-  /// @param lensPosition
-  /// The lens position, as described in the documentation for the lensPosition property. A value of AVCaptureLensPositionCurrent can be used to indicate that the caller does not wish to specify a value for lensPosition.
-  /// @param handler
-  /// A block to be called when lensPosition has been set to the value specified and focusMode is set to AVCaptureFocusModeLocked. If setFocusModeLockedWithLensPosition:completionHandler: is called multiple times, the completion handlers will be called in FIFO order. The block receives a timestamp which matches that of the first buffer to which all settings have been applied. Note that the timestamp is synchronized to the device clock, and thus must be converted to the `AVCaptureSession/synchronizationClock` prior to comparison with the timestamps of buffers delivered via an AVCaptureVideoDataOutput. The client may pass nil for the handler parameter if knowledge of the operation's completion is not required.
+  /// - Parameter lensPosition: The lens position, as described in the documentation for the ``lensPosition`` property. A value of ``AVCaptureLensPositionCurrent`` can be used to indicate that the caller does not wish to specify a value for ``lensPosition``.
+  /// - Parameter handler: A block to be called when ``lensPosition`` has been set to the value specified and ``focusMode`` is set to ``AVCaptureFocusModeLocked``. If ``setFocusModeLockedWithLensPosition:completionHandler:`` is called multiple times, the completion handlers will be called in FIFO order. The block receives a timestamp which matches that of the first buffer to which all settings have been applied. Note that the timestamp is synchronized to the device clock, and thus must be converted to the ``AVCaptureSession/synchronizationClock`` prior to comparison with the timestamps of buffers delivered via an ``AVCaptureVideoDataOutput``. The client may pass nil for the handler parameter if knowledge of the operation's completion is not required.
   ///
-  /// @discussion
-  /// This is the only way of setting lensPosition. This method throws an NSRangeException if lensPosition is set to an unsupported level. This method throws an NSGenericException if called without first obtaining exclusive access to the receiver using lockForConfiguration:.
+  /// This is the only way of setting ``lensPosition``. This method throws an NSRangeException if ``lensPosition`` is set to an unsupported level. This method throws an NSGenericException if called without first obtaining exclusive access to the receiver using ``lockForConfiguration:``. Before setting custom lens position value, check ``lockingFocusWithCustomLensPositionSupported`` first.
+  /// For a virtual camera, locking to a custom lens position value is not supported if spatial video capture is enabled. When switching a virtual camera's ``activePrimaryConstituentDevice`` using ``setPrimaryConstituentDeviceSwitchingBehaviorLockedWithDevice:`` while focus mode is locked, the custom lens position is preserved across the constituent devices. However, the same lens position does not correspond to the same focus distance. If consistent focus behavior is required on a virtual camera (e.g. stereo depth data delivery is enabled), do not lock to a custom lens position.
   void setFocusModeLockedWithLensPosition(
     double lensPosition, {
     objc.ObjCBlock<ffi.Void Function(CMTime)>? completionHandler,
@@ -4714,6 +5107,23 @@ extension AVCaptureDeviceVirtual on AVCaptureDevice {
     return objc.NSArray.fromPointer($ret, retain: true, release: true);
   }
 
+  /// Whether locking to a particular primary constituent device is supported.
+  ///
+  /// This property returns `true` if ``setPrimaryConstituentDeviceSwitchingBehaviorLockedWithDevice:`` is supported.
+  bool
+  get isPrimaryConstituentDeviceSwitchingBehaviorLockedWithDeviceSupported {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.isPrimaryConstituentDeviceSwitchingBehaviorLockedWithDeviceSupported',
+      iOS: (false, (27, 0, 0)),
+      macOS: (false, (27, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_isPrimaryConstituentDeviceSwitchingBehaviorLockedWithDeviceSupported,
+    );
+  }
+
   /// !
   /// @property virtualDevice
   /// @abstract
@@ -4823,6 +5233,30 @@ extension AVCaptureDeviceVirtual on AVCaptureDevice {
       _sel_setPrimaryConstituentDeviceSwitchingBehavior_restrictedSwitchingBehaviorConditions_,
       switchingBehavior.value,
       restrictedSwitchingBehaviorConditions,
+    );
+  }
+
+  /// Sets the switching behavior of the primary constituent device to locked with the specified device.
+  ///
+  /// - Parameter device: The constituent device to lock.
+  ///
+  /// Before locking a virtual camera's primary constituent device, check that ``primaryConstituentDeviceSwitchingBehaviorLockedWithDeviceSupported`` is `true`. If locking is not supported, attempting to lock throws an `NSInvalidArgumentException`. Call ``lockForConfiguration:`` to acquire exclusive access to the device’s configuration properties. Once a constituent device is locked, it becomes the ``activePrimaryConstituentDevice``, and ``primaryConstituentDeviceSwitchingBehavior`` is updated to ``AVCapturePrimaryConstituentDeviceSwitchingBehaviorLocked``. The virtual camera’s properties remain unchanged. Their effective values can be obtained from the ``activePrimaryConstituentDevice``. To unlock the primary constituent device, set ``primaryConstituentDeviceSwitchingBehavior`` to ``AVCapturePrimaryConstituentDeviceSwitchingBehaviorAuto``. This may trigger an immediate update of ``activePrimaryConstituentDevice``. Locking a different primary constituent device without first unlocking the current one is allowed.
+  ///
+  /// If the current ``videoZoomFactor`` is within the constituent device's supported range, it will remain unchanged. If it falls outside the range, the zoom factor will automatically be clamped to the nearest supported value. If a zoom ramp is in progress, the ramp target and current position will similarly be updated to stay within the supported range.  If both the target and position are thus clamped to the same value, this will cancel the ramp at that value, otherwise the ramp will continue within the remaining available range at its current velocity.
+  void setPrimaryConstituentDeviceSwitchingBehaviorLockedWithDevice(
+    AVCaptureDevice device,
+  ) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = device.ref;
+    objc.checkOsVersionInternal(
+      'AVCaptureDevice.setPrimaryConstituentDeviceSwitchingBehaviorLockedWithDevice:',
+      iOS: (false, (27, 0, 0)),
+      macOS: (false, (27, 0, 0)),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setPrimaryConstituentDeviceSwitchingBehaviorLockedWithDevice_,
+      _$$ref$1.pointer,
     );
   }
 
@@ -5867,6 +6301,41 @@ sealed class CMAttitudeReferenceFrame {
   static const CMAttitudeReferenceFrameXTrueNorthZVertical = 8;
 }
 
+enum CMAuthorizationStatus {
+  CMAuthorizationStatusNotDetermined(0),
+  CMAuthorizationStatusRestricted(1),
+  CMAuthorizationStatusDenied(2),
+  CMAuthorizationStatusAuthorized(3);
+
+  final int value;
+  const CMAuthorizationStatus(this.value);
+
+  static CMAuthorizationStatus fromValue(int value) => switch (value) {
+    0 => CMAuthorizationStatusNotDetermined,
+    1 => CMAuthorizationStatusRestricted,
+    2 => CMAuthorizationStatusDenied,
+    3 => CMAuthorizationStatusAuthorized,
+    _ => throw ArgumentError('Unknown value for CMAuthorizationStatus: $value'),
+  };
+}
+
+/// WARNING: CMBodyIdentifiable is a stub. To generate bindings for this class, include
+/// CMBodyIdentifiable in your config's objc-protocols list.
+///
+/// CMBodyIdentifiable
+extension type CMBodyIdentifiable._(objc.ObjCProtocol object$)
+    implements objc.ObjCProtocol, objc.NSObjectProtocol {
+  /// Constructs a [CMBodyIdentifiable] that points to the same underlying object as [other].
+  CMBodyIdentifiable.as(objc.ObjCObject other) : object$ = other;
+
+  /// Constructs a [CMBodyIdentifiable] that wraps the given raw object pointer.
+  CMBodyIdentifiable.fromPointer(
+    ffi.Pointer<objc.ObjCObjectImpl> other, {
+    bool retain = false,
+    bool release = false,
+  }) : object$ = objc.ObjCProtocol(other, retain: retain, release: release);
+}
+
 /// WARNING: CMDeviceMotion is a stub. To generate bindings for this class, include
 /// CMDeviceMotion in your config's objc-interfaces list.
 ///
@@ -6096,6 +6565,20 @@ extension type CMMotionManager._(objc.ObjCObject object$)
     return CMMotionManager.fromPointer($ret, retain: false, release: true);
   }
 
+  /// authorizationStatus
+  static CMAuthorizationStatus getAuthorizationStatus() {
+    objc.checkOsVersionInternal(
+      'CMMotionManager.authorizationStatus',
+      iOS: (false, (27, 2, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_akhv30(
+      _class_CMMotionManager,
+      _sel_authorizationStatus,
+    );
+    return CMAuthorizationStatus.fromValue($ret);
+  }
+
   /// availableAttitudeReferenceFrames
   static int availableAttitudeReferenceFrames() {
     objc.checkOsVersionInternal(
@@ -6160,6 +6643,20 @@ extension CMMotionManager$Methods on CMMotionManager {
     return $ret.address == 0
         ? null
         : CMDeviceMotion.fromPointer($ret, retain: true, release: true);
+  }
+
+  /// deviceMotionBody
+  CMBodyIdentifiable? get deviceMotionBody {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.deviceMotionBody',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    final $ret = _objc_msgSend_151sglz(_$$ref.pointer, _sel_deviceMotionBody);
+    return $ret.address == 0
+        ? null
+        : CMBodyIdentifiable.fromPointer($ret, retain: true, release: true);
   }
 
   /// deviceMotionUpdateInterval
@@ -6306,6 +6803,22 @@ extension CMMotionManager$Methods on CMMotionManager {
       _$$ref.pointer,
       _sel_setAccelerometerUpdateInterval_,
       value,
+    );
+  }
+
+  /// setDeviceMotionBody:
+  set deviceMotionBody(CMBodyIdentifiable? value) {
+    final _$$ref = object$.ref;
+    final _$$ref$1 = value?.ref;
+    objc.checkOsVersionInternal(
+      'CMMotionManager.setDeviceMotionBody:',
+      iOS: (false, (27, 0, 0)),
+      macOS: (true, null),
+    );
+    _objc_msgSend_xtuoz7(
+      _$$ref.pointer,
+      _sel_setDeviceMotionBody_,
+      _$$ref$1?.pointer ?? ffi.nullptr,
     );
   }
 
@@ -6792,6 +7305,7 @@ extension DynamicAspectRatio on AVCaptureDevice {
 /// NSBundleResourceRequestAdditions
 extension NSBundleResourceRequestAdditions on objc.NSBundle {
   /// preservationPriorityForTag:
+  @Deprecated('Use Background Assets instead.')
   double preservationPriorityForTag(objc.NSString tag) {
     final _$$ref = object$.ref;
     final _$$ref$1 = tag.ref;
@@ -6814,6 +7328,7 @@ extension NSBundleResourceRequestAdditions on objc.NSBundle {
   }
 
   /// setPreservationPriority:forTags:
+  @Deprecated('Use Background Assets instead.')
   void setPreservationPriority(double priority, {required objc.NSSet forTags}) {
     final _$$ref = object$.ref;
     final _$$ref$1 = forTags.ref;
@@ -11532,6 +12047,7 @@ extension UIApplication$Methods on UIApplication {
   }
 
   /// canOpenURL:
+  @Deprecated('Prefer attempting to open URLs and handling any failures')
   bool canOpenURL(objc.NSURL url) {
     final _$$ref = object$.ref;
     final _$$ref$1 = url.ref;
@@ -12011,6 +12527,9 @@ extension UIApplication$Methods on UIApplication {
   }
 
   /// supportedInterfaceOrientationsForWindow:
+  @Deprecated(
+    'Use UIWindowSceneDelegate.supportedInterfaceOrientations(for:) instead',
+  )
   int supportedInterfaceOrientationsForWindow(UIWindow? window) {
     final _$$ref = object$.ref;
     final _$$ref$1 = window?.ref;
@@ -12033,6 +12552,35 @@ extension UIApplication$Methods on UIApplication {
       iOS: (false, (13, 0, 0)),
     );
     return _objc_msgSend_91o635(_$$ref.pointer, _sel_supportsMultipleScenes);
+  }
+
+  /// A Boolean value that indicates whether the system prefers that the app reduce its resource usage.
+  ///
+  /// When this value is `YES`, the system has entered a state where it would prefer apps to scale back resource-intensive work.
+  ///
+  /// Use this to avoid or reduce expensive work. For example:
+  ///
+  /// - Gate or simplify resource-intensive UI, such as 3D or AR viewers, advanced camera modes, or live effects.
+  /// - Choose lighter-weight paths, such as lower-resolution assets or fewer simultaneous operations.
+  /// - Defer or shrink non-essential background work, such as prefetching or precomputation.
+  ///
+  /// Avoid performing or scheduling expensive work in response to changes in this property, as this could worsen resource usage.
+  ///
+  /// - Tip: For in-memory caching, consider using ``NSCache`` with ``NSPurgeableData``, which automatically evicts entries under system memory pressure.
+  /// Use `systemPrefersReducedResourceUsage` for higher-level decisions that ``NSCache`` cannot make on its own.
+  ///
+  /// To respond to changes in views, read the ``UITraitCollection/systemPrefersReducedResourceUsage`` trait.
+  /// From other contexts, observe ``UIApplication/systemPrefersReducedResourceUsageDidChangeNotification`` and re-read this property.
+  bool get systemPrefersReducedResourceUsage {
+    final _$$ref = object$.ref;
+    objc.checkOsVersionInternal(
+      'UIApplication.systemPrefersReducedResourceUsage',
+      iOS: (false, (27, 0, 0)),
+    );
+    return _objc_msgSend_91o635(
+      _$$ref.pointer,
+      _sel_systemPrefersReducedResourceUsage,
+    );
   }
 
   /// userInterfaceLayoutDirection
@@ -16074,6 +16622,29 @@ final _objc_msgSend_12kqj12 = objc.msgSendPointer
         int,
       )
     >();
+final _objc_msgSend_12peqkz = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Float,
+          CMTime,
+          ffi.Float,
+          ffi.Pointer<objc.ObjCBlockImpl>,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        double,
+        CMTime,
+        double,
+        ffi.Pointer<objc.ObjCBlockImpl>,
+      )
+    >();
 final _objc_msgSend_130mcug = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -17529,6 +18100,21 @@ final _objc_msgSend_a0hhtp = objc.msgSendPointer
         AVCaptureWhiteBalanceGains,
       )
     >();
+final _objc_msgSend_akhv30 = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Long Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+        )
+      >
+    >()
+    .asFunction<
+      int Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+      )
+    >();
 final _objc_msgSend_anbnk2 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -18344,6 +18930,23 @@ final _objc_msgSend_ux34jh = objc.msgSendPointer
         int,
       )
     >();
+final _objc_msgSend_v5hmet = objc.msgSendPointer
+    .cast<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<objc.ObjCObjectImpl>,
+          ffi.Pointer<objc.ObjCSelector>,
+          ffi.Float,
+        )
+      >
+    >()
+    .asFunction<
+      void Function(
+        ffi.Pointer<objc.ObjCObjectImpl>,
+        ffi.Pointer<objc.ObjCSelector>,
+        double,
+      )
+    >();
 final _objc_msgSend_xtuoz7 = objc.msgSendPointer
     .cast<
       ffi.NativeFunction<
@@ -18433,6 +19036,9 @@ late final _sel_activeDepthDataFormat = objc.registerName(
 late final _sel_activeDepthDataMinFrameDuration = objc.registerName(
   "activeDepthDataMinFrameDuration",
 );
+late final _sel_activeExposureSignals = objc.registerName(
+  "activeExposureSignals",
+);
 late final _sel_activeFormat = objc.registerName("activeFormat");
 late final _sel_activeInputSource = objc.registerName("activeInputSource");
 late final _sel_activeMaxExposureDuration = objc.registerName(
@@ -18481,18 +19087,34 @@ late final _sel_attributesOfFileSystemForPath_error_ = objc.registerName(
 late final _sel_attributesOfItemAtPath_error_ = objc.registerName(
   "attributesOfItemAtPath:error:",
 );
+late final _sel_authorizationStatus = objc.registerName("authorizationStatus");
 late final _sel_authorizationStatusForMediaType_ = objc.registerName(
   "authorizationStatusForMediaType:",
 );
+late final _sel_autoExposureLensApertureRateLimit = objc.registerName(
+  "autoExposureLensApertureRateLimit",
+);
 late final _sel_autoFocusRangeRestriction = objc.registerName(
   "autoFocusRangeRestriction",
+);
+late final _sel_automaticallyAdjustsExposureDuration = objc.registerName(
+  "automaticallyAdjustsExposureDuration",
 );
 late final _sel_automaticallyAdjustsFaceDrivenAutoExposureEnabled = objc
     .registerName("automaticallyAdjustsFaceDrivenAutoExposureEnabled");
 late final _sel_automaticallyAdjustsFaceDrivenAutoFocusEnabled = objc
     .registerName("automaticallyAdjustsFaceDrivenAutoFocusEnabled");
+late final _sel_automaticallyAdjustsISO = objc.registerName(
+  "automaticallyAdjustsISO",
+);
+late final _sel_automaticallyAdjustsLensAperture = objc.registerName(
+  "automaticallyAdjustsLensAperture",
+);
 late final _sel_automaticallyAdjustsVideoHDREnabled = objc.registerName(
   "automaticallyAdjustsVideoHDREnabled",
+);
+late final _sel_automaticallyEnablesExposureSignals = objc.registerName(
+  "automaticallyEnablesExposureSignals",
 );
 late final _sel_automaticallyEnablesLowLightBoostWhenAvailable = objc
     .registerName("automaticallyEnablesLowLightBoostWhenAvailable");
@@ -18607,6 +19229,9 @@ late final _sel_contentsOfDirectoryAtURL_includingPropertiesForKeys_options_erro
     objc.registerName(
       "contentsOfDirectoryAtURL:includingPropertiesForKeys:options:error:",
     );
+late final _sel_continuousAutoFocusTrackingLensPositionBias = objc.registerName(
+  "continuousAutoFocusTrackingLensPositionBias",
+);
 late final _sel_copyItemAtPath_toPath_error_ = objc.registerName(
   "copyItemAtPath:toPath:error:",
 );
@@ -18665,6 +19290,7 @@ late final _sel_destinationOfSymbolicLinkAtPath_error_ = objc.registerName(
   "destinationOfSymbolicLinkAtPath:error:",
 );
 late final _sel_deviceMotion = objc.registerName("deviceMotion");
+late final _sel_deviceMotionBody = objc.registerName("deviceMotionBody");
 late final _sel_deviceMotionUpdateInterval = objc.registerName(
   "deviceMotionUpdateInterval",
 );
@@ -18696,6 +19322,9 @@ late final _sel_dynamicAspectRatio = objc.registerName("dynamicAspectRatio");
 late final _sel_dynamicDimensions = objc.registerName("dynamicDimensions");
 late final _sel_editingInteractionConfiguration = objc.registerName(
   "editingInteractionConfiguration",
+);
+late final _sel_enabledExposureSignals = objc.registerName(
+  "enabledExposureSignals",
 );
 late final _sel_enabledRemoteNotificationTypes = objc.registerName(
   "enabledRemoteNotificationTypes",
@@ -18810,6 +19439,8 @@ late final _sel_isAccelerometerAvailable = objc.registerName(
 );
 late final _sel_isAdjustingExposure = objc.registerName("isAdjustingExposure");
 late final _sel_isAdjustingFocus = objc.registerName("isAdjustingFocus");
+late final _sel_isAdjustingSignalCompensationDelayWhileRunningSupported = objc
+    .registerName("isAdjustingSignalCompensationDelayWhileRunningSupported");
 late final _sel_isAdjustingWhiteBalance = objc.registerName(
   "isAdjustingWhiteBalance",
 );
@@ -18840,6 +19471,11 @@ late final _sel_isCenterStageRectOfInterestSupported = objc.registerName(
 );
 late final _sel_isConnected = objc.registerName("isConnected");
 late final _sel_isContinuityCamera = objc.registerName("isContinuityCamera");
+late final _sel_isContinuousAutoFocusTrackingEnabled = objc.registerName(
+  "isContinuousAutoFocusTrackingEnabled",
+);
+late final _sel_isContinuousAutoFocusTrackingSubjectAcquired = objc
+    .registerName("isContinuousAutoFocusTrackingSubjectAcquired");
 late final _sel_isDeletableFileAtPath_ = objc.registerName(
   "isDeletableFileAtPath:",
 );
@@ -18937,6 +19573,10 @@ late final _sel_isPortraitEffectActive = objc.registerName(
 late final _sel_isPortraitEffectEnabled = objc.registerName(
   "isPortraitEffectEnabled",
 );
+late final _sel_isPrimaryConstituentDeviceSwitchingBehaviorLockedWithDeviceSupported =
+    objc.registerName(
+      "isPrimaryConstituentDeviceSwitchingBehaviorLockedWithDeviceSupported",
+    );
 late final _sel_isProtectedDataAvailable = objc.registerName(
   "isProtectedDataAvailable",
 );
@@ -19236,6 +19876,9 @@ late final _sel_setApplicationSupportsShakeToEdit_ = objc.registerName(
 late final _sel_setAttributes_ofItemAtPath_error_ = objc.registerName(
   "setAttributes:ofItemAtPath:error:",
 );
+late final _sel_setAutoExposureLensApertureRateLimit_ = objc.registerName(
+  "setAutoExposureLensApertureRateLimit:",
+);
 late final _sel_setAutoFocusRangeRestriction_ = objc.registerName(
   "setAutoFocusRangeRestriction:",
 );
@@ -19248,6 +19891,9 @@ late final _sel_setAutomaticallyAdjustsFaceDrivenAutoFocusEnabled_ = objc
     .registerName("setAutomaticallyAdjustsFaceDrivenAutoFocusEnabled:");
 late final _sel_setAutomaticallyAdjustsVideoHDREnabled_ = objc.registerName(
   "setAutomaticallyAdjustsVideoHDREnabled:",
+);
+late final _sel_setAutomaticallyEnablesExposureSignals_ = objc.registerName(
+  "setAutomaticallyEnablesExposureSignals:",
 );
 late final _sel_setAutomaticallyEnablesLowLightBoostWhenAvailable_ = objc
     .registerName("setAutomaticallyEnablesLowLightBoostWhenAvailable:");
@@ -19273,15 +19919,30 @@ late final _sel_setCinematicVideoTrackingFocusWithDetectedObjectID_focusMode_ =
     objc.registerName(
       "setCinematicVideoTrackingFocusWithDetectedObjectID:focusMode:",
     );
+late final _sel_setContinuousAutoFocusTrackingEnabled_ = objc.registerName(
+  "setContinuousAutoFocusTrackingEnabled:",
+);
+late final _sel_setContinuousAutoFocusTrackingLensPositionBias_ = objc
+    .registerName("setContinuousAutoFocusTrackingLensPositionBias:");
 late final _sel_setDelegate_ = objc.registerName("setDelegate:");
+late final _sel_setDeviceMotionBody_ = objc.registerName(
+  "setDeviceMotionBody:",
+);
 late final _sel_setDeviceMotionUpdateInterval_ = objc.registerName(
   "setDeviceMotionUpdateInterval:",
 );
 late final _sel_setDynamicAspectRatio_completionHandler_ = objc.registerName(
   "setDynamicAspectRatio:completionHandler:",
 );
+late final _sel_setEnabledExposureSignals_ = objc.registerName(
+  "setEnabledExposureSignals:",
+);
 late final _sel_setExposureModeCustomWithDuration_ISO_completionHandler_ = objc
     .registerName("setExposureModeCustomWithDuration:ISO:completionHandler:");
+late final _sel_setExposureModeCustomWithLensAperture_duration_ISO_completionHandler_ =
+    objc.registerName(
+      "setExposureModeCustomWithLensAperture:duration:ISO:completionHandler:",
+    );
 late final _sel_setExposureMode_ = objc.registerName("setExposureMode:");
 late final _sel_setExposurePointOfInterest_ = objc.registerName(
   "setExposurePointOfInterest:",
@@ -19344,6 +20005,10 @@ late final _sel_setPasteConfiguration_ = objc.registerName(
 late final _sel_setPreservationPriority_forTags_ = objc.registerName(
   "setPreservationPriority:forTags:",
 );
+late final _sel_setPrimaryConstituentDeviceSwitchingBehaviorLockedWithDevice_ =
+    objc.registerName(
+      "setPrimaryConstituentDeviceSwitchingBehaviorLockedWithDevice:",
+    );
 late final _sel_setPrimaryConstituentDeviceSwitchingBehavior_restrictedSwitchingBehaviorConditions_ =
     objc.registerName(
       "setPrimaryConstituentDeviceSwitchingBehavior:restrictedSwitchingBehaviorConditions:",
@@ -19476,6 +20141,9 @@ late final _sel_subpathsAtPath_ = objc.registerName("subpathsAtPath:");
 late final _sel_subpathsOfDirectoryAtPath_error_ = objc.registerName(
   "subpathsOfDirectoryAtPath:error:",
 );
+late final _sel_supportedExposureSignals = objc.registerName(
+  "supportedExposureSignals",
+);
 late final _sel_supportedFallbackPrimaryConstituentDevices = objc.registerName(
   "supportedFallbackPrimaryConstituentDevices",
 );
@@ -19497,6 +20165,9 @@ late final _sel_supportsSecureCoding = objc.registerName(
 late final _sel_systemName = objc.registerName("systemName");
 late final _sel_systemPreferredCamera = objc.registerName(
   "systemPreferredCamera",
+);
+late final _sel_systemPrefersReducedResourceUsage = objc.registerName(
+  "systemPrefersReducedResourceUsage",
 );
 late final _sel_systemPressureState = objc.registerName("systemPressureState");
 late final _sel_systemVersion = objc.registerName("systemVersion");

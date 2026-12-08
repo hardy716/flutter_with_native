@@ -54,3 +54,6 @@ app.*.map.json
 # 공식 가이드: "These are not needed after code generation and must not be
 # committed to version control."
 ios/Runner_objc_gen/*.o
+
+# 기능별 상세 조사 기록 — 내부 관리용, 공개 대상 아님
+docs/findings/

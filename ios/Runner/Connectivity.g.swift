@@ -1222,8 +1222,7 @@ protocol ConnectivityApi: AnyObject {
   /// `@async` 를 붙여 봤지만 Android 의 동작은 달라지지 않았다. Pigeon 이
   /// 생성하는 JNI 브릿지는 `onStatusChanged$async` 를 켜지 않아서
   /// (`[if ($impl.onStatusChanged$async) r'onStatusChanged(J)V']` 가 항상
-  /// 거짓), 어느 쪽이든 동기 콜백이 된다. 자세한 내용은
-  /// docs/findings/f10-connectivity.md 참조.
+  /// 거짓), 어느 쪽이든 동기 콜백이 된다.
   @objc func onStatusChanged(status statusArg: Int64, error: ConnectivityPigeonError)
 }
 
@@ -1324,8 +1323,7 @@ class ConnectivityEvents {
   /// `@async` 를 붙여 봤지만 Android 의 동작은 달라지지 않았다. Pigeon 이
   /// 생성하는 JNI 브릿지는 `onStatusChanged$async` 를 켜지 않아서
   /// (`[if ($impl.onStatusChanged$async) r'onStatusChanged(J)V']` 가 항상
-  /// 거짓), 어느 쪽이든 동기 콜백이 된다. 자세한 내용은
-  /// docs/findings/f10-connectivity.md 참조.
+  /// 거짓), 어느 쪽이든 동기 콜백이 된다.
   func onStatusChanged(status statusArg: NetworkStatus) throws {
     let error = ConnectivityPigeonError()
     api.onStatusChanged(status: Int64(statusArg.rawValue), error: error)

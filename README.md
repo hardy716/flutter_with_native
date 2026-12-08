@@ -8,7 +8,7 @@ Flutter 3.50에서 **Pigeon Native Interop**이 Preview로 공개됐다. Dart와
 2. **무엇이 달라지나** — 코드와 실행 경로가 구체적으로 어떻게 바뀌는가
 3. **언제 쓰나** — 어떤 기능에 쓰고 어떤 기능엔 쓰지 말아야 하는가
 
-각 기능을 **기존 방식과 새 방식 양쪽으로 구현해** 같은 조건에서 비교했다. 기능별 상세 기록은 [`docs/findings/`](docs/findings/)에 있다.
+각 기능을 **기존 방식과 새 방식 양쪽으로 구현해** 같은 조건에서 비교했다.
 
 | | |
 |---|---|
@@ -24,18 +24,20 @@ Flutter 3.50에서 **Pigeon Native Interop**이 Preview로 공개됐다. Dart와
 
 `MethodChannel`로 네이티브를 부르면, 함수 호출이 **메시지로 변환되어 엔진의 큐를 거친다.**
 
-```text
-Dart                                 Kotlin / Swift
-
-  invokeMethod("getModel")
-    1. encode arguments
-    2. push onto binary messenger queue
-                                -->    3. pop from queue
-                                       4. dispatch by method name string
-                                       5. run handler
-                                <--    6. encode result, push onto queue
-    7. decode
-  Future completes
+```mermaid
+sequenceDiagram
+    participant D as Dart
+    participant Q as Engine message queue
+    participant N as Kotlin / Swift
+    D->>D: 1. 인자 직렬화
+    D->>Q: 2. 메시지 적재
+    Q->>N: 3. 디스패치
+    N->>N: 4. 메서드 이름 문자열로 분기
+    N->>N: 5. 핸들러 실행
+    N->>Q: 6. 결과 직렬화 후 적재
+    Q->>D: 7. 전달
+    D->>D: 8. 역직렬화
+    Note over D: Future 완료
 ```
 
 인자를 직렬화해 큐에 넣고, 네이티브가 꺼내서 **메서드 이름 문자열로 분기**해 처리한 뒤, 결과를 다시 직렬화해 돌려보낸다.
@@ -78,14 +80,19 @@ String getDeviceModel() {              // Future 아님
 
 ### 실행 경로
 
-```text
-MethodChannel
-  Dart --> encode --> engine queue --> decode --> native handler
-  Dart <-- decode <-- engine queue <-- encode <-- return value
-
-Direct Native Interop
-  Dart --> JNI / FFI function call --> native implementation
-  Dart <------------------------------ return value
+```mermaid
+flowchart LR
+    subgraph mc["MethodChannel"]
+        direction LR
+        d1["Dart"] -- "encode" --> q1["engine queue"]
+        q1 -- "decode" --> n1["native handler"]
+        n1 -. "encode / decode" .-> d1
+    end
+    subgraph ni["Direct Native Interop"]
+        direction LR
+        d2["Dart"] -- "JNI / FFI call" --> n2["native implementation"]
+        n2 -. "return value" .-> d2
+    end
 ```
 
 ### "새로운 방식"은 하나가 아니다
@@ -251,10 +258,7 @@ class KeyValueStoreApi {
 
 **Pigeon Native Interop** — `@EventChannelApi` · `@ProxyApi` · `@TaskQueue`가 생성 단계에서 거부된다.
 
-```text
-Error: Kotlin JNI does not support event channels yet (in API "ProbeEvents").
-Move them to a separate pigeon file that doesn't use Kotlin JNI.
-```
+> `Error: Kotlin JNI does not support event channels yet (in API "ProbeEvents"). Move them to a separate pigeon file that doesn't use Kotlin JNI.`
 
 ### 바인딩만으로는 플러그인을 대체할 수 없다
 
@@ -296,18 +300,18 @@ JNIgen은 요청한 클래스가 참조하는 타입까지 stub으로 끌고 온
 
 ## 적용한 기능
 
-| # | 기능 | 방식 | 이 기능에서 본 것 | 기록 |
-|---|---|---|---|---|
-| 1 | 기기 정보 | Bottom-up | 생성 파이프라인 구축 | [f01](docs/findings/f01-device-info.md) |
-| 2 | 앱/패키지 정보 | Bottom-up | Android Context 확보 | [f02](docs/findings/f02-package-info.md) |
-| 3 | 파일 경로 | Bottom-up | 객체 반환값 생명주기 | [f03](docs/findings/f03-app-paths.md) |
-| 4 | URL 열기 | Bottom-up | 메인 스레드 제약 | [f04](docs/findings/f04-url-launcher.md) |
-| 5 | 키-값 저장소 | **Top-down** | Pigeon NI 전체 설정 | [f05](docs/findings/f05-key-value-store.md) |
-| 6 | 보안 저장소 | **Top-down** | `@async`가 바꾸는 것 | [f06](docs/findings/f06-secure-storage.md) |
-| 7 | 카메라 권한 | Bottom-up | Bottom-up이 막히는 지점 | [f07](docs/findings/f07-permissions.md) |
-| 8 | 센서 스트림 | Bottom-up | Pigeon NI가 막히는 지점 | [f08](docs/findings/f08-sensor-stream.md) |
-| 9 | 이미지 처리 | **Top-down** | 대용량 바이트 + Background Isolate | [f09](docs/findings/f09-image-processor.md) |
-| 10 | 연결 상태 | **Top-down** | `@FlutterApi` 역방향 호출 | [f10](docs/findings/f10-connectivity.md) |
+| # | 기능 | 방식 | 이 기능에서 본 것 |
+|---|---|---|---|
+| 1 | 기기 정보 | Bottom-up | 생성 파이프라인 구축 |
+| 2 | 앱/패키지 정보 | Bottom-up | Android Context 확보 |
+| 3 | 파일 경로 | Bottom-up | 객체 반환값 생명주기 |
+| 4 | URL 열기 | Bottom-up | 메인 스레드 제약 |
+| 5 | 키-값 저장소 | **Top-down** | Pigeon NI 전체 설정 |
+| 6 | 보안 저장소 | **Top-down** | `@async`가 바꾸는 것 |
+| 7 | 카메라 권한 | Bottom-up | Bottom-up이 막히는 지점 |
+| 8 | 센서 스트림 | Bottom-up | Pigeon NI가 막히는 지점 |
+| 9 | 이미지 처리 | **Top-down** | 대용량 바이트 + Background Isolate |
+| 10 | 연결 상태 | **Top-down** | `@FlutterApi` 역방향 호출 |
 
 기능 선정은 pub.dev 30일 다운로드 수를 근거로 했다 (`path_provider` 11.6M, `url_launcher` 10.6M, `shared_preferences` 10.0M …).
 
@@ -317,38 +321,29 @@ JNIgen은 요청한 클래스가 참조하는 타입까지 stub으로 끌고 온
 
 기능마다 **공통 인터페이스 1개 + 구현체 2개**를 두고, 비교 페이지가 둘을 같은 조건으로 실행한다.
 
-```text
-lib/
-  features/
-    f01_device_info/
-      device_info.dart
-      method_channel/
-      native_interop/
-      device_info_page.dart
-    f02_package_info/
-    ...
-    f10_connectivity/
-  gen/
-    android/
-    ios/
-    pigeon/
-  shared/
-  main.dart
-pigeons/
-tool/
-integration_test/
-docs/findings/
+```mermaid
+flowchart TD
+    F["features/fNN_기능/"]
+    F --> I["기능.dart<br/>공통 인터페이스 + 결과 모델"]
+    F --> M["method_channel/<br/>기존 방식 구현"]
+    F --> N["native_interop/<br/>새 방식 구현"]
+    F --> P["기능_page.dart<br/>두 방식을 나란히 실행 · 측정"]
+    I -.->|구현| M
+    I -.->|구현| N
+    M --> P
+    N --> P
 ```
+
+기능 바깥은 이렇게 나뉜다.
 
 | 경로 | 역할 |
 |---|---|
-| `features/fNN_*/method_channel/` | 기존 방식 구현 |
-| `features/fNN_*/native_interop/` | 새 방식 구현 |
-| `features/fNN_*/*_page.dart` | 두 방식을 나란히 실행·측정하는 화면 |
-| `lib/gen/` | 생성물. 커밋하되 분석 대상에서 제외 |
 | `pigeons/` | Top-down 계약 — 진실의 원천 |
+| `lib/gen/` | 생성물(`android` · `ios` · `pigeon`). 커밋하되 분석 대상에서 제외 |
+| `lib/shared/measurement.dart` | 반복 호출 + p50/p95/p99 측정 |
 | `tool/generate.sh` | 생성 순서를 고정하는 스크립트 |
-| `shared/measurement.dart` | 반복 호출 + p50/p95/p99 측정 |
+| `tool/jnigen_android.dart` · `tool/ffigen_apple.dart` | 플랫폼당 생성기 설정 하나씩 |
+| `integration_test/` | 76개 테스트, `all_tests.dart` 가 진입점 |
 
 **생성기 설정은 기능별로 나누지 않고 플랫폼당 하나만 둔다.** 기능마다 두면 두 기능이 같은 클래스(`android.content.Context` 등)를 요구할 때 동일한 extension type이 두 번 생성되어 충돌한다.
 

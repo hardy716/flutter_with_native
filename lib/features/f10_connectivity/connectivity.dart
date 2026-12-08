@@ -39,9 +39,8 @@ abstract interface class Connectivity {
 
   /// Dart 가 **유휴 상태일 때** 네이티브가 값을 밀어 넣을 수 있는가.
   ///
-  /// 이 플래그 자체가 이번 기능의 결론이다. Pigeon Native Interop 의
-  /// `@FlutterApi` 는 iOS 에서는 되고 Android 에서는 되지 않는다.
-  /// 자세한 실험 결과는 docs/findings/f10-connectivity.md 참조.
+  /// EventChannel 은 양 플랫폼 모두 가능하다. `@FlutterApi` 도 마찬가지다 —
+  /// 한때 Android 에서 안 된다고 보았으나 통합 테스트 하네스 현상이었다.
   bool get pushesWhileIdle;
 
   /// 지금 상태를 한 번 읽는다.

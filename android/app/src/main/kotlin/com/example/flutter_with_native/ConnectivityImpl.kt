@@ -79,9 +79,9 @@ class ConnectivityImpl(
   /**
    * 플랫폼 메인 스레드로 넘겨 Dart 를 부른다.
    *
-   * **Android 에서는 전달되지 않는다.** 호출은 정상 반환되지만 Dart 는
-   * 아무것도 받지 못하고 에러도 나지 않는다. 실험으로 확인했다 —
-   * docs/findings/f10-connectivity.md 참조.
+   * 통합 테스트 안에서는 이 경로의 이벤트가 관측되지 않을 수 있다. 유휴 중
+   * 도착하는 콜백이 테스트 zone 바깥으로 들어와, 스트림으로 넘긴 값이
+   * 테스트의 await 중 배수되지 않기 때문이다. 앱으로 실행하면 정상 전달된다.
    */
   private fun emit(status: NetworkStatus) {
     mainHandler.post {

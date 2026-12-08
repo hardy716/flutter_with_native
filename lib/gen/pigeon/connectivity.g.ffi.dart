@@ -223,8 +223,7 @@ extension ConnectivityEventsBridge$Methods on ConnectivityEventsBridge {
   /// <code>@async</code> 를 붙여 봤지만 Android 의 동작은 달라지지 않았다. Pigeon 이
   /// 생성하는 JNI 브릿지는 <code>onStatusChanged$async</code> 를 켜지 않아서
   /// (<code>[if ($impl.onStatusChanged$async) r'onStatusChanged(J)V']</code> 가 항상
-  /// 거짓), 어느 쪽이든 동기 콜백이 된다. 자세한 내용은
-  /// docs/findings/f10-connectivity.md 참조.
+  /// 거짓), 어느 쪽이든 동기 콜백이 된다.
   void onStatusChangedWithStatus(
     int statusArg, {
     required ConnectivityPigeonError error,
@@ -365,8 +364,7 @@ interface class ConnectivityEventsBridge$Builder {
   /// <code>@async</code> 를 붙여 봤지만 Android 의 동작은 달라지지 않았다. Pigeon 이
   /// 생성하는 JNI 브릿지는 <code>onStatusChanged$async</code> 를 켜지 않아서
   /// (<code>[if ($impl.onStatusChanged$async) r'onStatusChanged(J)V']</code> 가 항상
-  /// 거짓), 어느 쪽이든 동기 콜백이 된다. 자세한 내용은
-  /// docs/findings/f10-connectivity.md 참조.
+  /// 거짓), 어느 쪽이든 동기 콜백이 된다.
   static final onStatusChangedWithStatus_error_ =
       objc.ObjCProtocolListenableMethod<
         void Function(int, ConnectivityPigeonError)

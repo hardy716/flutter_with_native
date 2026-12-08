@@ -8,8 +8,9 @@ Flutter에서 네이티브 기능을 구현하는 두 계열의 방식을, **같
 코드 예제 모음이 아니라, 두 방식이 **무엇을 다르게 만드는지**를 실제로 돌려보며 측정한 기록이다. 모든 수치는 Android 에뮬레이터와 iOS 시뮬레이터에서 직접 잰 값이다.
 
 ```
-Flutter 3.50.1 · Dart 3.14.0 · Android(API 35) + iOS(26.2)
-통합 테스트 73개, 양 플랫폼 통과
+Flutter 3.50.1 · Dart 3.14.0
+Android 에뮬레이터(API 35) · iOS 시뮬레이터(26.2) · iPhone 16 실기기(26.3.1)
+통합 테스트 76개, 전부 통과
 ```
 
 ---
@@ -287,8 +288,28 @@ integration_test/                   # 73개 테스트, 양 플랫폼 통과
 # 앱 실행
 flutter run
 
-# 검증
+# 검증 (에뮬레이터 / 시뮬레이터)
 flutter test integration_test/ -d <device-id>
+
+# 검증 (iOS 실기기) — 반드시 all_tests.dart 로
+flutter test integration_test/all_tests.dart -d <device-id>
+```
+
+실기기에서는 `integration_test/` 디렉터리를 통째로 넘기면 안 된다. Flutter 가 **파일마다 빌드·설치·실행을 반복**하는데, 설치할 때마다 기기에서 "신뢰하지 않는 개발자" 확인이 필요해 12번 멈춘다. `all_tests.dart` 는 모든 테스트 파일의 `main()` 을 `group` 으로 묶어 **설치 한 번으로** 끝낸다.
+
+실기기가 `Dart VM Service was not discovered` 로 멈춘다면 대개 다음 중 하나다.
+
+| 증상 | 확인 |
+|---|---|
+| 프로파일 미신뢰 | 설정 → 일반 → VPN 및 기기 관리 → 개발자 앱 → 신뢰 |
+| 화면 잠김 | 테스트 도중 잠기면 연결이 끊긴다. 깨워두고 실행 |
+| 로컬 네트워크 거부 | 설정 → 개인정보 보호 → 로컬 네트워크 → 앱 허용 |
+
+실제 오류를 보려면 Flutter 를 거치지 않고 직접 실행해 보면 된다.
+
+```bash
+xcrun devicectl device install app --device <udid> build/ios/iphoneos/Runner.app
+xcrun devicectl device process launch --device <udid> <bundle-id>
 ```
 
 Pigeon 스키마를 처음 만들거나 바꿨다면 `generate.sh`의 Pigeon 단계가 한 번 실패하는 것이 정상이다. JNIgen은 **컴파일된** `.class`를 읽으므로, 방금 생성된 Kotlin 브릿지는 아직 존재하지 않는다. 네이티브 구현체를 맞춰 쓰고 다시 돌리면 된다.
